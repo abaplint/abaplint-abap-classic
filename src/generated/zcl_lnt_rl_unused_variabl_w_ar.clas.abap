@@ -35,7 +35,7 @@ CLASS zcl_lnt_rl_unused_variabl_w_ar IMPLEMENTATION.
     IF t3 = abap_true.
       DATA(t8) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t8->has = abap_true.
-      t8->value = CONV f( 1 ).
+      t8->value = 1.
       t2 = t8.
     ENDIF.
     DATA(t10) = VALUE string( ).

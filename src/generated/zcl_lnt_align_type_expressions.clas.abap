@@ -593,7 +593,7 @@ CLASS zcl_lnt_align_type_expressions IMPLEMENTATION.
       DATA t21 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
       DATA(t23) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t23->has = abap_true.
-      t23->value = CONV f( 0 ).
+      t23->value = 0.
       t21 = t23.
       DATA t25 TYPE REF TO zcl_lnt_expression_node.
       CLEAR t25.
@@ -710,7 +710,7 @@ CLASS zcl_lnt_align_type_expressions IMPLEMENTATION.
         t99 = NEW zcl_lnt_position( i_row = t106 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t113 right = t124 op = `+` ) )->col.
         DATA(t128) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t128->has = abap_true.
-        t128->value = CONV f( 1 ).
+        t128->value = 1.
         t21 = zlnt_runtime_numb_290eb04a9758=>minmax( left = t21 right = zlnt_runtime_numb_290eb04a9758=>calculate( left = t99 right = t128 op = `+` ) op = `max` ).
       ENDDO.
       DATA t129 TYPE REF TO zcl_lnt_expression_node.
@@ -810,7 +810,7 @@ CLASS zcl_lnt_align_type_expressions IMPLEMENTATION.
         t206 = NEW zcl_lnt_position( i_row = t213 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t220 right = t231 op = `+` ) )->col.
         DATA(t235) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t235->has = abap_true.
-        t235->value = CONV f( 1 ).
+        t235->value = 1.
         t21 = zlnt_runtime_numb_290eb04a9758=>minmax( left = t21 right = zlnt_runtime_numb_290eb04a9758=>calculate( left = t206 right = t235 op = `+` ) op = `max` ).
       ENDIF.
       DATA(t236) = VALUE i( ).
@@ -889,7 +889,7 @@ CLASS zcl_lnt_align_type_expressions IMPLEMENTATION.
       DATA t21 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
       DATA(t23) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t23->has = abap_true.
-      t23->value = CONV f( 0 ).
+      t23->value = 0.
       t21 = t23.
       DATA t25 TYPE REF TO zcl_lnt_expression_node.
       CLEAR t25.
@@ -1006,7 +1006,7 @@ CLASS zcl_lnt_align_type_expressions IMPLEMENTATION.
         t99 = NEW zcl_lnt_position( i_row = t106 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t113 right = t124 op = `+` ) )->col.
         DATA(t128) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t128->has = abap_true.
-        t128->value = CONV f( 1 ).
+        t128->value = 1.
         t21 = zlnt_runtime_numb_290eb04a9758=>minmax( left = t21 right = zlnt_runtime_numb_290eb04a9758=>calculate( left = t99 right = t128 op = `+` ) op = `max` ).
       ENDDO.
       DATA(t129) = VALUE i( ).
@@ -1088,7 +1088,7 @@ CLASS zcl_lnt_align_type_expressions IMPLEMENTATION.
       DATA t21 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
       DATA(t23) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t23->has = abap_true.
-      t23->value = CONV f( 0 ).
+      t23->value = 0.
       t21 = t23.
       DATA t24 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
       DATA(t27) = zlnt_runtime_desc_78196487750d=>zlnt_member_d662_d497981e80c2.
@@ -1221,7 +1221,7 @@ CLASS zcl_lnt_align_type_expressions IMPLEMENTATION.
         t103 = NEW zcl_lnt_position( i_row = t110 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t117 right = t128 op = `+` ) )->col.
         DATA(t132) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t132->has = abap_true.
-        t132->value = CONV f( 1 ).
+        t132->value = 1.
         t21 = zlnt_runtime_numb_290eb04a9758=>minmax( left = t21 right = zlnt_runtime_numb_290eb04a9758=>calculate( left = t103 right = t132 op = `+` ) op = `max` ).
       ENDDO.
       DATA(t133) = VALUE i( ).

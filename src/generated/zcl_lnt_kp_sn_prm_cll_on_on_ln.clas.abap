@@ -633,7 +633,7 @@ CLASS zcl_lnt_kp_sn_prm_cll_on_on_ln IMPLEMENTATION.
     DATA t2 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
     DATA(t4) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t4->has = abap_true.
-    t4->value = CONV f( 0 ).
+    t4->value = 0.
     t2 = t4.
     DATA t5 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t5 = t1->get_tokens( ).
@@ -661,7 +661,7 @@ CLASS zcl_lnt_kp_sn_prm_cll_on_on_ln IMPLEMENTATION.
       ENDIF.
       DATA(t15) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t15->has = abap_true.
-      t15->value = CONV f( 0 ).
+      t15->value = 0.
       IF zlnt_runtime_numb_290eb04a9758=>compare( left = t2 right = t15 op = `==` ) = abap_true.
         DATA t25 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
         t25 = t7->start->col.
@@ -676,7 +676,7 @@ CLASS zcl_lnt_kp_sn_prm_cll_on_on_ln IMPLEMENTATION.
       t28 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t2 right = t38 op = `+` ).
       DATA(t40) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t40->has = abap_true.
-      t40->value = CONV f( 1 ).
+      t40->value = 1.
       t2 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t28 right = t40 op = `+` ).
     ENDDO.
     result = t2.

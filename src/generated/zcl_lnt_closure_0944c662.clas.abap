@@ -54,7 +54,7 @@ CLASS zcl_lnt_closure_0944c662 IMPLEMENTATION.
     DATA(t4) = me->found.
     DATA t5 TYPE REF TO zcl_lnt_syntax_input.
     t5 = me->input_2fd0.
-    DATA(t8) = CONV string( me->name ).
+    DATA(t8) = me->name.
     DATA t9 TYPE REF TO zcl_lnt_statement_node.
     t9 = me->node.
     DATA(t12) = me->tables_9801.

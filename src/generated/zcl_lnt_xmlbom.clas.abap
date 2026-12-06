@@ -153,7 +153,7 @@ CLASS zcl_lnt_xmlbom IMPLEMENTATION.
     DATA t33 TYPE REF TO zcl_lnt_position.
     DATA(t37) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t37->has = abap_true.
-    t37->value = CONV f( 1 ).
+    t37->value = 1.
     t33 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t37 ).
     DATA t39 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
     DATA(t42) = ||.
@@ -238,7 +238,7 @@ CLASS zcl_lnt_xmlbom IMPLEMENTATION.
     DATA t2 TYPE REF TO zcl_lnt_position.
     DATA(t6) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t6->has = abap_true.
-    t6->value = CONV f( 1 ).
+    t6->value = 1.
     t2 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t6 ).
     DATA t8 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
     DATA(t11) = ||.

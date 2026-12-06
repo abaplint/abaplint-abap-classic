@@ -103,10 +103,9 @@ CLASS zcl_lnt_sy_inline_data IMPLEMENTATION.
         t87->load( ).
         APPEND t89 TO t87->items.
         t87->save( ).
-        DATA(t98) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
         DATA(t99) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
         t99->has = abap_true.
-        t99->value = t98.
+        t99->value = zcl_lnt_syntax_input_module=>check_syntax_key.
         DATA t101 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
         t3 = zcl_lnt_void_type=>get_db65( i_voided = t99 i_qualified_name = t101 ).
       ENDIF.

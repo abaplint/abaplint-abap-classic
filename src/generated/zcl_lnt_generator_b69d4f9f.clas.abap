@@ -30,15 +30,14 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `local_type`.
     me->outer = t2.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `outer`.
-    me->state = CONV f( 8 ).
+    me->state = 8.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
   ENDMETHOD.
 
   METHOD next.
     CONSTANTS range_i32_lower TYPE f VALUE '-2147483648'.
     CONSTANTS range_i32_upper TYPE f VALUE '2147483647'.
-    DATA(t1) = CONV abap_bool( me->running ).
-    IF t1 = abap_true.
+    IF me->running = abap_true.
       DATA(t2) = NEW zlnt_exception_un_5f2d02892fe8( ).
       DATA(t3) = |src/registry.ts:130:3: reentrant generator next() is unsuppo|.
       t3 = t3 && |rted|.
@@ -61,11 +60,10 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t12 = xsdbool( t4 = abap_false ).
           t11 = t12.
           IF t12 = abap_true.
-            DATA(t15) = CONV f( me->state ).
-            t11 = xsdbool( t15 = CONV f( 0 ) ).
+            t11 = xsdbool( me->state = CONV f( 0 ) ).
           ENDIF.
           IF t11 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             DATA t20 TYPE REF TO zif_lnt_object.
             CLEAR t20.
@@ -77,22 +75,21 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t23 = xsdbool( t4 = abap_false ).
           t22 = t23.
           IF t23 = abap_true.
-            DATA(t26) = CONV f( me->state ).
-            t22 = xsdbool( t26 = CONV f( 1 ) ).
+            t22 = xsdbool( me->state = CONV f( 1 ) ).
           ENDIF.
           IF t22 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
-            DATA(t30) = CONV f( me->local_machine177097 ).
+            DATA(t30) = me->local_machine177097.
             DATA(t31) = VALUE f( ).
             DATA(t33) = me->local_machine177095.
             t33->load( ).
             t31 = lines( t33->items ).
             IF xsdbool( t30 < t31 ) = abap_true.
-              me->state = CONV f( 5 ).
+              me->state = 5.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             ELSE.
-              me->state = CONV f( 0 ).
+              me->state = 0.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             ENDIF.
           ENDIF.
@@ -101,17 +98,15 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t37 = xsdbool( t4 = abap_false ).
           t36 = t37.
           IF t37 = abap_true.
-            DATA(t40) = CONV f( me->state ).
-            t36 = xsdbool( t40 = CONV f( 2 ) ).
+            t36 = xsdbool( me->state = CONV f( 2 ) ).
           ENDIF.
           IF t36 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
-            DATA(t44) = CONV f( me->local_machine177097 ).
             DATA(t45) = CONV f( 1 ).
-            me->local_machine177097 = t44 + t45.
+            me->local_machine177097 = me->local_machine177097 + t45.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `local_machine177097`.
-            me->state = CONV f( 1 ).
+            me->state = 1.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
           ENDIF.
           DATA(t47) = VALUE abap_bool( ).
@@ -119,23 +114,22 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t48 = xsdbool( t4 = abap_false ).
           t47 = t48.
           IF t48 = abap_true.
-            DATA(t51) = CONV f( me->state ).
-            t47 = xsdbool( t51 = CONV f( 3 ) ).
+            t47 = xsdbool( me->state = CONV f( 3 ) ).
           ENDIF.
           IF t47 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             DATA t60 TYPE REF TO zlnt_runtime_map__b4fe03e97505.
             CLEAR t60.
             DATA t62 TYPE REF TO zlnt_runtime_map__6ec5bb307efb.
             CLEAR t62.
             t62 = me->outer->objects_by_type.
-            DATA(t64) = CONV string( me->local_type ).
+            DATA(t64) = me->local_type.
             t60 = t62->get( p0 = t64 ).
-            DATA(t65) = CONV string( me->local_name ).
+            DATA(t65) = me->local_name.
             me->local_machine177098 = NEW zcl_lnt_generator_17955b8b( i_done = abap_false i_value = t60->get( p0 = t65 ) ).
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `local_machine177098`.
-            me->state = CONV f( 2 ).
+            me->state = 2.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             t6 = me->local_machine177098.
             t4 = abap_true.
@@ -145,18 +139,17 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t71 = xsdbool( t4 = abap_false ).
           t70 = t71.
           IF t71 = abap_true.
-            DATA(t74) = CONV f( me->state ).
-            t70 = xsdbool( t74 = CONV f( 4 ) ).
+            t70 = xsdbool( me->state = CONV f( 4 ) ).
           ENDIF.
           IF t70 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
-            DATA(t79) = CONV string( me->local_name ).
+            DATA(t79) = me->local_name.
             IF me->local_machine177096->has( p0 = t79 ) = abap_true.
-              me->state = CONV f( 3 ).
+              me->state = 3.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             ELSE.
-              me->state = CONV f( 2 ).
+              me->state = 2.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             ENDIF.
           ENDIF.
@@ -165,14 +158,13 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t83 = xsdbool( t4 = abap_false ).
           t82 = t83.
           IF t83 = abap_true.
-            DATA(t86) = CONV f( me->state ).
-            t82 = xsdbool( t86 = CONV f( 5 ) ).
+            t82 = xsdbool( me->state = CONV f( 5 ) ).
           ENDIF.
           IF t82 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             DATA(t92) = VALUE i( ).
-            DATA(t93) = CONV f( me->local_machine177097 ).
+            DATA(t93) = me->local_machine177097.
             IF t93 > range_i32_upper.
               t92 = range_i32_upper.
             ELSEIF t93 < range_i32_lower.
@@ -182,7 +174,7 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
             ENDIF.
             me->local_name = me->local_machine177095->get( p0 = t92 )->value.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `local_name`.
-            me->state = CONV f( 4 ).
+            me->state = 4.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
           ENDIF.
           DATA(t95) = VALUE abap_bool( ).
@@ -190,19 +182,18 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t96 = xsdbool( t4 = abap_false ).
           t95 = t96.
           IF t96 = abap_true.
-            DATA(t99) = CONV f( me->state ).
-            t95 = xsdbool( t99 = CONV f( 6 ) ).
+            t95 = xsdbool( me->state = CONV f( 6 ) ).
           ENDIF.
           IF t95 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             me->local_machine177096 = me->local_t177077.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `local_machine177096`.
             me->local_machine177095 = me->local_machine177096->keys( ).
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `local_machine177095`.
-            me->local_machine177097 = CONV f( 0 ).
+            me->local_machine177097 = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `local_machine177097`.
-            me->state = CONV f( 1 ).
+            me->state = 1.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
           ENDIF.
           DATA(t108) = VALUE abap_bool( ).
@@ -210,18 +201,17 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t109 = xsdbool( t4 = abap_false ).
           t108 = t109.
           IF t109 = abap_true.
-            DATA(t112) = CONV f( me->state ).
-            t108 = xsdbool( t112 = CONV f( 7 ) ).
+            t108 = xsdbool( me->state = CONV f( 7 ) ).
           ENDIF.
           IF t108 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             DATA(t116) = xsdbool( me->local_t177077 IS INITIAL ).
             IF xsdbool( t116 = abap_false ) = abap_true.
-              me->state = CONV f( 6 ).
+              me->state = 6.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             ELSE.
-              me->state = CONV f( 0 ).
+              me->state = 0.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             ENDIF.
           ENDIF.
@@ -230,19 +220,18 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
           t121 = xsdbool( t4 = abap_false ).
           t120 = t121.
           IF t121 = abap_true.
-            DATA(t124) = CONV f( me->state ).
-            t120 = xsdbool( t124 = CONV f( 8 ) ).
+            t120 = xsdbool( me->state = CONV f( 8 ) ).
           ENDIF.
           IF t120 = abap_true.
-            me->state = CONV f( 0 ).
+            me->state = 0.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
             DATA t128 TYPE REF TO zlnt_runtime_map__6ec5bb307efb.
             CLEAR t128.
             t128 = me->outer->objects_by_type.
-            DATA(t130) = CONV string( me->local_type ).
+            DATA(t130) = me->local_type.
             me->local_t177077 = t128->get( p0 = t130 ).
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `local_t177077`.
-            me->state = CONV f( 7 ).
+            me->state = 7.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
           ENDIF.
         ENDDO.
@@ -258,7 +247,7 @@ CLASS zcl_lnt_generator_b69d4f9f IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD close.
-    me->state = CONV f( 0 ).
+    me->state = 0.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `state`.
   ENDMETHOD.
 

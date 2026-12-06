@@ -160,7 +160,7 @@ CLASS zcl_lnt_edit_helper_module IMPLEMENTATION.
           t93 = t40->range->start->col.
           DATA(t101) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t101->has = abap_true.
-          t101->value = CONV f( 1 ).
+          t101->value = 1.
           t91 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t93 right = t101 op = `-` ) ).
           DATA(t102) = strlen( t60 ).
           IF t90 < 0.
@@ -190,7 +190,7 @@ CLASS zcl_lnt_edit_helper_module IMPLEMENTATION.
           t113 = t40->range->end->col.
           DATA(t121) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t121->has = abap_true.
-          t121->value = CONV f( 1 ).
+          t121->value = 1.
           t111 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t113 right = t121 op = `-` ) ).
           DATA(t122) = VALUE i( ).
           t122 = strlen( t107 ).
@@ -245,7 +245,7 @@ CLASS zcl_lnt_edit_helper_module IMPLEMENTATION.
           t148 = t40->range->start->col.
           DATA(t156) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t156->has = abap_true.
-          t156->value = CONV f( 1 ).
+          t156->value = 1.
           t146 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t148 right = t156 op = `-` ) ).
           DATA(t157) = strlen( t127 ).
           IF t145 < 0.
@@ -298,7 +298,7 @@ CLASS zcl_lnt_edit_helper_module IMPLEMENTATION.
           t184 = t40->range->end->col.
           DATA(t192) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t192->has = abap_true.
-          t192->value = CONV f( 1 ).
+          t192->value = 1.
           t182 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t184 right = t192 op = `-` ) ).
           DATA(t193) = VALUE i( ).
           t193 = strlen( t178 ).
@@ -428,7 +428,7 @@ CLASS zcl_lnt_edit_helper_module IMPLEMENTATION.
     DATA t3 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     CREATE OBJECT t3.
     DATA t5 TYPE f.
-    t5 = CONV f( 0 ).
+    t5 = 0.
     DATA t7 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
     t7 = NEW zlnt_runtime_map__4fdf767b61ba( ).
     DATA t13 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
@@ -583,7 +583,7 @@ CLASS zcl_lnt_edit_helper_module IMPLEMENTATION.
           t97 = t113.
           DATA(t117) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t117->has = abap_true.
-          t117->value = CONV f( 0 ).
+          t117->value = 0.
           IF zlnt_runtime_numb_290eb04a9758=>compare( left = t97 right = t117 op = `==` ) = abap_true.
             DATA t119 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
             t119 = t88->range->start->col.
@@ -594,7 +594,7 @@ CLASS zcl_lnt_edit_helper_module IMPLEMENTATION.
           t96 = t97.
           DATA(t135) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t135->has = abap_true.
-          t135->value = CONV f( 0 ).
+          t135->value = 0.
           IF zlnt_runtime_numb_290eb04a9758=>compare( left = t96 right = t135 op = `>` ) = abap_true.
             DATA t137 TYPE REF TO zcl_lnt_itext_edit.
             CLEAR t137.

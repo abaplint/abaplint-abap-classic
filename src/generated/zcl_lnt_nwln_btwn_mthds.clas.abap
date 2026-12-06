@@ -294,7 +294,7 @@ CLASS zcl_lnt_nwln_btwn_mthds IMPLEMENTATION.
         CONTINUE.
       ENDIF.
       DATA t89 TYPE f.
-      t89 = CONV f( 0 ).
+      t89 = 0.
       DO.
         DATA(t91) = VALUE abap_bool( ).
         DATA(t92) = VALUE abap_bool( ).

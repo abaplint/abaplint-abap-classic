@@ -65,7 +65,7 @@ CLASS zcl_lnt_combi IMPLEMENTATION.
     DATA t2 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     t2 = i_runnable->list_keywords( ).
     DATA t6 TYPE f.
-    t6 = CONV f( -1 ).
+    t6 = -1.
     DATA t8 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     t8 = t2.
     DATA t10 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.

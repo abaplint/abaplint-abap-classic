@@ -46,16 +46,14 @@ CLASS zcl_lnt_unknown_type IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_error.
-    DATA(t1) = CONV string( me->error ).
-    result = t1.
+    result = me->error.
 
   ENDMETHOD.
 
   METHOD t_t_i_s_a_ty_bs_un_ty_ts_un_ty.
     DATA(t2) = |Unknown type: |.
-    DATA(t3) = CONV string( me->error ).
     DATA(t4) = strlen( t2 ).
-    result = |{ t2 }{ t3 }|.
+    result = |{ t2 }{ me->error }|.
 
   ENDMETHOD.
 
@@ -64,9 +62,8 @@ CLASS zcl_lnt_unknown_type IMPLEMENTATION.
     DATA t2 TYPE REF TO zcl_lnt_builtin_e8b3bd7e.
     DATA(t5) = VALUE string( ).
     DATA(t6) = |unknown, generic: |.
-    DATA(t7) = CONV string( me->error ).
     DATA(t8) = strlen( t6 ).
-    t5 = |{ t6 }{ t7 }|.
+    t5 = |{ t6 }{ me->error }|.
     DATA(t9) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
     t9->has = abap_true.
     t9->value = t5.

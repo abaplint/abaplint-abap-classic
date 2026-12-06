@@ -44,7 +44,7 @@ CLASS zcl_lnt_lang_vers IMPLEMENTATION.
     DATA t3 TYPE i.
     DATA(t4) = CONV string( zcl_lnt_combi=>get_language_version( ) ).
     t3 = zcl_lnt_st_combi_module=>lang_version_ordinal( i_v = t4 ).
-    DATA(t6) = CONV string( me->lang_version ).
+    DATA(t6) = me->lang_version.
     IF xsdbool( t3 <= zcl_lnt_st_combi_module=>lang_version_ordinal( i_v = t6 ) ) = abap_true.
       result = me->runnable->run( i_r_f634 = t1 ).
       RETURN.
@@ -59,9 +59,8 @@ CLASS zcl_lnt_lang_vers IMPLEMENTATION.
     DATA t3 TYPE string.
     DATA t4 TYPE string.
     DATA(t5) = |Railroad.Sequence(Railroad.Comment("langver=|.
-    DATA(t6) = CONV string( me->lang_version ).
     DATA(t7) = strlen( t5 ).
-    t4 = |{ t5 }{ t6 }|.
+    t4 = |{ t5 }{ me->lang_version }|.
     DATA(t9) = strlen( t4 ).
     t3 = |{ t4 }{ |", \{\}), | }|.
     DATA t10 TYPE string.
@@ -101,7 +100,7 @@ CLASS zcl_lnt_lang_vers IMPLEMENTATION.
     DATA t12 TYPE i.
     DATA(t13) = CONV string( zcl_lnt_combi=>get_language_version( ) ).
     t12 = zcl_lnt_st_combi_module=>lang_version_ordinal( i_v = t13 ).
-    DATA(t15) = CONV string( me->lang_version ).
+    DATA(t15) = me->lang_version.
     IF xsdbool( t12 <= zcl_lnt_st_combi_module=>lang_version_ordinal( i_v = t15 ) ) = abap_true.
       t10 = me->runnable->run( i_r_f634 = t5 ).
     ELSE.

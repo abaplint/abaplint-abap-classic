@@ -2496,7 +2496,7 @@ CLASS zcl_lnt_check_subrc IMPLEMENTATION.
       DATA t42 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
       DATA(t45) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t45->has = abap_true.
-      t45->value = CONV f( 1 ).
+      t45->value = 1.
       t42 = t45.
       DATA(t47) = VALUE abap_bool( ).
       DATA(t48) = VALUE abap_bool( ).

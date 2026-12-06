@@ -286,7 +286,7 @@ CLASS zcl_lnt_ty_table_type IMPLEMENTATION.
       DATA t50 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
       DATA(t53) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t53->has = abap_true.
-      t53->value = CONV f( 0 ).
+      t53->value = 0.
       t50 = t53.
       DATA(t55) = VALUE abap_bool( ).
       DATA(t56) = VALUE abap_bool( ).

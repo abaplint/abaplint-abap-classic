@@ -17,9 +17,9 @@ CLASS zcl_lnt_cds_lexer IMPLEMENTATION.
     DATA t4 TYPE i.
     t4 = 0.
     DATA t6 TYPE f.
-    t6 = CONV f( 1 ).
+    t6 = 1.
     DATA t8 TYPE f.
-    t8 = CONV f( 1 ).
+    t8 = 1.
     DATA t10 TYPE string.
     t10 = ||.
     DATA t12 TYPE REF TO zcl_lnt_stream.
@@ -1451,7 +1451,7 @@ CLASS zcl_lnt_cds_lexer IMPLEMENTATION.
                 t10 = ||.
                 DATA(t1069) = CONV f( 1 ).
                 t6 = t6 + t1069.
-                t8 = CONV f( 0 ).
+                t8 = 0.
               ELSE.
                 IF xsdbool( t32 = |;| ) = abap_true.
                   DATA t1075 TYPE REF TO zcl_lnt_cd_result.

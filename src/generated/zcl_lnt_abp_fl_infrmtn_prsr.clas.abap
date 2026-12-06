@@ -198,7 +198,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
           DATA t38 TYPE REF TO zcl_lnt_fi_identifier.
           DATA t39 TYPE REF TO zcl_lnt_abstract_token.
           t39 = t22.
-          DATA(t41) = CONV string( me->filename ).
+          DATA(t41) = me->filename.
           t38 = NEW zcl_lnt_fi_identifier( i_token = t39 i_filename = t41 ).
           t12->load( ).
           APPEND t38 TO t12->items.
@@ -214,7 +214,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t52 TYPE REF TO zcl_lnt_inf_clss_implmnttn.
       DATA t53 TYPE string.
       t53 = t42->str.
-      DATA(t62) = CONV string( me->filename ).
+      DATA(t62) = me->filename.
       t52 = NEW zcl_lnt_inf_clss_implmnttn( i_name = t53 i_identifier = NEW zcl_lnt_fi_identifier( i_token = t42 i_filename = t62 ) i_methods = t12 ).
       CREATE OBJECT t52->zlnt_view_ownkeys_b0e8086400eb.
       t52->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.
@@ -294,7 +294,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t36 TYPE REF TO zcl_lnt_abstract_token.
       t36 = t28.
       t34 = t36->str.
-      DATA(t43) = CONV string( me->filename ).
+      DATA(t43) = me->filename.
       t33 = NEW zcl_lnt_info_form_definition( i_name = t34 i_identifier = NEW zcl_lnt_fi_identifier( i_token = t28 i_filename = t43 ) ).
       CREATE OBJECT t33->zlnt_view_ownkeys_b0e8086400eb.
       t33->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.
@@ -422,7 +422,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       t74 = t32->str.
       DATA t80 TYPE REF TO zcl_lnt_fi_identifier.
       CLEAR t80.
-      DATA(t83) = CONV string( me->filename ).
+      DATA(t83) = me->filename.
       t80 = NEW zcl_lnt_fi_identifier( i_token = t32 i_filename = t83 ).
       DATA t84 TYPE REF TO zlnt_runtime_opti_7f2541396f43.
       CLEAR t84.
@@ -1067,7 +1067,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t300 TYPE string.
       t300 = t12->str.
       DATA t306 TYPE REF TO zcl_lnt_fi_identifier.
-      DATA(t309) = CONV string( me->filename ).
+      DATA(t309) = me->filename.
       t306 = NEW zcl_lnt_fi_identifier( i_token = t12 i_filename = t309 ).
       DATA t310 TYPE REF TO zlnt_runtime_opti_7f2541396f43.
       CLEAR t310.
@@ -1740,7 +1740,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t36 TYPE string.
       t36 = t22->str.
       DATA t42 TYPE REF TO zcl_lnt_fi_identifier.
-      DATA(t45) = CONV string( me->filename ).
+      DATA(t45) = me->filename.
       t42 = NEW zcl_lnt_fi_identifier( i_token = t22 i_filename = t45 ).
       DATA t46 TYPE f.
       DATA t47 TYPE f.
@@ -1951,7 +1951,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t111 TYPE string.
       t111 = t82.
       DATA t113 TYPE REF TO zcl_lnt_fi_identifier.
-      DATA(t116) = CONV string( me->filename ).
+      DATA(t116) = me->filename.
       t113 = NEW zcl_lnt_fi_identifier( i_token = t22 i_filename = t116 ).
       DATA t118 TYPE f.
       t118 = t2.
@@ -2069,7 +2069,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t43 TYPE string.
       t43 = t35->str.
       DATA t49 TYPE REF TO zcl_lnt_fi_identifier.
-      DATA(t52) = CONV string( me->filename ).
+      DATA(t52) = me->filename.
       t49 = NEW zcl_lnt_fi_identifier( i_token = t35 i_filename = t52 ).
       DATA(t55) = VALUE abap_bool( ).
       DATA(t57) = VALUE i( ).
@@ -2186,7 +2186,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t100 TYPE string.
       t100 = t92->str.
       DATA t106 TYPE REF TO zcl_lnt_fi_identifier.
-      DATA(t109) = CONV string( me->filename ).
+      DATA(t109) = me->filename.
       t106 = NEW zcl_lnt_fi_identifier( i_token = t92 i_filename = t109 ).
       DATA(t112) = VALUE abap_bool( ).
       DATA(t114) = VALUE i( ).
@@ -2302,7 +2302,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t157 TYPE string.
       t157 = t149->str.
       DATA t163 TYPE REF TO zcl_lnt_fi_identifier.
-      DATA(t166) = CONV string( me->filename ).
+      DATA(t166) = me->filename.
       t163 = NEW zcl_lnt_fi_identifier( i_token = t149 i_filename = t166 ).
       DATA t172 TYPE f.
       t172 = t2.
@@ -2441,7 +2441,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
       DATA t59 TYPE REF TO zcl_lnt_fi_identifier.
       DATA t61 TYPE REF TO zcl_lnt_abstract_token.
       t61 = t22.
-      DATA(t63) = CONV string( me->filename ).
+      DATA(t63) = me->filename.
       t59 = NEW zcl_lnt_fi_identifier( i_token = t61 i_filename = t63 ).
       DATA(t64) = VALUE abap_bool( ).
       DATA t67 TYPE REF TO zcl_lnt_expression_node.
@@ -2722,7 +2722,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
           t36 = t37.
           DATA t49 TYPE REF TO zcl_lnt_abstract_token.
           t49 = t19.
-          DATA(t51) = CONV string( me->filename ).
+          DATA(t51) = me->filename.
           t35 = NEW zcl_lnt_info_method_parameter( i_name = t36 i_identifier = NEW zcl_lnt_fi_identifier( i_token = t49 i_filename = t51 ) i_direction = |importing| ).
           CREATE OBJECT t35->zlnt_view_ownkeys_b0e8086400eb.
           t35->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.
@@ -2818,7 +2818,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
           t95 = t96.
           DATA t108 TYPE REF TO zcl_lnt_abstract_token.
           t108 = t78.
-          DATA(t110) = CONV string( me->filename ).
+          DATA(t110) = me->filename.
           t94 = NEW zcl_lnt_info_method_parameter( i_name = t95 i_identifier = NEW zcl_lnt_fi_identifier( i_token = t108 i_filename = t110 ) i_direction = |exporting| ).
           CREATE OBJECT t94->zlnt_view_ownkeys_b0e8086400eb.
           t94->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.
@@ -2914,7 +2914,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
           t154 = t155.
           DATA t167 TYPE REF TO zcl_lnt_abstract_token.
           t167 = t137.
-          DATA(t169) = CONV string( me->filename ).
+          DATA(t169) = me->filename.
           t153 = NEW zcl_lnt_info_method_parameter( i_name = t154 i_identifier = NEW zcl_lnt_fi_identifier( i_token = t167 i_filename = t169 ) i_direction = |changing| ).
           CREATE OBJECT t153->zlnt_view_ownkeys_b0e8086400eb.
           t153->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.
@@ -2982,7 +2982,7 @@ CLASS zcl_lnt_abp_fl_infrmtn_prsr IMPLEMENTATION.
         t205 = t206.
         DATA t218 TYPE REF TO zcl_lnt_abstract_token.
         t218 = t187.
-        DATA(t220) = CONV string( me->filename ).
+        DATA(t220) = me->filename.
         t204 = NEW zcl_lnt_info_method_parameter( i_name = t205 i_identifier = NEW zcl_lnt_fi_identifier( i_token = t218 i_filename = t220 ) i_direction = |returning| ).
         CREATE OBJECT t204->zlnt_view_ownkeys_b0e8086400eb.
         t204->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.

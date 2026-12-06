@@ -160,7 +160,7 @@ CLASS zcl_lnt_line_length IMPLEMENTATION.
     IF t9 = abap_true.
       DATA(t24) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t24->has = abap_true.
-      t24->value = CONV f( 10 ).
+      t24->value = 10.
       t6 = t24.
     ENDIF.
     DATA t26 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.

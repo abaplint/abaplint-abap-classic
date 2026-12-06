@@ -29,11 +29,11 @@ CLASS zcl_lnt_line_length_conf IMPLEMENTATION.
     ENDIF.
     DATA(t2) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t2->has = abap_true.
-    t2->value = CONV f( 120 ).
+    t2->value = 120.
     me->zlnt_view_write_s_f8dfe74665cb( p0 = t2 ).
     DATA(t4) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t4->has = abap_true.
-    t4->value = CONV f( 10 ).
+    t4->value = 10.
     me->zlnt_view_write_s_4f101c7fcda5( p0 = t4 ).
   ENDMETHOD.
 

@@ -169,7 +169,7 @@ CLASS zcl_lnt_check_ddic IMPLEMENTATION.
       DATA t8 TYPE REF TO zcl_lnt_position.
       DATA(t11) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t11->has = abap_true.
-      t11->value = CONV f( 1 ).
+      t11->value = 1.
       t8 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t11 ).
       DATA(t12) = VALUE string( ).
       DATA(t14) = VALUE string( ).

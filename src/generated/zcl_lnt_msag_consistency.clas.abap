@@ -177,7 +177,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
         DATA t72 TYPE REF TO zcl_lnt_position.
         DATA(t75) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t75->has = abap_true.
-        t75->value = CONV f( 1 ).
+        t75->value = 1.
         t72 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t75 ).
         DATA t77 TYPE REF TO zcl_lnt_issue.
         CLEAR t77.
@@ -291,7 +291,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
         DATA t154 TYPE REF TO zcl_lnt_position.
         DATA(t157) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t157->has = abap_true.
-        t157->value = CONV f( 1 ).
+        t157->value = 1.
         t154 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t157 ).
         DATA t159 TYPE REF TO zcl_lnt_issue.
         CLEAR t159.
@@ -408,7 +408,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
         DATA t241 TYPE REF TO zcl_lnt_position.
         DATA(t244) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t244->has = abap_true.
-        t244->value = CONV f( 1 ).
+        t244->value = 1.
         t241 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t244 ).
         DATA t246 TYPE REF TO zcl_lnt_issue.
         CLEAR t246.
@@ -522,7 +522,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
         DATA t320 TYPE REF TO zcl_lnt_position.
         DATA(t323) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t323->has = abap_true.
-        t323->value = CONV f( 1 ).
+        t323->value = 1.
         t320 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t323 ).
         DATA t325 TYPE REF TO zcl_lnt_issue.
         CLEAR t325.
@@ -698,7 +698,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
           DATA t459 TYPE REF TO zcl_lnt_position.
           DATA(t462) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t462->has = abap_true.
-          t462->value = CONV f( 1 ).
+          t462->value = 1.
           t459 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t462 ).
           DATA t464 TYPE REF TO zcl_lnt_issue.
           CLEAR t464.
@@ -803,7 +803,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
           t2->save( ).
         ENDIF.
         DATA t522 TYPE int8.
-        t522 = CONV int8( 1 ).
+        t522 = 1.
         DO.
           IF xsdbool( t522 <= t390 ) = abap_false.
             EXIT.
@@ -847,7 +847,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
             DATA t567 TYPE REF TO zcl_lnt_position.
             DATA(t570) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
             t570->has = abap_true.
-            t570->value = CONV f( 1 ).
+            t570->value = 1.
             t567 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t570 ).
             DATA t572 TYPE REF TO zcl_lnt_issue.
             CLEAR t572.
@@ -995,7 +995,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
         DATA t684 TYPE REF TO zcl_lnt_position.
         DATA(t687) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t687->has = abap_true.
-        t687->value = CONV f( 1 ).
+        t687->value = 1.
         t684 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t687 ).
         DATA t689 TYPE REF TO zcl_lnt_issue.
         CLEAR t689.
@@ -1197,7 +1197,7 @@ CLASS zcl_lnt_msag_consistency IMPLEMENTATION.
       DATA t825 TYPE REF TO zcl_lnt_position.
       DATA(t828) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t828->has = abap_true.
-      t828->value = CONV f( 1 ).
+      t828->value = 1.
       t825 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t828 ).
       DATA t830 TYPE REF TO zcl_lnt_issue.
       DATA t831 TYPE REF TO zif_lnt_file.

@@ -39,8 +39,7 @@ CLASS zcl_lnt_slct_prfrmnc_cnf IMPLEMENTATION.
     t4->value = abap_true.
     me->zlnt_view_write_s_a4ca4c661bb3( p0 = t4 ).
     DATA t5 TYPE f.
-    DATA(t6) = CONV i( zcl_lnt_slct_prfrmnc_mdl=>default_columns ).
-    t5 = t6.
+    t5 = zcl_lnt_slct_prfrmnc_mdl=>default_columns.
     DATA(t7) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t7->has = abap_true.
     t7->value = t5.

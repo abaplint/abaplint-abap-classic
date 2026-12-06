@@ -34,8 +34,7 @@ CLASS zcl_lnt_class_attribute IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_visibility.
-    DATA(t1) = CONV f( me->visibility ).
-    result = t1.
+    result = me->visibility.
 
   ENDMETHOD.
 

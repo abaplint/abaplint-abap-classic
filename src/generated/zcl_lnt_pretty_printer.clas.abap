@@ -247,7 +247,7 @@ CLASS zcl_lnt_pretty_printer IMPLEMENTATION.
       IF t13 = abap_true.
         CONTINUE.
       ENDIF.
-      DATA(t38) = CONV string( me->result_9728 ).
+      DATA(t38) = me->result_9728.
       DATA(t39) = me->config.
       me->result_9728 = NEW zcl_lnt_fix_case( i_file_contents = t38 i_config = t39 )->execute( i_statement = t8 ).
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `result`.
@@ -257,11 +257,10 @@ CLASS zcl_lnt_pretty_printer IMPLEMENTATION.
     t45 = me->options.
     t44 = NEW zcl_lnt_indent( i_options = t45 ).
     DATA(t51) = me->file.
-    DATA(t52) = CONV string( me->result_9728 ).
+    DATA(t52) = me->result_9728.
     me->result_9728 = t44->execute( i_original = t51 i_modified = t52 ).
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `result`.
-    DATA(t53) = CONV string( me->result_9728 ).
-    result = t53.
+    result = me->result_9728.
 
   ENDMETHOD.
 

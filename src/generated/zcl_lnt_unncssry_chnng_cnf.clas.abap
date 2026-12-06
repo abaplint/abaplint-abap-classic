@@ -29,7 +29,7 @@ CLASS zcl_lnt_unncssry_chnng_cnf IMPLEMENTATION.
     ENDIF.
     DATA(t2) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t2->has = abap_true.
-    t2->value = CONV f( 10 ).
+    t2->value = 10.
     me->zlnt_view_write_s_426a57b58706( p0 = t2 ).
     me->zlnt_view_write_s_7e1445bc275b( p0 = abap_true ).
   ENDMETHOD.

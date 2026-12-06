@@ -143,7 +143,7 @@ CLASS zcl_lnt_reduce_procedural_code IMPLEMENTATION.
     ENDIF.
     DATA t16 TYPE REF TO zcl_lnt_statement_node.
     DATA t18 TYPE f.
-    t18 = CONV f( 0 ).
+    t18 = 0.
     DATA t20 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t20 = t1->statements.
     DATA t25 TYPE REF TO zcl_lnt_statement_node.
@@ -181,7 +181,7 @@ CLASS zcl_lnt_reduce_procedural_code IMPLEMENTATION.
       ENDIF.
       IF t30 = abap_true.
         t16 = t25.
-        t18 = CONV f( 0 ).
+        t18 = 0.
       ELSE.
         DATA t42 TYPE abap_bool.
         DATA t43 TYPE abap_bool.

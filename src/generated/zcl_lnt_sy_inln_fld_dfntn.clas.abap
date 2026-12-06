@@ -129,10 +129,9 @@ CLASS zcl_lnt_sy_inln_fld_dfntn IMPLEMENTATION.
       t160->load( ).
       APPEND t162 TO t160->items.
       t160->save( ).
-      DATA(t171) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t172) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t172->has = abap_true.
-      t172->value = t171.
+      t172->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t174 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t172 i_qualified_name = t174 ).
       RETURN.

@@ -32,8 +32,7 @@ CLASS zcl_lnt_position IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_row.
-    DATA(t1) = CONV f( me->row ).
-    result = t1.
+    result = me->row.
 
   ENDMETHOD.
 
@@ -41,14 +40,12 @@ CLASS zcl_lnt_position IMPLEMENTATION.
     DATA(t1) = i_p.
     DATA t2 TYPE abap_bool.
     DATA t3 TYPE abap_bool.
-    DATA(t4) = CONV f( me->row ).
-    t3 = xsdbool( t4 > t1->row ).
+    t3 = xsdbool( me->row > t1->row ).
     t2 = t3.
     IF t3 = abap_false.
       DATA t7 TYPE abap_bool.
       DATA t8 TYPE abap_bool.
-      DATA(t9) = CONV f( me->row ).
-      t8 = xsdbool( t9 = t1->row ).
+      t8 = xsdbool( me->row = t1->row ).
       t7 = t8.
       IF t8 = abap_true.
         DATA(t13) = me->col.
@@ -66,8 +63,7 @@ CLASS zcl_lnt_position IMPLEMENTATION.
     DATA(t1) = i_p.
     DATA t2 TYPE abap_bool.
     DATA t3 TYPE abap_bool.
-    DATA(t4) = CONV f( me->row ).
-    t3 = xsdbool( t4 = t1->row ).
+    t3 = xsdbool( me->row = t1->row ).
     t2 = t3.
     IF t3 = abap_true.
       DATA(t11) = me->col.
@@ -83,14 +79,12 @@ CLASS zcl_lnt_position IMPLEMENTATION.
     DATA(t1) = i_p.
     DATA t2 TYPE abap_bool.
     DATA t3 TYPE abap_bool.
-    DATA(t4) = CONV f( me->row ).
-    t3 = xsdbool( t4 < t1->row ).
+    t3 = xsdbool( me->row < t1->row ).
     t2 = t3.
     IF t3 = abap_false.
       DATA t7 TYPE abap_bool.
       DATA t8 TYPE abap_bool.
-      DATA(t9) = CONV f( me->row ).
-      t8 = xsdbool( t9 = t1->row ).
+      t8 = xsdbool( me->row = t1->row ).
       t7 = t8.
       IF t8 = abap_true.
         DATA(t13) = me->col.
@@ -116,14 +110,12 @@ CLASS zcl_lnt_position IMPLEMENTATION.
       t7 = t2.
       DATA t9 TYPE abap_bool.
       DATA t10 TYPE abap_bool.
-      DATA(t11) = CONV f( me->row ).
-      t10 = xsdbool( t11 < t7->row ).
+      t10 = xsdbool( me->row < t7->row ).
       t9 = t10.
       IF t10 = abap_false.
         DATA t14 TYPE abap_bool.
         DATA t15 TYPE abap_bool.
-        DATA(t16) = CONV f( me->row ).
-        t15 = xsdbool( t16 = t7->row ).
+        t15 = xsdbool( me->row = t7->row ).
         t14 = t15.
         IF t15 = abap_true.
           DATA(t20) = me->col.

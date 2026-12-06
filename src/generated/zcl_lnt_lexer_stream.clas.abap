@@ -32,35 +32,30 @@ CLASS zcl_lnt_lexer_stream IMPLEMENTATION.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `offset`.
     me->raw = t1.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `raw`.
-    me->row = CONV f( 0 ).
+    me->row = 0.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `row`.
-    me->col = CONV f( 0 ).
+    me->col = 0.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `col`.
   ENDMETHOD.
 
   METHOD advance.
     DATA(t2) = VALUE i( ).
     DATA(t3) = VALUE f( ).
-    DATA(t5) = CONV i( me->offset ).
-    IF xsdbool( t5 < 0 ) = abap_true.
+    IF xsdbool( me->offset < 0 ) = abap_true.
       DATA t7 TYPE f.
-      DATA(t8) = CONV i( zcl_lnt_lexer_stream_module=>nl ).
-      t7 = t8.
+      t7 = zcl_lnt_lexer_stream_module=>nl.
       t3 = t7.
     ELSE.
       DATA(t9) = VALUE f( ).
-      DATA(t11) = CONV i( me->offset ).
-      DATA(t13) = CONV string( me->raw ).
-      IF xsdbool( t11 >= strlen( t13 ) ) = abap_true.
+      IF xsdbool( me->offset >= strlen( me->raw ) ) = abap_true.
         DATA t15 TYPE f.
-        DATA(t16) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-        t15 = t16.
+        t15 = zcl_lnt_lexer_stream_module=>eof.
         t9 = t15.
       ELSE.
         DATA(t17) = VALUE f( ).
         DATA(t18) = VALUE i( ).
-        DATA(t19) = CONV string( me->raw ).
-        DATA(t20) = CONV i( me->offset ).
+        DATA(t19) = me->raw.
+        DATA(t20) = me->offset.
         DATA(t21) = strlen( t19 ).
         IF t20 < 0 OR t20 >= t21.
           RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
@@ -90,64 +85,54 @@ CLASS zcl_lnt_lexer_stream IMPLEMENTATION.
       t3 = t9.
     ENDIF.
     t2 = t3.
-    DATA(t28) = CONV i( zcl_lnt_lexer_stream_module=>nl ).
+    DATA(t28) = zcl_lnt_lexer_stream_module=>nl.
     IF xsdbool( t2 = t28 ) = abap_true.
-      me->col = CONV f( 1 ).
+      me->col = 1.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `col`.
-      DATA(t31) = CONV f( me->row ).
       DATA(t32) = CONV f( 1 ).
-      me->row = t31 + t32.
+      me->row = me->row + t32.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `row`.
     ENDIF.
-    DATA(t34) = CONV i( me->offset ).
-    DATA(t36) = CONV string( me->raw ).
-    IF xsdbool( t34 = strlen( t36 ) ) = abap_true.
-      DATA(t39) = CONV f( me->col ).
+    IF xsdbool( me->offset = strlen( me->raw ) ) = abap_true.
       DATA(t40) = CONV f( 1 ).
-      me->col = t39 - t40.
+      me->col = me->col - t40.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `col`.
       result = abap_false.
       RETURN.
     ENDIF.
-    DATA(t43) = CONV f( me->col ).
     DATA(t44) = CONV f( 1 ).
-    me->col = t43 + t44.
+    me->col = me->col + t44.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `col`.
-    DATA(t46) = CONV i( me->offset ).
     DATA(t47) = 1.
-    me->offset = t46 + t47.
+    me->offset = me->offset + t47.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `offset`.
     result = abap_true.
 
   ENDMETHOD.
 
   METHOD get_col.
-    DATA(t1) = CONV f( me->col ).
-    result = t1.
+    result = me->col.
 
   ENDMETHOD.
 
   METHOD get_row.
-    DATA(t1) = CONV f( me->row ).
-    result = t1.
+    result = me->row.
 
   ENDMETHOD.
 
   METHOD prev_char.
     DATA t1 TYPE i.
-    DATA(t3) = CONV i( me->offset ).
     DATA(t4) = 1.
-    t1 = t3 - t4.
+    t1 = me->offset - t4.
     IF xsdbool( t1 < 0 ) = abap_true.
       DATA t8 TYPE f.
-      DATA(t9) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-      t8 = t9.
+      t8 = zcl_lnt_lexer_stream_module=>eof.
       result = t8.
       RETURN.
     ENDIF.
     DATA(t10) = VALUE f( ).
     DATA(t11) = VALUE i( ).
-    DATA(t12) = CONV string( me->raw ).
+    DATA(t12) = me->raw.
     DATA(t14) = strlen( t12 ).
     IF t1 < 0 OR t1 >= t14.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
@@ -178,19 +163,17 @@ CLASS zcl_lnt_lexer_stream IMPLEMENTATION.
 
   METHOD prev_prev_char.
     DATA t1 TYPE i.
-    DATA(t3) = CONV i( me->offset ).
     DATA(t4) = 2.
-    t1 = t3 - t4.
+    t1 = me->offset - t4.
     IF xsdbool( t1 < 0 ) = abap_true.
       DATA t8 TYPE f.
-      DATA(t9) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-      t8 = t9.
+      t8 = zcl_lnt_lexer_stream_module=>eof.
       result = t8.
       RETURN.
     ENDIF.
     DATA(t10) = VALUE f( ).
     DATA(t11) = VALUE i( ).
-    DATA(t12) = CONV string( me->raw ).
+    DATA(t12) = me->raw.
     DATA(t14) = strlen( t12 ).
     IF t1 < 0 OR t1 >= t14.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
@@ -220,28 +203,23 @@ CLASS zcl_lnt_lexer_stream IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD current_char.
-    DATA(t2) = CONV i( me->offset ).
-    IF xsdbool( t2 < 0 ) = abap_true.
+    IF xsdbool( me->offset < 0 ) = abap_true.
       DATA t4 TYPE f.
-      DATA(t5) = CONV i( zcl_lnt_lexer_stream_module=>nl ).
-      t4 = t5.
+      t4 = zcl_lnt_lexer_stream_module=>nl.
       result = t4.
       RETURN.
     ENDIF.
-    DATA(t7) = CONV i( me->offset ).
-    DATA(t9) = CONV string( me->raw ).
-    IF xsdbool( t7 >= strlen( t9 ) ) = abap_true.
+    IF xsdbool( me->offset >= strlen( me->raw ) ) = abap_true.
       DATA t11 TYPE f.
-      DATA(t12) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-      t11 = t12.
+      t11 = zcl_lnt_lexer_stream_module=>eof.
       result = t11.
       RETURN.
     ENDIF.
 
     DATA(t13) = VALUE f( ).
     DATA(t14) = VALUE i( ).
-    DATA(t15) = CONV string( me->raw ).
-    DATA(t16) = CONV i( me->offset ).
+    DATA(t15) = me->raw.
+    DATA(t16) = me->offset.
     DATA(t17) = strlen( t15 ).
     IF t16 < 0 OR t16 >= t17.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
@@ -273,23 +251,20 @@ CLASS zcl_lnt_lexer_stream IMPLEMENTATION.
   METHOD next_char.
     DATA t1 TYPE int8.
     DATA t3 TYPE int8.
-    DATA(t4) = CONV i( me->offset ).
-    t3 = t4.
+    t3 = me->offset.
     DATA(t5) = CONV int8( 1 ).
     t1 = t3 + t5.
     DATA t8 TYPE int8.
-    DATA(t10) = CONV string( me->raw ).
-    t8 = strlen( t10 ).
+    t8 = strlen( me->raw ).
     IF xsdbool( t1 >= t8 ) = abap_true.
       DATA t12 TYPE f.
-      DATA(t13) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-      t12 = t13.
+      t12 = zcl_lnt_lexer_stream_module=>eof.
       result = t12.
       RETURN.
     ENDIF.
     DATA(t14) = VALUE f( ).
     DATA(t15) = VALUE i( ).
-    DATA(t16) = CONV string( me->raw ).
+    DATA(t16) = me->raw.
     DATA t17 TYPE i.
     t17 = t1.
     DATA(t19) = strlen( t16 ).
@@ -323,23 +298,20 @@ CLASS zcl_lnt_lexer_stream IMPLEMENTATION.
   METHOD next_next_char.
     DATA t1 TYPE int8.
     DATA t3 TYPE int8.
-    DATA(t4) = CONV i( me->offset ).
-    t3 = t4.
+    t3 = me->offset.
     DATA(t5) = CONV int8( 2 ).
     t1 = t3 + t5.
     DATA t8 TYPE int8.
-    DATA(t10) = CONV string( me->raw ).
-    t8 = strlen( t10 ).
+    t8 = strlen( me->raw ).
     IF xsdbool( t1 >= t8 ) = abap_true.
       DATA t12 TYPE f.
-      DATA(t13) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-      t12 = t13.
+      t12 = zcl_lnt_lexer_stream_module=>eof.
       result = t12.
       RETURN.
     ENDIF.
     DATA(t14) = VALUE f( ).
     DATA(t15) = VALUE i( ).
-    DATA(t16) = CONV string( me->raw ).
+    DATA(t16) = me->raw.
     DATA t17 TYPE i.
     t17 = t1.
     DATA(t19) = strlen( t16 ).
@@ -380,20 +352,18 @@ CLASS zcl_lnt_lexer_stream IMPLEMENTATION.
     t2 = t3.
     IF t3 = abap_false.
       DATA t8 TYPE f.
-      DATA(t10) = CONV string( me->raw ).
-      t8 = strlen( t10 ).
+      t8 = strlen( me->raw ).
       t2 = xsdbool( t1 >= t8 ).
     ENDIF.
     IF t2 = abap_true.
       DATA t12 TYPE f.
-      DATA(t13) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-      t12 = t13.
+      t12 = zcl_lnt_lexer_stream_module=>eof.
       result = t12.
       RETURN.
     ENDIF.
     DATA(t14) = VALUE f( ).
     DATA(t15) = VALUE i( ).
-    DATA(t16) = CONV string( me->raw ).
+    DATA(t16) = me->raw.
     DATA(t17) = VALUE i( ).
     IF t1 > range_i32_upper.
       t17 = range_i32_upper.
@@ -431,15 +401,13 @@ CLASS zcl_lnt_lexer_stream IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_raw.
-    DATA(t1) = CONV string( me->raw ).
-    result = t1.
+    result = me->raw.
 
   ENDMETHOD.
 
   METHOD get_offset.
     DATA t1 TYPE f.
-    DATA(t2) = CONV i( me->offset ).
-    t1 = t2.
+    t1 = me->offset.
     result = t1.
 
   ENDMETHOD.

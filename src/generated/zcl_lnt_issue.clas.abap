@@ -58,7 +58,7 @@ CLASS zcl_lnt_issue IMPLEMENTATION.
     t12 = me->data_56cc->start->col.
     DATA(t19) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t19->has = abap_true.
-    t19->value = CONV f( 1 ).
+    t19->value = 1.
     IF zlnt_runtime_numb_290eb04a9758=>compare( left = t12 right = t19 op = `<` ) = abap_true.
       DATA t20 TYPE REF TO zlnt_exception_cl_30eec8e8805d.
       DATA t21 TYPE REF TO zcl_lnt_builtin_e8b3bd7e.
@@ -96,7 +96,7 @@ CLASS zcl_lnt_issue IMPLEMENTATION.
     t30 = me->data_56cc->end->col.
     DATA(t37) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t37->has = abap_true.
-    t37->value = CONV f( 1 ).
+    t37->value = 1.
     IF zlnt_runtime_numb_290eb04a9758=>compare( left = t30 right = t37 op = `<` ) = abap_true.
       DATA t38 TYPE REF TO zlnt_exception_cl_30eec8e8805d.
       DATA t39 TYPE REF TO zcl_lnt_builtin_e8b3bd7e.
@@ -144,7 +144,7 @@ CLASS zcl_lnt_issue IMPLEMENTATION.
     DATA t7 TYPE REF TO zcl_lnt_position.
     DATA(t10) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t10->has = abap_true.
-    t10->value = CONV f( 1 ).
+    t10->value = 1.
     t7 = NEW zcl_lnt_position( i_row = t2 i_col = t10 ).
     DATA t12 TYPE REF TO zcl_lnt_position.
     DATA(t14) = VALUE f( ).

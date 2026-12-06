@@ -251,7 +251,7 @@ CLASS zcl_lnt_easy_to_find_messages IMPLEMENTATION.
           DATA t73 TYPE REF TO zcl_lnt_position.
           DATA(t76) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t76->has = abap_true.
-          t76->value = CONV f( 1 ).
+          t76->value = 1.
           t73 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t76 ).
           DATA t78 TYPE REF TO zcl_lnt_issue.
           CLEAR t78.
@@ -379,7 +379,7 @@ CLASS zcl_lnt_easy_to_find_messages IMPLEMENTATION.
             DATA t157 TYPE REF TO zcl_lnt_position.
             DATA(t160) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
             t160->has = abap_true.
-            t160->value = CONV f( 1 ).
+            t160->value = 1.
             t157 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t160 ).
             DATA t162 TYPE REF TO zcl_lnt_issue.
             CLEAR t162.

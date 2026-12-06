@@ -328,15 +328,14 @@ CLASS zcl_lnt_sy_clss_implmnttn IMPLEMENTATION.
       DATA t323 TYPE REF TO zcl_lnt_lx_identifier.
       DATA(t327) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t327->has = abap_true.
-      t327->value = CONV f( 1 ).
+      t327->value = 1.
       t323 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t327 ) i_str = |super| ).
-      DATA(t329) = CONV string( zcl_lnt_built_in=>filename ).
       DATA t331 TYPE REF TO zcl_lnt_fi_identifier.
       t331 ?= t248.
       DATA t334 TYPE REF TO zcl_lnt_abstract_type_data.
       DATA t335 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       DATA t336 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
-      t319 = NEW zcl_lnt_typed_identifier( i_token = t323 i_filename = t329 i_type_9913 = NEW zcl_lnt_object_reference_type( i_id = t331 i_extra = t334 ) i_meta = t335 i_value = t336 ).
+      t319 = NEW zcl_lnt_typed_identifier( i_token = t323 i_filename = zcl_lnt_built_in=>filename i_type_9913 = NEW zcl_lnt_object_reference_type( i_id = t331 i_extra = t334 ) i_meta = t335 i_value = t336 ).
       DATA t341 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
       IF xsdbool( t319 IS INITIAL ) = abap_true.
       ELSE.
@@ -394,16 +393,15 @@ CLASS zcl_lnt_sy_clss_implmnttn IMPLEMENTATION.
       DATA t385 TYPE REF TO zcl_lnt_lx_identifier.
       DATA(t389) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t389->has = abap_true.
-      t389->value = CONV f( 1 ).
+      t389->value = 1.
       t385 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t389 ) i_str = |super| ).
-      DATA(t391) = CONV string( zcl_lnt_built_in=>filename ).
       DATA(t396) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t396->has = abap_true.
       t396->value = |noSuperClass|.
       DATA t398 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       DATA t399 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       DATA t400 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
-      t381 = NEW zcl_lnt_typed_identifier( i_token = t385 i_filename = t391 i_type_9913 = zcl_lnt_void_type=>get_db65( i_voided = t396 i_qualified_name = t398 ) i_meta = t399 i_value = t400 ).
+      t381 = NEW zcl_lnt_typed_identifier( i_token = t385 i_filename = zcl_lnt_built_in=>filename i_type_9913 = zcl_lnt_void_type=>get_db65( i_voided = t396 i_qualified_name = t398 ) i_meta = t399 i_value = t400 ).
       DATA t405 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
       IF xsdbool( t381 IS INITIAL ) = abap_true.
       ELSE.
@@ -461,15 +459,14 @@ CLASS zcl_lnt_sy_clss_implmnttn IMPLEMENTATION.
     DATA t449 TYPE REF TO zcl_lnt_lx_identifier.
     DATA(t453) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t453->has = abap_true.
-    t453->value = CONV f( 1 ).
+    t453->value = 1.
     t449 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t453 ) i_str = |me| ).
-    DATA(t455) = CONV string( zcl_lnt_built_in=>filename ).
     DATA t457 TYPE REF TO zcl_lnt_fi_identifier.
     t457 ?= t86.
     DATA t460 TYPE REF TO zcl_lnt_abstract_type_data.
     DATA t461 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     DATA t462 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
-    t445 = NEW zcl_lnt_typed_identifier( i_token = t449 i_filename = t455 i_type_9913 = NEW zcl_lnt_object_reference_type( i_id = t457 i_extra = t460 ) i_meta = t461 i_value = t462 ).
+    t445 = NEW zcl_lnt_typed_identifier( i_token = t449 i_filename = zcl_lnt_built_in=>filename i_type_9913 = NEW zcl_lnt_object_reference_type( i_id = t457 i_extra = t460 ) i_meta = t461 i_value = t462 ).
     DATA t467 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
     IF xsdbool( t445 IS INITIAL ) = abap_true.
     ELSE.

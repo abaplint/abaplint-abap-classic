@@ -128,7 +128,7 @@ CLASS zcl_lnt_types_naming IMPLEMENTATION.
     DATA t5 TYPE REF TO zlnt_runtime_rege_5a210f82384e.
     CREATE OBJECT t5 TYPE zlnt_runtime_rege_5a210f82384e EXPORTING pattern = me->conf->zlnt_view_read_sr_b69864e1414b( ) flags = |i|.
     DATA t10 TYPE f.
-    t10 = CONV f( 0 ).
+    t10 = 0.
     IF xsdbool( t2 IS BOUND AND t2 IS INSTANCE OF zcl_lnt_ob_type_pool ) = abap_true.
       CREATE OBJECT result.
       RETURN.

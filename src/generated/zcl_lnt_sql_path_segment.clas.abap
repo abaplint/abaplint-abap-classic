@@ -494,8 +494,7 @@ CLASS zcl_lnt_sql_path_segment IMPLEMENTATION.
     t115 = zcl_lnt_st_combi_module=>ver( i_version_or_release = t117 i_first = t124 i_opts = t126 ).
     DATA t127 TYPE REF TO zif_lnt_statement_runnable.
     DATA t128 TYPE REF TO zif_lnt_statement_runnable.
-    DATA(t129) = CONV abap_bool( me->nws ).
-    IF t129 = abap_true.
+    IF me->nws = abap_true.
       DATA(t131) = zlnt_runtime_desc_78196487750d=>zlnt_member_d13_724b547adff3ae.
       t128 = zcl_lnt_st_combi_module=>tok( i_t = t131 ).
     ELSE.

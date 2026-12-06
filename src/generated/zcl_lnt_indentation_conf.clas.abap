@@ -59,7 +59,7 @@ CLASS zcl_lnt_indentation_conf IMPLEMENTATION.
     me->zlnt_view_write_s_0d6c8aa0d6b1( p0 = t9 ).
     DATA(t11) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t11->has = abap_true.
-    t11->value = CONV f( 10 ).
+    t11->value = 10.
     me->zlnt_view_write_s_af7e24cd0731( p0 = t11 ).
   ENDMETHOD.
 

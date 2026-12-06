@@ -20,14 +20,13 @@ CLASS zcl_lnt_memory_file IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_raw.
-    DATA(t1) = CONV string( me->raw ).
-    result = t1.
+    result = me->raw.
 
   ENDMETHOD.
 
   METHOD get_raw_rows.
     DATA t1 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
-    DATA(t2) = CONV string( me->raw ).
+    DATA(t2) = me->raw.
     DATA(t3) = |\n|.
     DATA(t4) = strlen( t2 ).
     DATA t5 TYPE i.

@@ -162,7 +162,7 @@ CLASS zcl_lnt_fm_glbl_prmtrs_obslt IMPLEMENTATION.
         DATA t52 TYPE REF TO zcl_lnt_position.
         DATA(t55) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t55->has = abap_true.
-        t55->value = CONV f( 1 ).
+        t55->value = 1.
         t52 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t55 ).
         DATA(t57) = VALUE string( ).
         DATA t58 TYPE REF TO zcl_lnt_irule_metadata.

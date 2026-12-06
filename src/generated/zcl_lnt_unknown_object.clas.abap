@@ -22,8 +22,7 @@ CLASS zcl_lnt_unknown_object IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_type.
-    DATA(t1) = CONV string( me->type_cba0 ).
-    result = t1.
+    result = me->type_cba0.
 
   ENDMETHOD.
 
@@ -60,7 +59,7 @@ CLASS zcl_lnt_unknown_object IMPLEMENTATION.
     DATA t2 TYPE REF TO zcl_lnt_position.
     DATA(t5) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t5->has = abap_true.
-    t5->value = CONV f( 1 ).
+    t5->value = 1.
     t2 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t5 ).
     DATA t7 TYPE REF TO zif_lnt_file.
     DATA t8 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.

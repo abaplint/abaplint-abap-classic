@@ -4642,7 +4642,7 @@ CLASS zcl_lnt_version_module IMPLEMENTATION.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
     ENDIF.
     DATA(t2930) = VALUE f( ).
-    t2930 = CONV f( -1 ).
+    t2930 = -1.
     DATA t2932 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t2932.
     DATA t2934 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
@@ -4849,7 +4849,7 @@ CLASS zcl_lnt_version_module IMPLEMENTATION.
     t2998 = NEW zlnt_runtime_map__201f3699a39e( ).
     DATA t3000 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     DATA(t3001) = VALUE f( ).
-    t3001 = CONV f( -1 ).
+    t3001 = -1.
     DATA t3003 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t3003.
     DATA t3005 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.

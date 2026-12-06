@@ -52,14 +52,12 @@ CLASS zcl_lnt_abstract_token IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_str.
-    DATA(t1) = CONV string( me->str ).
-    result = t1.
+    result = me->str.
 
   ENDMETHOD.
 
   METHOD get_upper_str.
-    DATA(t1) = CONV string( me->str_upper ).
-    result = t1.
+    result = me->str_upper.
 
   ENDMETHOD.
 
@@ -84,8 +82,7 @@ CLASS zcl_lnt_abstract_token IMPLEMENTATION.
     DATA t8 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
     t8 = me->start->col.
     DATA t13 TYPE f.
-    DATA(t15) = CONV string( me->str ).
-    t13 = strlen( t15 ).
+    t13 = strlen( me->str ).
     DATA(t17) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t17->has = abap_true.
     t17->value = t13.

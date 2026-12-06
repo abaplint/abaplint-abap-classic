@@ -216,8 +216,7 @@ CLASS zcl_lnt_ty_method_parameters IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_filename.
-    DATA(t1) = CONV string( me->filename ).
-    result = t1.
+    result = me->filename.
 
   ENDMETHOD.
 
@@ -1221,7 +1220,7 @@ CLASS zcl_lnt_ty_method_parameters IMPLEMENTATION.
           CREATE OBJECT t262.
           t262->tag = zlnt_runtime_dyna_a429568d5be8=>tag_string.
           t262->sval = |Object (Void)|.
-          DATA(t264) = CONV string( me->filename ).
+          DATA(t264) = me->filename.
           DATA t267 TYPE REF TO zcl_lnt_ireference_extras.
           DATA t271 TYPE string.
           DATA t272 TYPE string.
@@ -1335,7 +1334,7 @@ CLASS zcl_lnt_ty_method_parameters IMPLEMENTATION.
         IF t344 = abap_true.
           DATA(t350) = me->importing.
           DATA t351 TYPE REF TO zcl_lnt_typed_identifier.
-          DATA(t353) = CONV string( me->filename ).
+          DATA(t353) = me->filename.
           DATA t354 TYPE REF TO zcl_lnt_object_reference_type.
           DATA t355 TYPE REF TO zcl_lnt_fi_identifier.
           t355 ?= t39.
@@ -1476,7 +1475,7 @@ CLASS zcl_lnt_ty_method_parameters IMPLEMENTATION.
         IF xsdbool( t369 IS BOUND ) = abap_true.
           DATA(t451) = me->importing.
           DATA t452 TYPE REF TO zcl_lnt_typed_identifier.
-          DATA(t454) = CONV string( me->filename ).
+          DATA(t454) = me->filename.
           DATA t455 TYPE REF TO zcl_lnt_abstract_type.
           t455 = t369->type_cba0.
           DATA t461 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
@@ -1497,7 +1496,7 @@ CLASS zcl_lnt_ty_method_parameters IMPLEMENTATION.
           IF t207 = abap_true.
             DATA(t472) = me->importing.
             DATA t473 TYPE REF TO zcl_lnt_typed_identifier.
-            DATA(t475) = CONV string( me->filename ).
+            DATA(t475) = me->filename.
             DATA t476 TYPE REF TO zcl_lnt_void_type.
             DATA t478 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
             CLEAR t478.
@@ -1530,7 +1529,7 @@ CLASS zcl_lnt_ty_method_parameters IMPLEMENTATION.
             t490 = NEW zcl_lnt_unknown_type( i_error = t491 i_qualified_name = t498 ).
             DATA(t499) = me->importing.
             DATA t500 TYPE REF TO zcl_lnt_typed_identifier.
-            DATA(t502) = CONV string( me->filename ).
+            DATA(t502) = me->filename.
             DATA t504 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
             CLEAR t504.
             DATA t507 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.

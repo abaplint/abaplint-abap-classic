@@ -71,7 +71,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
       RETURN.
     ENDIF.
     DATA t31 TYPE f.
-    t31 = CONV f( 0 ).
+    t31 = 0.
     DO.
       DATA t33 TYPE abap_bool.
       DATA t34 TYPE abap_bool.
@@ -2741,7 +2741,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t102 = abap_true.
       ENDIF.
       IF t102 = abap_true.
-        t95 = CONV f( 0 ).
+        t95 = 0.
       ELSE.
         DATA(t105) = VALUE f( ).
         DATA t106 TYPE string.
@@ -2982,7 +2982,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t198 = abap_true.
       ENDIF.
       IF t198 = abap_true.
-        t191 = CONV f( 0 ).
+        t191 = 0.
       ELSE.
         DATA(t201) = VALUE f( ).
         DATA t202 TYPE string.
@@ -3223,7 +3223,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t294 = abap_true.
       ENDIF.
       IF t294 = abap_true.
-        t287 = CONV f( 0 ).
+        t287 = 0.
       ELSE.
         DATA(t297) = VALUE f( ).
         DATA t298 TYPE string.
@@ -3464,7 +3464,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t390 = abap_true.
       ENDIF.
       IF t390 = abap_true.
-        t383 = CONV f( 0 ).
+        t383 = 0.
       ELSE.
         DATA(t393) = VALUE f( ).
         DATA t394 TYPE string.
@@ -3705,7 +3705,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t486 = abap_true.
       ENDIF.
       IF t486 = abap_true.
-        t479 = CONV f( 0 ).
+        t479 = 0.
       ELSE.
         DATA(t489) = VALUE f( ).
         DATA t490 TYPE string.
@@ -3946,7 +3946,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t582 = abap_true.
       ENDIF.
       IF t582 = abap_true.
-        t575 = CONV f( 0 ).
+        t575 = 0.
       ELSE.
         DATA(t585) = VALUE f( ).
         DATA t586 TYPE string.
@@ -4187,7 +4187,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t678 = abap_true.
       ENDIF.
       IF t678 = abap_true.
-        t671 = CONV f( 0 ).
+        t671 = 0.
       ELSE.
         DATA(t681) = VALUE f( ).
         DATA t682 TYPE string.
@@ -4428,7 +4428,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t774 = abap_true.
       ENDIF.
       IF t774 = abap_true.
-        t767 = CONV f( 0 ).
+        t767 = 0.
       ELSE.
         DATA(t777) = VALUE f( ).
         DATA t778 TYPE string.
@@ -4669,7 +4669,7 @@ CLASS zcl_lnt_ddic IMPLEMENTATION.
         t870 = abap_true.
       ENDIF.
       IF t870 = abap_true.
-        t863 = CONV f( 0 ).
+        t863 = 0.
       ELSE.
         DATA(t873) = VALUE f( ).
         DATA t874 TYPE string.

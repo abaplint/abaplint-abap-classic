@@ -854,9 +854,9 @@ CLASS zcl_lnt_empty_structure IMPLEMENTATION.
           t389 = t390.
           DATA(t408) = VALUE f( ).
           DATA(t410) = VALUE f( ).
-          t410 = CONV f( -1 ).
+          t410 = -1.
           DATA(t412) = VALUE f( ).
-          t412 = CONV f( -1 ).
+          t412 = -1.
           DATA t415 TYPE REF TO zcl_lnt_statement_node.
           CLEAR t415.
           DATA t416 TYPE REF TO object.

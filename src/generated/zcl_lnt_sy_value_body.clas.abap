@@ -34,7 +34,7 @@ CLASS zcl_lnt_sy_value_body IMPLEMENTATION.
       t12 = zcl_lnt_sy_let=>run_syntax( i_node = t14 i_input_967e = t2 i_skip_scope = t28 ).
     ENDIF.
     DATA t29 TYPE f.
-    t29 = CONV f( 0 ).
+    t29 = 0.
     DATA t31 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     DATA t32 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     DATA t34 TYPE REF TO zcl_lnt_expression_node.
@@ -202,10 +202,9 @@ CLASS zcl_lnt_sy_value_body IMPLEMENTATION.
           t131->save( ).
           DATA t142 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t142.
-          DATA(t144) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
           DATA(t145) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
           t145->has = abap_true.
-          t145->value = t144.
+          t145->value = zcl_lnt_syntax_input_module=>check_syntax_key.
           t142 = t145.
           DATA t147 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t147.
@@ -335,10 +334,9 @@ CLASS zcl_lnt_sy_value_body IMPLEMENTATION.
               t207->save( ).
               DATA t216 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
               CLEAR t216.
-              DATA(t218) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
               DATA(t219) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
               t219->has = abap_true.
-              t219->value = t218.
+              t219->value = zcl_lnt_syntax_input_module=>check_syntax_key.
               t216 = t219.
               DATA t221 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
               CLEAR t221.
@@ -551,10 +549,9 @@ CLASS zcl_lnt_sy_value_body IMPLEMENTATION.
         t333->save( ).
         DATA t342 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
         CLEAR t342.
-        DATA(t344) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
         DATA(t345) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
         t345->has = abap_true.
-        t345->value = t344.
+        t345->value = zcl_lnt_syntax_input_module=>check_syntax_key.
         t342 = t345.
         DATA t347 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
         CLEAR t347.
@@ -837,7 +834,7 @@ CLASS zcl_lnt_sy_value_body IMPLEMENTATION.
       t525 = t526->pop( i_end = NEW zcl_lnt_position( i_row = t534 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t541 right = t552 op = `+` ) ) ).
     ENDIF.
     DATA t553 TYPE f.
-    t553 = CONV f( 0 ).
+    t553 = 0.
     DO.
       IF xsdbool( t553 < t29 ) = abap_false.
         EXIT.

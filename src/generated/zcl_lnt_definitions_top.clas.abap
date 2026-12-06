@@ -227,8 +227,7 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
       me->fixed = abap_false.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `fixed`.
       DATA t62 TYPE f.
-      DATA(t63) = CONV i( zcl_lnt_definitions_top_module=>definition_534f ).
-      t62 = t63.
+      t62 = zcl_lnt_definitions_top_module=>definition_534f.
       me->mode = t62.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `mode`.
       DATA t65 TYPE REF TO zcl_lnt_abstract_token.
@@ -355,11 +354,9 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
         t31 = t34.
       ENDIF.
       IF t31 = abap_true.
-        DATA(t46) = CONV f( me->mode ).
         DATA(t47) = VALUE f( ).
-        DATA(t48) = CONV i( zcl_lnt_definitions_top_module=>after_dd74 ).
-        t47 = t48.
-        IF xsdbool( t46 = t47 ) = abap_true.
+        t47 = zcl_lnt_definitions_top_module=>after_dd74.
+        IF xsdbool( me->mode = t47 ) = abap_true.
           DATA t49 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
           CLEAR t49.
           CLEAR t49.
@@ -968,11 +965,9 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
           t403 = t406.
         ENDIF.
         IF t403 = abap_true.
-          DATA(t437) = CONV f( me->mode ).
           DATA(t438) = VALUE f( ).
-          DATA(t439) = CONV i( zcl_lnt_definitions_top_module=>after_dd74 ).
-          t438 = t439.
-          IF xsdbool( t437 = t438 ) = abap_true.
+          t438 = zcl_lnt_definitions_top_module=>after_dd74.
+          IF xsdbool( me->mode = t438 ) = abap_true.
             DATA(t441) = VALUE abap_bool( ).
             DATA(t442) = VALUE abap_bool( ).
             t442 = xsdbool( t16 IS BOUND AND t16 IS INSTANCE OF zcl_lnt_st_move ).
@@ -1015,8 +1010,7 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
               CLEAR t456.
               DATA(t458) = VALUE abap_bool( ).
               DATA(t459) = VALUE abap_bool( ).
-              DATA(t460) = CONV abap_bool( me->fixed ).
-              t459 = xsdbool( t460 = abap_false ).
+              t459 = xsdbool( me->fixed = abap_false ).
               t458 = t459.
               IF t459 = abap_true.
                 t458 = xsdbool( me->move_to IS BOUND ).
@@ -1057,7 +1051,7 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
                 t499 = t470->get_first_token( )->start->col.
                 DATA(t510) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
                 t510->has = abap_true.
-                t510->value = CONV f( 1 ).
+                t510->value = 1.
                 t498 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t499 right = t510 op = `-` ).
                 DATA(t511) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t498 ) ).
                 DATA(t512) = strlen( t494 ).
@@ -1309,8 +1303,7 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
           ENDIF.
           IF t656 = abap_true.
             DATA(t661) = VALUE f( ).
-            DATA(t662) = CONV i( zcl_lnt_definitions_top_module=>ignore ).
-            t661 = t662.
+            t661 = zcl_lnt_definitions_top_module=>ignore.
             me->mode = t661.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `mode`.
             CLEAR result.
@@ -1325,8 +1318,7 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
             ENDIF.
             IF t664 = abap_true.
               DATA(t669) = VALUE f( ).
-              DATA(t670) = CONV i( zcl_lnt_definitions_top_module=>ignore ).
-              t669 = t670.
+              t669 = zcl_lnt_definitions_top_module=>ignore.
               me->mode = t669.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `mode`.
               CLEAR result.
@@ -1337,16 +1329,13 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
               t673 = xsdbool( t11 IS BOUND AND t11 IS INSTANCE OF zcl_lnt_statement_node ).
               t672 = t673.
               IF t673 = abap_true.
-                DATA(t676) = CONV f( me->mode ).
                 DATA(t677) = VALUE f( ).
-                DATA(t678) = CONV i( zcl_lnt_definitions_top_module=>definition_534f ).
-                t677 = t678.
-                t672 = xsdbool( t676 = t677 ).
+                t677 = zcl_lnt_definitions_top_module=>definition_534f.
+                t672 = xsdbool( me->mode = t677 ).
               ENDIF.
               IF t672 = abap_true.
                 DATA(t679) = VALUE f( ).
-                DATA(t680) = CONV i( zcl_lnt_definitions_top_module=>after_dd74 ).
-                t679 = t680.
+                t679 = zcl_lnt_definitions_top_module=>after_dd74.
                 me->mode = t679.
                 DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `mode`.
               ELSE.
@@ -1396,7 +1385,7 @@ CLASS zcl_lnt_definitions_top IMPLEMENTATION.
     t25 = t31->col.
     DATA(t36) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t36->has = abap_true.
-    t36->value = CONV f( 1 ).
+    t36->value = 1.
     t24 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t25 right = t36 op = `-` ).
     DATA(t37) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t24 ) ).
     DATA(t38) = strlen( t20 ).

@@ -143,8 +143,7 @@ CLASS zcl_lnt_select_performance IMPLEMENTATION.
     IF t7 = abap_true.
       DATA(t9) = me->conf.
       DATA t12 TYPE f.
-      DATA(t13) = CONV i( zcl_lnt_slct_prfrmnc_mdl=>default_columns ).
-      t12 = t13.
+      t12 = zcl_lnt_slct_prfrmnc_mdl=>default_columns.
       DATA(t14) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t14->has = abap_true.
       t14->value = t12.

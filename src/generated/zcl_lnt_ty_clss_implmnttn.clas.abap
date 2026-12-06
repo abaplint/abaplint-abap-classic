@@ -90,7 +90,7 @@ CLASS zcl_lnt_ty_clss_implmnttn IMPLEMENTATION.
         t6 ?= t7.
       ENDIF.
       DATA t12 TYPE REF TO zcl_lnt_ty_mthd_implmnttn.
-      DATA(t14) = CONV string( me->filename ).
+      DATA(t14) = me->filename.
       t12 = NEW zcl_lnt_ty_mthd_implmnttn( i_node = t6 i_filename = t14 ).
       t1->load( ).
       APPEND t12 TO t1->items.

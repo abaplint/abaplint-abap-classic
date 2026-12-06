@@ -31,7 +31,7 @@ CLASS zcl_lnt_word_sequence IMPLEMENTATION.
     me->stri = t1.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `stri`.
     DATA t4 TYPE string.
-    DATA(t6) = CONV string( me->stri ).
+    DATA(t6) = me->stri.
     DATA t7 TYPE REF TO zlnt_runtime_rege_5a210f82384e.
     CREATE OBJECT t7 TYPE zlnt_runtime_rege_8d1cc1058680 EXPORTING pattern = |-| flags = |g| checked = abap_true.
     DATA(t11) = strlen( t6 ).
@@ -104,7 +104,7 @@ CLASS zcl_lnt_word_sequence IMPLEMENTATION.
   METHOD list_keywords.
     DATA t2 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     CREATE OBJECT t2.
-    DATA(t5) = CONV string( me->stri ).
+    DATA(t5) = me->stri.
     t2->load( ).
     APPEND t5 TO t2->items.
     t2->save( ).
@@ -126,9 +126,8 @@ CLASS zcl_lnt_word_sequence IMPLEMENTATION.
   METHOD railroad.
     DATA t2 TYPE string.
     DATA(t3) = |Railroad.Terminal('"|.
-    DATA(t4) = CONV string( me->stri ).
     DATA(t5) = strlen( t3 ).
-    t2 = |{ t3 }{ t4 }|.
+    t2 = |{ t3 }{ me->stri }|.
     DATA(t7) = strlen( t2 ).
     result = |{ t2 }{ |"')| }|.
 
@@ -137,9 +136,8 @@ CLASS zcl_lnt_word_sequence IMPLEMENTATION.
   METHOD to_str.
     DATA t2 TYPE string.
     DATA(t3) = |str(|.
-    DATA(t4) = CONV string( me->stri ).
     DATA(t5) = strlen( t3 ).
-    t2 = |{ t3 }{ t4 }|.
+    t2 = |{ t3 }{ me->stri }|.
     DATA(t7) = strlen( t2 ).
     result = |{ t2 }{ |)| }|.
 

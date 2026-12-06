@@ -78,8 +78,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t2->save( ).
     DATA t45 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t47 TYPE f.
-    DATA(t48) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t47 = t48.
+    t47 = zcl_lnt_sql_function_module=>variadic.
     DATA t51 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -601,8 +600,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t2->save( ).
     DATA t462 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t464 TYPE f.
-    DATA(t465) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t464 = t465.
+    t464 = zcl_lnt_sql_function_module=>variadic.
     DATA t468 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -614,8 +612,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t2->save( ).
     DATA t471 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t473 TYPE f.
-    DATA(t474) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t473 = t474.
+    t473 = zcl_lnt_sql_function_module=>variadic.
     DATA t477 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -627,8 +624,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t2->save( ).
     DATA t480 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t482 TYPE f.
-    DATA(t483) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t482 = t483.
+    t482 = zcl_lnt_sql_function_module=>variadic.
     DATA t486 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -640,8 +636,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t2->save( ).
     DATA t489 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t491 TYPE f.
-    DATA(t492) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t491 = t492.
+    t491 = zcl_lnt_sql_function_module=>variadic.
     DATA t495 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2777,8 +2772,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     CREATE OBJECT t1962.
     DATA t1965 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t1967 TYPE f.
-    DATA(t1968) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t1967 = t1968.
+    t1967 = zcl_lnt_sql_function_module=>variadic.
     DATA t1971 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2790,8 +2784,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t1974 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t1976 TYPE f.
-    DATA(t1977) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t1976 = t1977.
+    t1976 = zcl_lnt_sql_function_module=>variadic.
     DATA t1980 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2803,8 +2796,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t1983 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t1985 TYPE f.
-    DATA(t1986) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t1985 = t1986.
+    t1985 = zcl_lnt_sql_function_module=>variadic.
     DATA t1989 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2816,8 +2808,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t1992 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t1994 TYPE f.
-    DATA(t1995) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t1994 = t1995.
+    t1994 = zcl_lnt_sql_function_module=>variadic.
     DATA t1998 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2829,8 +2820,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2001 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2003 TYPE f.
-    DATA(t2004) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2003 = t2004.
+    t2003 = zcl_lnt_sql_function_module=>variadic.
     DATA t2007 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2842,8 +2832,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2010 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2012 TYPE f.
-    DATA(t2013) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2012 = t2013.
+    t2012 = zcl_lnt_sql_function_module=>variadic.
     DATA t2016 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2855,8 +2844,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2019 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2021 TYPE f.
-    DATA(t2022) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2021 = t2022.
+    t2021 = zcl_lnt_sql_function_module=>variadic.
     DATA t2025 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2868,8 +2856,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2028 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2030 TYPE f.
-    DATA(t2031) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2030 = t2031.
+    t2030 = zcl_lnt_sql_function_module=>variadic.
     DATA t2034 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2881,8 +2868,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2037 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2039 TYPE f.
-    DATA(t2040) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2039 = t2040.
+    t2039 = zcl_lnt_sql_function_module=>variadic.
     DATA t2043 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2894,8 +2880,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2046 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2048 TYPE f.
-    DATA(t2049) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2048 = t2049.
+    t2048 = zcl_lnt_sql_function_module=>variadic.
     DATA t2052 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2907,8 +2892,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2055 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2057 TYPE f.
-    DATA(t2058) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2057 = t2058.
+    t2057 = zcl_lnt_sql_function_module=>variadic.
     DATA t2061 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2920,8 +2904,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2064 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2066 TYPE f.
-    DATA(t2067) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2066 = t2067.
+    t2066 = zcl_lnt_sql_function_module=>variadic.
     DATA t2070 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2933,8 +2916,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2073 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2075 TYPE f.
-    DATA(t2076) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2075 = t2076.
+    t2075 = zcl_lnt_sql_function_module=>variadic.
     DATA t2079 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2946,8 +2928,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2082 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2084 TYPE f.
-    DATA(t2085) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2084 = t2085.
+    t2084 = zcl_lnt_sql_function_module=>variadic.
     DATA t2088 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2959,8 +2940,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2091 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2093 TYPE f.
-    DATA(t2094) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2093 = t2094.
+    t2093 = zcl_lnt_sql_function_module=>variadic.
     DATA t2097 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2972,8 +2952,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2100 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2102 TYPE f.
-    DATA(t2103) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2102 = t2103.
+    t2102 = zcl_lnt_sql_function_module=>variadic.
     DATA t2106 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2985,8 +2964,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2109 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2111 TYPE f.
-    DATA(t2112) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2111 = t2112.
+    t2111 = zcl_lnt_sql_function_module=>variadic.
     DATA t2115 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -2998,8 +2976,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2118 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2120 TYPE f.
-    DATA(t2121) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2120 = t2121.
+    t2120 = zcl_lnt_sql_function_module=>variadic.
     DATA t2124 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3011,8 +2988,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2127 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2129 TYPE f.
-    DATA(t2130) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2129 = t2130.
+    t2129 = zcl_lnt_sql_function_module=>variadic.
     DATA t2133 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3024,8 +3000,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2136 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2138 TYPE f.
-    DATA(t2139) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2138 = t2139.
+    t2138 = zcl_lnt_sql_function_module=>variadic.
     DATA t2142 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3037,8 +3012,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2145 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2147 TYPE f.
-    DATA(t2148) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2147 = t2148.
+    t2147 = zcl_lnt_sql_function_module=>variadic.
     DATA t2151 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3050,8 +3024,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2154 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2156 TYPE f.
-    DATA(t2157) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2156 = t2157.
+    t2156 = zcl_lnt_sql_function_module=>variadic.
     DATA t2160 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3063,8 +3036,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2163 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2165 TYPE f.
-    DATA(t2166) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2165 = t2166.
+    t2165 = zcl_lnt_sql_function_module=>variadic.
     DATA t2169 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3076,8 +3048,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2172 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2174 TYPE f.
-    DATA(t2175) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2174 = t2175.
+    t2174 = zcl_lnt_sql_function_module=>variadic.
     DATA t2178 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3089,8 +3060,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2181 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2183 TYPE f.
-    DATA(t2184) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2183 = t2184.
+    t2183 = zcl_lnt_sql_function_module=>variadic.
     DATA t2187 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3102,8 +3072,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2190 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2192 TYPE f.
-    DATA(t2193) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2192 = t2193.
+    t2192 = zcl_lnt_sql_function_module=>variadic.
     DATA t2196 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3115,8 +3084,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2199 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2201 TYPE f.
-    DATA(t2202) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2201 = t2202.
+    t2201 = zcl_lnt_sql_function_module=>variadic.
     DATA t2205 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3128,8 +3096,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2208 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2210 TYPE f.
-    DATA(t2211) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2210 = t2211.
+    t2210 = zcl_lnt_sql_function_module=>variadic.
     DATA t2214 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3141,8 +3108,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2217 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2219 TYPE f.
-    DATA(t2220) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2219 = t2220.
+    t2219 = zcl_lnt_sql_function_module=>variadic.
     DATA t2223 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3154,8 +3120,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2226 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2228 TYPE f.
-    DATA(t2229) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2228 = t2229.
+    t2228 = zcl_lnt_sql_function_module=>variadic.
     DATA t2232 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3167,8 +3132,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2235 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2237 TYPE f.
-    DATA(t2238) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2237 = t2238.
+    t2237 = zcl_lnt_sql_function_module=>variadic.
     DATA t2241 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3180,8 +3144,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2244 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2246 TYPE f.
-    DATA(t2247) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2246 = t2247.
+    t2246 = zcl_lnt_sql_function_module=>variadic.
     DATA t2250 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3193,8 +3156,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2253 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2255 TYPE f.
-    DATA(t2256) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2255 = t2256.
+    t2255 = zcl_lnt_sql_function_module=>variadic.
     DATA t2259 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3206,8 +3168,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2262 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2264 TYPE f.
-    DATA(t2265) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2264 = t2265.
+    t2264 = zcl_lnt_sql_function_module=>variadic.
     DATA t2268 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3219,8 +3180,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2271 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2273 TYPE f.
-    DATA(t2274) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2273 = t2274.
+    t2273 = zcl_lnt_sql_function_module=>variadic.
     DATA t2277 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3232,8 +3192,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2280 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2282 TYPE f.
-    DATA(t2283) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2282 = t2283.
+    t2282 = zcl_lnt_sql_function_module=>variadic.
     DATA t2286 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3245,8 +3204,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2289 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2291 TYPE f.
-    DATA(t2292) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2291 = t2292.
+    t2291 = zcl_lnt_sql_function_module=>variadic.
     DATA t2295 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3258,8 +3216,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2298 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2300 TYPE f.
-    DATA(t2301) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2300 = t2301.
+    t2300 = zcl_lnt_sql_function_module=>variadic.
     DATA t2304 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3271,8 +3228,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2307 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2309 TYPE f.
-    DATA(t2310) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2309 = t2310.
+    t2309 = zcl_lnt_sql_function_module=>variadic.
     DATA t2313 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3284,8 +3240,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2316 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2318 TYPE f.
-    DATA(t2319) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2318 = t2319.
+    t2318 = zcl_lnt_sql_function_module=>variadic.
     DATA t2322 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3297,8 +3252,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2325 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2327 TYPE f.
-    DATA(t2328) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2327 = t2328.
+    t2327 = zcl_lnt_sql_function_module=>variadic.
     DATA t2331 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3310,8 +3264,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2334 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2336 TYPE f.
-    DATA(t2337) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2336 = t2337.
+    t2336 = zcl_lnt_sql_function_module=>variadic.
     DATA t2340 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3323,8 +3276,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2343 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2345 TYPE f.
-    DATA(t2346) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2345 = t2346.
+    t2345 = zcl_lnt_sql_function_module=>variadic.
     DATA t2349 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3336,8 +3288,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2352 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2354 TYPE f.
-    DATA(t2355) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2354 = t2355.
+    t2354 = zcl_lnt_sql_function_module=>variadic.
     DATA t2358 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3349,8 +3300,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2361 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2363 TYPE f.
-    DATA(t2364) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2363 = t2364.
+    t2363 = zcl_lnt_sql_function_module=>variadic.
     DATA t2367 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3362,8 +3312,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2370 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2372 TYPE f.
-    DATA(t2373) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2372 = t2373.
+    t2372 = zcl_lnt_sql_function_module=>variadic.
     DATA t2376 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3375,8 +3324,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2379 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2381 TYPE f.
-    DATA(t2382) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2381 = t2382.
+    t2381 = zcl_lnt_sql_function_module=>variadic.
     DATA t2385 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3388,8 +3336,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2388 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2390 TYPE f.
-    DATA(t2391) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2390 = t2391.
+    t2390 = zcl_lnt_sql_function_module=>variadic.
     DATA t2394 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3401,8 +3348,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2397 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2399 TYPE f.
-    DATA(t2400) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2399 = t2400.
+    t2399 = zcl_lnt_sql_function_module=>variadic.
     DATA t2403 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3414,8 +3360,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2406 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2408 TYPE f.
-    DATA(t2409) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2408 = t2409.
+    t2408 = zcl_lnt_sql_function_module=>variadic.
     DATA t2412 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3427,8 +3372,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2415 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2417 TYPE f.
-    DATA(t2418) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2417 = t2418.
+    t2417 = zcl_lnt_sql_function_module=>variadic.
     DATA t2421 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3440,8 +3384,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2424 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2426 TYPE f.
-    DATA(t2427) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2426 = t2427.
+    t2426 = zcl_lnt_sql_function_module=>variadic.
     DATA t2430 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3453,8 +3396,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2433 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2435 TYPE f.
-    DATA(t2436) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2435 = t2436.
+    t2435 = zcl_lnt_sql_function_module=>variadic.
     DATA t2439 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3466,8 +3408,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2442 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2444 TYPE f.
-    DATA(t2445) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2444 = t2445.
+    t2444 = zcl_lnt_sql_function_module=>variadic.
     DATA t2448 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3479,8 +3420,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2451 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2453 TYPE f.
-    DATA(t2454) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2453 = t2454.
+    t2453 = zcl_lnt_sql_function_module=>variadic.
     DATA t2457 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3492,8 +3432,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2460 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2462 TYPE f.
-    DATA(t2463) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2462 = t2463.
+    t2462 = zcl_lnt_sql_function_module=>variadic.
     DATA t2466 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3505,8 +3444,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2469 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2471 TYPE f.
-    DATA(t2472) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2471 = t2472.
+    t2471 = zcl_lnt_sql_function_module=>variadic.
     DATA t2475 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3518,8 +3456,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2478 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2480 TYPE f.
-    DATA(t2481) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2480 = t2481.
+    t2480 = zcl_lnt_sql_function_module=>variadic.
     DATA t2484 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3531,8 +3468,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2487 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2489 TYPE f.
-    DATA(t2490) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2489 = t2490.
+    t2489 = zcl_lnt_sql_function_module=>variadic.
     DATA t2493 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3544,8 +3480,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2496 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2498 TYPE f.
-    DATA(t2499) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2498 = t2499.
+    t2498 = zcl_lnt_sql_function_module=>variadic.
     DATA t2502 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3557,8 +3492,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2505 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2507 TYPE f.
-    DATA(t2508) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2507 = t2508.
+    t2507 = zcl_lnt_sql_function_module=>variadic.
     DATA t2511 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3570,8 +3504,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2514 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2516 TYPE f.
-    DATA(t2517) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2516 = t2517.
+    t2516 = zcl_lnt_sql_function_module=>variadic.
     DATA t2520 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3583,8 +3516,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2523 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2525 TYPE f.
-    DATA(t2526) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2525 = t2526.
+    t2525 = zcl_lnt_sql_function_module=>variadic.
     DATA t2529 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3596,8 +3528,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2532 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2534 TYPE f.
-    DATA(t2535) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2534 = t2535.
+    t2534 = zcl_lnt_sql_function_module=>variadic.
     DATA t2538 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3609,8 +3540,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2541 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2543 TYPE f.
-    DATA(t2544) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2543 = t2544.
+    t2543 = zcl_lnt_sql_function_module=>variadic.
     DATA t2547 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3622,8 +3552,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2550 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2552 TYPE f.
-    DATA(t2553) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2552 = t2553.
+    t2552 = zcl_lnt_sql_function_module=>variadic.
     DATA t2556 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3635,8 +3564,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2559 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2561 TYPE f.
-    DATA(t2562) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2561 = t2562.
+    t2561 = zcl_lnt_sql_function_module=>variadic.
     DATA t2565 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3648,8 +3576,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2568 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2570 TYPE f.
-    DATA(t2571) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2570 = t2571.
+    t2570 = zcl_lnt_sql_function_module=>variadic.
     DATA t2574 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3661,8 +3588,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2577 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2579 TYPE f.
-    DATA(t2580) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2579 = t2580.
+    t2579 = zcl_lnt_sql_function_module=>variadic.
     DATA t2583 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3674,8 +3600,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2586 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2588 TYPE f.
-    DATA(t2589) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2588 = t2589.
+    t2588 = zcl_lnt_sql_function_module=>variadic.
     DATA t2592 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3687,8 +3612,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2595 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2597 TYPE f.
-    DATA(t2598) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2597 = t2598.
+    t2597 = zcl_lnt_sql_function_module=>variadic.
     DATA t2601 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3700,8 +3624,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2604 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2606 TYPE f.
-    DATA(t2607) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2606 = t2607.
+    t2606 = zcl_lnt_sql_function_module=>variadic.
     DATA t2610 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3713,8 +3636,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2613 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2615 TYPE f.
-    DATA(t2616) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2615 = t2616.
+    t2615 = zcl_lnt_sql_function_module=>variadic.
     DATA t2619 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3726,8 +3648,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2622 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2624 TYPE f.
-    DATA(t2625) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2624 = t2625.
+    t2624 = zcl_lnt_sql_function_module=>variadic.
     DATA t2628 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3739,8 +3660,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2631 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2633 TYPE f.
-    DATA(t2634) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2633 = t2634.
+    t2633 = zcl_lnt_sql_function_module=>variadic.
     DATA t2637 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3752,8 +3672,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2640 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2642 TYPE f.
-    DATA(t2643) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2642 = t2643.
+    t2642 = zcl_lnt_sql_function_module=>variadic.
     DATA t2646 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3765,8 +3684,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2649 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2651 TYPE f.
-    DATA(t2652) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2651 = t2652.
+    t2651 = zcl_lnt_sql_function_module=>variadic.
     DATA t2655 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3778,8 +3696,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2658 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2660 TYPE f.
-    DATA(t2661) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2660 = t2661.
+    t2660 = zcl_lnt_sql_function_module=>variadic.
     DATA t2664 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3791,8 +3708,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2667 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2669 TYPE f.
-    DATA(t2670) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2669 = t2670.
+    t2669 = zcl_lnt_sql_function_module=>variadic.
     DATA t2673 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3804,8 +3720,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2676 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2678 TYPE f.
-    DATA(t2679) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2678 = t2679.
+    t2678 = zcl_lnt_sql_function_module=>variadic.
     DATA t2682 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3817,8 +3732,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2685 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2687 TYPE f.
-    DATA(t2688) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2687 = t2688.
+    t2687 = zcl_lnt_sql_function_module=>variadic.
     DATA t2691 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3830,8 +3744,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2694 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2696 TYPE f.
-    DATA(t2697) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2696 = t2697.
+    t2696 = zcl_lnt_sql_function_module=>variadic.
     DATA t2700 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3843,8 +3756,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2703 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2705 TYPE f.
-    DATA(t2706) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2705 = t2706.
+    t2705 = zcl_lnt_sql_function_module=>variadic.
     DATA t2709 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3856,8 +3768,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2712 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2714 TYPE f.
-    DATA(t2715) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2714 = t2715.
+    t2714 = zcl_lnt_sql_function_module=>variadic.
     DATA t2718 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3869,8 +3780,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2721 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2723 TYPE f.
-    DATA(t2724) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2723 = t2724.
+    t2723 = zcl_lnt_sql_function_module=>variadic.
     DATA t2727 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3882,8 +3792,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2730 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2732 TYPE f.
-    DATA(t2733) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2732 = t2733.
+    t2732 = zcl_lnt_sql_function_module=>variadic.
     DATA t2736 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3895,8 +3804,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2739 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2741 TYPE f.
-    DATA(t2742) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2741 = t2742.
+    t2741 = zcl_lnt_sql_function_module=>variadic.
     DATA t2745 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3908,8 +3816,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2748 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2750 TYPE f.
-    DATA(t2751) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2750 = t2751.
+    t2750 = zcl_lnt_sql_function_module=>variadic.
     DATA t2754 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3921,8 +3828,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2757 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2759 TYPE f.
-    DATA(t2760) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2759 = t2760.
+    t2759 = zcl_lnt_sql_function_module=>variadic.
     DATA t2763 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3934,8 +3840,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2766 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2768 TYPE f.
-    DATA(t2769) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2768 = t2769.
+    t2768 = zcl_lnt_sql_function_module=>variadic.
     DATA t2772 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3947,8 +3852,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2775 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2777 TYPE f.
-    DATA(t2778) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2777 = t2778.
+    t2777 = zcl_lnt_sql_function_module=>variadic.
     DATA t2781 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3960,8 +3864,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2784 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2786 TYPE f.
-    DATA(t2787) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2786 = t2787.
+    t2786 = zcl_lnt_sql_function_module=>variadic.
     DATA t2790 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3973,8 +3876,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2793 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2795 TYPE f.
-    DATA(t2796) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2795 = t2796.
+    t2795 = zcl_lnt_sql_function_module=>variadic.
     DATA t2799 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3986,8 +3888,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2802 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2804 TYPE f.
-    DATA(t2805) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2804 = t2805.
+    t2804 = zcl_lnt_sql_function_module=>variadic.
     DATA t2808 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -3999,8 +3900,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2811 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2813 TYPE f.
-    DATA(t2814) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2813 = t2814.
+    t2813 = zcl_lnt_sql_function_module=>variadic.
     DATA t2817 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4012,8 +3912,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2820 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2822 TYPE f.
-    DATA(t2823) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2822 = t2823.
+    t2822 = zcl_lnt_sql_function_module=>variadic.
     DATA t2826 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4025,8 +3924,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2829 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2831 TYPE f.
-    DATA(t2832) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2831 = t2832.
+    t2831 = zcl_lnt_sql_function_module=>variadic.
     DATA t2835 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4038,8 +3936,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2838 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2840 TYPE f.
-    DATA(t2841) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2840 = t2841.
+    t2840 = zcl_lnt_sql_function_module=>variadic.
     DATA t2844 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4051,8 +3948,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2847 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2849 TYPE f.
-    DATA(t2850) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2849 = t2850.
+    t2849 = zcl_lnt_sql_function_module=>variadic.
     DATA t2853 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4064,8 +3960,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2856 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2858 TYPE f.
-    DATA(t2859) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2858 = t2859.
+    t2858 = zcl_lnt_sql_function_module=>variadic.
     DATA t2862 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4077,8 +3972,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2865 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2867 TYPE f.
-    DATA(t2868) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2867 = t2868.
+    t2867 = zcl_lnt_sql_function_module=>variadic.
     DATA t2871 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4090,8 +3984,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2874 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2876 TYPE f.
-    DATA(t2877) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2876 = t2877.
+    t2876 = zcl_lnt_sql_function_module=>variadic.
     DATA t2880 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4103,8 +3996,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2883 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2885 TYPE f.
-    DATA(t2886) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2885 = t2886.
+    t2885 = zcl_lnt_sql_function_module=>variadic.
     DATA t2889 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4116,8 +4008,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2892 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2894 TYPE f.
-    DATA(t2895) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2894 = t2895.
+    t2894 = zcl_lnt_sql_function_module=>variadic.
     DATA t2898 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4129,8 +4020,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2901 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2903 TYPE f.
-    DATA(t2904) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2903 = t2904.
+    t2903 = zcl_lnt_sql_function_module=>variadic.
     DATA t2907 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4142,8 +4032,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2910 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2912 TYPE f.
-    DATA(t2913) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2912 = t2913.
+    t2912 = zcl_lnt_sql_function_module=>variadic.
     DATA t2916 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4155,8 +4044,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2919 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2921 TYPE f.
-    DATA(t2922) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2921 = t2922.
+    t2921 = zcl_lnt_sql_function_module=>variadic.
     DATA t2925 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4168,8 +4056,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2928 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2930 TYPE f.
-    DATA(t2931) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2930 = t2931.
+    t2930 = zcl_lnt_sql_function_module=>variadic.
     DATA t2934 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4181,8 +4068,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2937 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2939 TYPE f.
-    DATA(t2940) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2939 = t2940.
+    t2939 = zcl_lnt_sql_function_module=>variadic.
     DATA t2943 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4194,8 +4080,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2946 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2948 TYPE f.
-    DATA(t2949) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2948 = t2949.
+    t2948 = zcl_lnt_sql_function_module=>variadic.
     DATA t2952 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4207,8 +4092,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2955 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2957 TYPE f.
-    DATA(t2958) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2957 = t2958.
+    t2957 = zcl_lnt_sql_function_module=>variadic.
     DATA t2961 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4220,8 +4104,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2964 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2966 TYPE f.
-    DATA(t2967) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2966 = t2967.
+    t2966 = zcl_lnt_sql_function_module=>variadic.
     DATA t2970 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4233,8 +4116,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2973 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2975 TYPE f.
-    DATA(t2976) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2975 = t2976.
+    t2975 = zcl_lnt_sql_function_module=>variadic.
     DATA t2979 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4246,8 +4128,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2982 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2984 TYPE f.
-    DATA(t2985) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2984 = t2985.
+    t2984 = zcl_lnt_sql_function_module=>variadic.
     DATA t2988 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4259,8 +4140,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t2991 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t2993 TYPE f.
-    DATA(t2994) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t2993 = t2994.
+    t2993 = zcl_lnt_sql_function_module=>variadic.
     DATA t2997 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4272,8 +4152,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3000 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3002 TYPE f.
-    DATA(t3003) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3002 = t3003.
+    t3002 = zcl_lnt_sql_function_module=>variadic.
     DATA t3006 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4285,8 +4164,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3009 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3011 TYPE f.
-    DATA(t3012) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3011 = t3012.
+    t3011 = zcl_lnt_sql_function_module=>variadic.
     DATA t3015 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4298,8 +4176,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3018 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3020 TYPE f.
-    DATA(t3021) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3020 = t3021.
+    t3020 = zcl_lnt_sql_function_module=>variadic.
     DATA t3024 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4311,8 +4188,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3027 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3029 TYPE f.
-    DATA(t3030) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3029 = t3030.
+    t3029 = zcl_lnt_sql_function_module=>variadic.
     DATA t3033 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4324,8 +4200,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3036 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3038 TYPE f.
-    DATA(t3039) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3038 = t3039.
+    t3038 = zcl_lnt_sql_function_module=>variadic.
     DATA t3042 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4337,8 +4212,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3045 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3047 TYPE f.
-    DATA(t3048) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3047 = t3048.
+    t3047 = zcl_lnt_sql_function_module=>variadic.
     DATA t3051 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4350,8 +4224,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3054 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3056 TYPE f.
-    DATA(t3057) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3056 = t3057.
+    t3056 = zcl_lnt_sql_function_module=>variadic.
     DATA t3060 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4363,8 +4236,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3063 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3065 TYPE f.
-    DATA(t3066) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3065 = t3066.
+    t3065 = zcl_lnt_sql_function_module=>variadic.
     DATA t3069 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4376,8 +4248,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3072 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3074 TYPE f.
-    DATA(t3075) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3074 = t3075.
+    t3074 = zcl_lnt_sql_function_module=>variadic.
     DATA t3078 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4389,8 +4260,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3081 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3083 TYPE f.
-    DATA(t3084) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3083 = t3084.
+    t3083 = zcl_lnt_sql_function_module=>variadic.
     DATA t3087 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4402,8 +4272,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3090 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3092 TYPE f.
-    DATA(t3093) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3092 = t3093.
+    t3092 = zcl_lnt_sql_function_module=>variadic.
     DATA t3096 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4415,8 +4284,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3099 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3101 TYPE f.
-    DATA(t3102) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3101 = t3102.
+    t3101 = zcl_lnt_sql_function_module=>variadic.
     DATA t3105 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4428,8 +4296,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3108 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3110 TYPE f.
-    DATA(t3111) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3110 = t3111.
+    t3110 = zcl_lnt_sql_function_module=>variadic.
     DATA t3114 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4441,8 +4308,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t1962->save( ).
     DATA t3117 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3119 TYPE f.
-    DATA(t3120) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3119 = t3120.
+    t3119 = zcl_lnt_sql_function_module=>variadic.
     DATA t3123 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4460,8 +4326,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     CREATE OBJECT t3127.
     DATA t3130 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3132 TYPE f.
-    DATA(t3133) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3132 = t3133.
+    t3132 = zcl_lnt_sql_function_module=>variadic.
     DATA t3136 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4473,8 +4338,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3139 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3141 TYPE f.
-    DATA(t3142) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3141 = t3142.
+    t3141 = zcl_lnt_sql_function_module=>variadic.
     DATA t3145 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4486,8 +4350,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3148 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3150 TYPE f.
-    DATA(t3151) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3150 = t3151.
+    t3150 = zcl_lnt_sql_function_module=>variadic.
     DATA t3154 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4499,8 +4362,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3157 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3159 TYPE f.
-    DATA(t3160) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3159 = t3160.
+    t3159 = zcl_lnt_sql_function_module=>variadic.
     DATA t3163 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4512,8 +4374,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3166 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3168 TYPE f.
-    DATA(t3169) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3168 = t3169.
+    t3168 = zcl_lnt_sql_function_module=>variadic.
     DATA t3172 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4525,8 +4386,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3175 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3177 TYPE f.
-    DATA(t3178) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3177 = t3178.
+    t3177 = zcl_lnt_sql_function_module=>variadic.
     DATA t3181 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4538,8 +4398,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3184 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3186 TYPE f.
-    DATA(t3187) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3186 = t3187.
+    t3186 = zcl_lnt_sql_function_module=>variadic.
     DATA t3190 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4551,8 +4410,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3193 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3195 TYPE f.
-    DATA(t3196) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3195 = t3196.
+    t3195 = zcl_lnt_sql_function_module=>variadic.
     DATA t3199 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4564,8 +4422,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3202 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3204 TYPE f.
-    DATA(t3205) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3204 = t3205.
+    t3204 = zcl_lnt_sql_function_module=>variadic.
     DATA t3208 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).
@@ -4577,8 +4434,7 @@ CLASS zcl_lnt_sql_function_module IMPLEMENTATION.
     t3127->save( ).
     DATA t3211 TYPE REF TO zcl_lnt_tuple_dda7dd58.
     DATA t3213 TYPE f.
-    DATA(t3214) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t3213 = t3214.
+    t3213 = zcl_lnt_sql_function_module=>variadic.
     DATA t3217 TYPE REF TO zlnt_runtime_map__201f3699a39e.
     IF zcl_lnt_version_module=>zlnt_builtin_init_e6a1a7a56c5d = abap_false.
       zcl_lnt_version_module=>zlnt_builtin_init_839fc4c13920( ).

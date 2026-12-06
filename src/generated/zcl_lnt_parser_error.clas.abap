@@ -198,7 +198,7 @@ CLASS zcl_lnt_parser_error IMPLEMENTATION.
             t45 = t35->get_tokens( ).
             t45->load( ).
             t44 = lines( t45->items ).
-            DATA(t47) = CONV i( zcl_lnt_sttmnt_prsr_mdl=>statement_max_tokens ).
+            DATA(t47) = zcl_lnt_sttmnt_prsr_mdl=>statement_max_tokens.
             IF xsdbool( t44 > t47 ) = abap_true.
               DATA t51 TYPE REF TO zcl_lnt_issue.
               CLEAR t51.

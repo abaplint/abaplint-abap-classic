@@ -94,7 +94,7 @@ CLASS zcl_lnt_cyclmtc_cmplxty_stts IMPLEMENTATION.
           t43 ?= t44.
         ENDIF.
         DATA t48 TYPE f.
-        t48 = CONV f( 0 ).
+        t48 = 0.
         DATA t50 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
         t50 = t43->find_all_statement_nodes( ).
         DATA t52 TYPE REF TO zcl_lnt_statement_node.

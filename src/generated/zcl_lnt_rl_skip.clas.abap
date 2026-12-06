@@ -93,8 +93,7 @@ CLASS zcl_lnt_rl_skip IMPLEMENTATION.
       ELSE.
         DATA t42 TYPE abap_bool.
         DATA t43 TYPE abap_bool.
-        DATA(t44) = CONV abap_bool( me->is_global_if ).
-        t43 = xsdbool( t44 = abap_true ).
+        t43 = xsdbool( me->is_global_if = abap_true ).
         t42 = t43.
         IF t43 = abap_true.
           t42 = xsdbool( t31 IS BOUND AND t31 IS INSTANCE OF zcl_lnt_end_interface ).
@@ -122,8 +121,7 @@ CLASS zcl_lnt_rl_skip IMPLEMENTATION.
       ELSE.
         DATA t58 TYPE abap_bool.
         DATA t59 TYPE abap_bool.
-        DATA(t60) = CONV abap_bool( me->is_global_class ).
-        t59 = xsdbool( t60 = abap_true ).
+        t59 = xsdbool( me->is_global_class = abap_true ).
         t58 = t59.
         IF t59 = abap_true.
           DATA t62 TYPE abap_bool.
@@ -168,8 +166,7 @@ CLASS zcl_lnt_rl_skip IMPLEMENTATION.
       ELSE.
         DATA t80 TYPE abap_bool.
         DATA t81 TYPE abap_bool.
-        DATA(t82) = CONV abap_bool( me->skip_0892 ).
-        t81 = xsdbool( t82 = abap_true ).
+        t81 = xsdbool( me->skip_0892 = abap_true ).
         t80 = t81.
         IF t81 = abap_true.
           t80 = xsdbool( t2 IS BOUND AND t2 IS INSTANCE OF zcl_lnt_end_class ).
@@ -180,8 +177,7 @@ CLASS zcl_lnt_rl_skip IMPLEMENTATION.
           result = abap_true.
           RETURN.
         ELSE.
-          DATA(t89) = CONV abap_bool( me->skip_0892 ).
-          IF xsdbool( t89 = abap_true ) = abap_true.
+          IF xsdbool( me->skip_0892 = abap_true ) = abap_true.
             result = abap_true.
             RETURN.
           ENDIF.
@@ -215,8 +211,7 @@ CLASS zcl_lnt_rl_skip IMPLEMENTATION.
       ELSE.
         DATA t104 TYPE abap_bool.
         DATA t105 TYPE abap_bool.
-        DATA(t106) = CONV abap_bool( me->skip_0892 ).
-        t105 = xsdbool( t106 = abap_true ).
+        t105 = xsdbool( me->skip_0892 = abap_true ).
         t104 = t105.
         IF t105 = abap_true.
           t104 = xsdbool( t2 IS BOUND AND t2 IS INSTANCE OF zcl_lnt_end_interface ).
@@ -227,8 +222,7 @@ CLASS zcl_lnt_rl_skip IMPLEMENTATION.
           result = abap_true.
           RETURN.
         ELSE.
-          DATA(t113) = CONV abap_bool( me->skip_0892 ).
-          IF xsdbool( t113 = abap_true ) = abap_true.
+          IF xsdbool( me->skip_0892 = abap_true ) = abap_true.
             result = abap_true.
             RETURN.
           ENDIF.

@@ -139,7 +139,7 @@ CLASS zcl_lnt_allowed_object_types IMPLEMENTATION.
       DATA t27 TYPE REF TO zcl_lnt_position.
       DATA(t30) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t30->has = abap_true.
-      t30->value = CONV f( 1 ).
+      t30->value = 1.
       t27 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t30 ).
       DATA t32 TYPE REF TO zcl_lnt_issue.
       DATA t33 TYPE REF TO zif_lnt_file.

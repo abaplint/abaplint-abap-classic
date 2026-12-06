@@ -102,7 +102,7 @@ CLASS zcl_lnt_diagnostics IMPLEMENTATION.
     t38 = t1->data_56cc->start->col.
     DATA(t49) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t49->has = abap_true.
-    t49->value = CONV f( 1 ).
+    t49->value = 1.
     t22 = NEW zcl_lnt_no_position( i_line = t23 i_character = zlnt_runtime_numb_290eb04a9758=>calculate( left = t38 right = t49 op = `-` ) ).
     CREATE OBJECT t22->zlnt_view_ownkeys_b0e8086400eb.
     t22->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.
@@ -131,7 +131,7 @@ CLASS zcl_lnt_diagnostics IMPLEMENTATION.
     t73 = t1->data_56cc->end->col.
     DATA(t84) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t84->has = abap_true.
-    t84->value = CONV f( 1 ).
+    t84->value = 1.
     t57 = NEW zcl_lnt_no_position( i_line = t58 i_character = zlnt_runtime_numb_290eb04a9758=>calculate( left = t73 right = t84 op = `-` ) ).
     CREATE OBJECT t57->zlnt_view_ownkeys_b0e8086400eb.
     t57->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.

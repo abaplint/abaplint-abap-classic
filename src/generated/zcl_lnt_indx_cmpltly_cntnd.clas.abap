@@ -239,7 +239,7 @@ CLASS zcl_lnt_indx_cmpltly_cntnd IMPLEMENTATION.
           DATA t100 TYPE REF TO zcl_lnt_position.
           DATA(t103) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t103->has = abap_true.
-          t103->value = CONV f( 1 ).
+          t103->value = 1.
           t100 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t103 ).
           DATA(t104) = VALUE string( ).
           DATA(t106) = VALUE string( ).

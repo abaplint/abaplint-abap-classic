@@ -187,7 +187,7 @@ CLASS zcl_lnt_lsp_edit IMPLEMENTATION.
       t24 = t5->range->start->col.
       DATA(t32) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t32->has = abap_true.
-      t32->value = CONV f( 1 ).
+      t32->value = 1.
       t23 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t24 right = t32 op = `-` ).
       DATA t34 TYPE f.
       DATA t35 TYPE f.
@@ -199,7 +199,7 @@ CLASS zcl_lnt_lsp_edit IMPLEMENTATION.
       t45 = t5->range->end->col.
       DATA(t53) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t53->has = abap_true.
-      t53->value = CONV f( 1 ).
+      t53->value = 1.
       t44 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t45 right = t53 op = `-` ).
       DATA t54 TYPE REF TO zcl_lnt_range.
       CLEAR t54.

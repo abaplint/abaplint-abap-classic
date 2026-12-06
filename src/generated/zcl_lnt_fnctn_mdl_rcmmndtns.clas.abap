@@ -243,9 +243,9 @@ CLASS zcl_lnt_fnctn_mdl_rcmmndtns IMPLEMENTATION.
       DELETE t44->zlnt_record_delet_0597644d88b4 WHERE table_line = `value`.
       DATA(t77) = VALUE f( ).
       DATA(t79) = VALUE f( ).
-      t79 = CONV f( -1 ).
+      t79 = -1.
       DATA(t81) = VALUE f( ).
-      t81 = CONV f( -1 ).
+      t81 = -1.
       DATA t83 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
       CLEAR t83.
       t83 = me->conf->zlnt_view_read_sr_0a6bdd5621d6( ).

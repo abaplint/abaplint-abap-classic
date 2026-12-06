@@ -42,8 +42,7 @@ CLASS zcl_lnt_lexer_buffer IMPLEMENTATION.
     ENDIF.
     t3 = t1.
     t2 = t3.
-    DATA(t6) = CONV abap_bool( me->empty_a4a6 ).
-    IF xsdbool( t6 = abap_true ) = abap_true.
+    IF xsdbool( me->empty_a4a6 = abap_true ) = abap_true.
       DATA(t8) = VALUE i( ).
       IF xsdbool( t2 < 0 ) = abap_true.
         t8 = 0.
@@ -62,9 +61,9 @@ CLASS zcl_lnt_lexer_buffer IMPLEMENTATION.
 
   METHOD get_db65.
     DATA(t1) = VALUE string( ).
-    DATA(t2) = CONV string( me->raw ).
-    DATA(t3) = CONV i( me->start ).
-    DATA(t4) = CONV i( me->end ).
+    DATA(t2) = me->raw.
+    DATA(t3) = me->start.
+    DATA(t4) = me->end.
     DATA(t5) = strlen( t2 ).
     t3 = COND i( WHEN t3 < 0 THEN 0 WHEN t3 > t5 THEN t5 ELSE t3 ).
     t4 = COND i( WHEN t4 < 0 THEN 0 WHEN t4 > t5 THEN t5 ELSE t4 ).
@@ -83,11 +82,9 @@ CLASS zcl_lnt_lexer_buffer IMPLEMENTATION.
     DATA t1 TYPE f.
     DATA t2 TYPE int8.
     DATA t3 TYPE int8.
-    DATA(t4) = CONV i( me->end ).
-    t3 = t4.
+    t3 = me->end.
     DATA t5 TYPE int8.
-    DATA(t6) = CONV i( me->start ).
-    t5 = t6.
+    t5 = me->start.
     t2 = t3 - t5.
     t1 = t2.
     result = t1.
@@ -106,18 +103,16 @@ CLASS zcl_lnt_lexer_buffer IMPLEMENTATION.
   METHOD count_is_even.
     DATA(t1) = i_char.
     DATA t2 TYPE f.
-    t2 = CONV f( 0 ).
+    t2 = 0.
     DATA t4 TYPE i.
-    DATA(t5) = CONV i( me->start ).
-    t4 = t5.
+    t4 = me->start.
     DO.
-      DATA(t8) = CONV i( me->end ).
-      IF xsdbool( t4 < t8 ) = abap_false.
+      IF xsdbool( t4 < me->end ) = abap_false.
         EXIT.
       ENDIF.
       DATA(t10) = VALUE f( ).
       DATA(t11) = VALUE i( ).
-      DATA(t12) = CONV string( me->raw ).
+      DATA(t12) = me->raw.
       DATA(t13) = t4.
       DATA(t14) = strlen( t12 ).
       IF t13 < 0 OR t13 >= t14.

@@ -130,7 +130,7 @@ CLASS zcl_lnt_nrob_consistency IMPLEMENTATION.
       DATA t31 TYPE REF TO zcl_lnt_position.
       DATA(t34) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t34->has = abap_true.
-      t34->value = CONV f( 1 ).
+      t34->value = 1.
       t31 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t34 ).
       DATA t35 TYPE string.
       t35 = t10->name.

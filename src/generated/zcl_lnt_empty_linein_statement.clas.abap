@@ -294,7 +294,7 @@ CLASS zcl_lnt_empty_linein_statement IMPLEMENTATION.
         t97 = t98 + t100.
         DATA(t102) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t102->has = abap_true.
-        t102->value = CONV f( 1 ).
+        t102->value = 1.
         t96 = NEW zcl_lnt_position( i_row = t97 i_col = t102 ).
         DATA t106 TYPE REF TO zcl_lnt_position.
         t106 = t41->start.

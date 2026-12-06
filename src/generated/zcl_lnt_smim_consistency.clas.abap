@@ -204,7 +204,7 @@ CLASS zcl_lnt_smim_consistency IMPLEMENTATION.
       DATA t76 TYPE REF TO zcl_lnt_position.
       DATA(t79) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t79->has = abap_true.
-      t79->value = CONV f( 1 ).
+      t79->value = 1.
       t76 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t79 ).
       DATA t81 TYPE REF TO zcl_lnt_issue.
       DATA t82 TYPE REF TO zif_lnt_file.

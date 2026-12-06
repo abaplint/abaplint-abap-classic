@@ -83,7 +83,6 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
         zcl_lnt_semantic_highlighting=>zlnt_builtin_init_1c3f77c0f160( ).
       ENDIF.
       t10 = zcl_lnt_semantic_highlighting=>token_type_map.
-      DATA(t11) = CONV string( zcl_lnt_semantic_module=>source_abap ).
       DATA(t12) = VALUE f( ).
       DATA t14 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       IF zcl_lnt_semantic_highlighting=>zlnt_builtin_init_ceda21d7331d = abap_false.
@@ -92,15 +91,14 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
       t14 = zcl_lnt_semantic_highlighting=>token_types.
       t14->load( ).
       t12 = lines( t14->items ).
-      t9 = t10->set( p0 = t11 p1 = t12 ).
+      t9 = t10->set( p0 = zcl_lnt_semantic_module=>source_abap p1 = t12 ).
       DATA t15 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       IF zcl_lnt_semantic_highlighting=>zlnt_builtin_init_ceda21d7331d = abap_false.
         zcl_lnt_semantic_highlighting=>zlnt_builtin_init_1c3f77c0f160( ).
       ENDIF.
       t15 = zcl_lnt_semantic_highlighting=>token_types.
-      DATA(t16) = CONV string( zcl_lnt_semantic_module=>source_abap ).
       t15->load( ).
-      APPEND t16 TO t15->items.
+      APPEND zcl_lnt_semantic_module=>source_abap TO t15->items.
       t15->save( ).
       DATA t17 TYPE REF TO zlnt_runtime_map__fed782b2fc26.
       DATA t18 TYPE REF TO zlnt_runtime_map__fed782b2fc26.
@@ -108,7 +106,6 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
         zcl_lnt_semantic_highlighting=>zlnt_builtin_init_1c3f77c0f160( ).
       ENDIF.
       t18 = zcl_lnt_semantic_highlighting=>token_type_map.
-      DATA(t19) = CONV string( zcl_lnt_semantic_module=>block_abap ).
       DATA(t20) = VALUE f( ).
       DATA t22 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       IF zcl_lnt_semantic_highlighting=>zlnt_builtin_init_ceda21d7331d = abap_false.
@@ -117,15 +114,14 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
       t22 = zcl_lnt_semantic_highlighting=>token_types.
       t22->load( ).
       t20 = lines( t22->items ).
-      t17 = t18->set( p0 = t19 p1 = t20 ).
+      t17 = t18->set( p0 = zcl_lnt_semantic_module=>block_abap p1 = t20 ).
       DATA t23 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       IF zcl_lnt_semantic_highlighting=>zlnt_builtin_init_ceda21d7331d = abap_false.
         zcl_lnt_semantic_highlighting=>zlnt_builtin_init_1c3f77c0f160( ).
       ENDIF.
       t23 = zcl_lnt_semantic_highlighting=>token_types.
-      DATA(t24) = CONV string( zcl_lnt_semantic_module=>block_abap ).
       t23->load( ).
-      APPEND t24 TO t23->items.
+      APPEND zcl_lnt_semantic_module=>block_abap TO t23->items.
       t23->save( ).
       DATA t25 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       IF zcl_lnt_main_d_module=>zlnt_builtin_init_13c3051ba199 = abap_false.
@@ -210,7 +206,7 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
     t34 = t1->start->zlnt_view_read_no_a9574d1ec283( ).
     DATA(t38) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t38->has = abap_true.
-    t38->value = CONV f( 1 ).
+    t38->value = 1.
     t26 = NEW zcl_lnt_position( i_row = t28 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t34 right = t38 op = `+` ) ).
     DATA t39 TYPE REF TO zcl_lnt_position.
     DATA t41 TYPE f.
@@ -222,7 +218,7 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
     t47 = t1->end->zlnt_view_read_no_a9574d1ec283( ).
     DATA(t51) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t51->has = abap_true.
-    t51->value = CONV f( 1 ).
+    t51->value = 1.
     t39 = NEW zcl_lnt_position( i_row = t41 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t47 right = t51 op = `+` ) ).
     DATA t52 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t52.
@@ -331,8 +327,7 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
         DATA t138 TYPE string.
         t138 = |keyword|.
         IF xsdbool( t135 IS BOUND AND t135 IS INSTANCE OF zcl_lnt_punctuation ) = abap_true.
-          DATA(t142) = CONV string( zcl_lnt_semantic_module=>source_abap ).
-          t138 = t142.
+          t138 = zcl_lnt_semantic_module=>source_abap.
         ELSE.
           DATA(t143) = VALUE abap_bool( ).
           DATA(t144) = VALUE abap_bool( ).
@@ -392,8 +387,7 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
             t143 = xsdbool( t125 IS BOUND AND t125 IS INSTANCE OF zcl_lnt_end_form ).
           ENDIF.
           IF t143 = abap_true.
-            DATA(t178) = CONV string( zcl_lnt_semantic_module=>block_abap ).
-            t138 = t178.
+            t138 = zcl_lnt_semantic_module=>block_abap.
           ELSE.
             DATA(t179) = VALUE abap_bool( ).
             DATA(t180) = VALUE abap_bool( ).
@@ -424,8 +418,7 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
                 t138 = |comment|.
               ELSE.
                 IF xsdbool( t130 IS BOUND AND t130 IS INSTANCE OF zcl_lnt_token_node_regex ) = abap_true.
-                  DATA(t199) = CONV string( zcl_lnt_semantic_module=>source_abap ).
-                  t138 = t199.
+                  t138 = zcl_lnt_semantic_module=>source_abap.
                 ENDIF.
               ENDIF.
             ENDIF.
@@ -444,7 +437,7 @@ CLASS zcl_lnt_semantic_highlighting IMPLEMENTATION.
         t222 = t200->start->col.
         DATA(t232) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t232->has = abap_true.
-        t232->value = CONV f( 1 ).
+        t232->value = 1.
         t220 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t222 right = t232 op = `-` ).
         DATA t233 TYPE f.
         DATA t234 TYPE f.

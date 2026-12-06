@@ -237,9 +237,8 @@ CLASS zcl_lnt_st_token IMPLEMENTATION.
   METHOD to_str.
     DATA t2 TYPE string.
     DATA(t3) = |Token "|.
-    DATA(t4) = CONV string( me->name ).
     DATA(t5) = strlen( t3 ).
-    t2 = |{ t3 }{ t4 }|.
+    t2 = |{ t3 }{ me->name }|.
     DATA(t7) = strlen( t2 ).
     result = |{ t2 }{ |"| }|.
 

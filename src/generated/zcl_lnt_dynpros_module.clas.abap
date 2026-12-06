@@ -27,7 +27,7 @@ CLASS zcl_lnt_dynpros_module IMPLEMENTATION.
       t7 = abap_true.
     ENDIF.
     IF t7 = abap_true.
-      result = CONV f( 0 ).
+      result = 0.
       RETURN.
     ENDIF.
     DATA(t10) = VALUE f( ).

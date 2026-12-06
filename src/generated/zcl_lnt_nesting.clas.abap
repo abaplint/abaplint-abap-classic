@@ -114,7 +114,7 @@ CLASS zcl_lnt_nesting IMPLEMENTATION.
     DATA t2 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t2.
     DATA t4 TYPE f.
-    t4 = CONV f( 0 ).
+    t4 = 0.
     DATA t6 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t6 = t1->statements.
     DATA t11 TYPE REF TO zcl_lnt_statement_node.

@@ -91,16 +91,13 @@ CLASS zcl_lnt_current_scope IMPLEMENTATION.
     t3 = NEW zcl_lnt_current_scope( i_reg_f149 = t1 i_obj_1ed0 = t2 ).
     DATA t7 TYPE REF TO zcl_lnt_current_scope.
     t7 = t3.
-    DATA t10 TYPE REF TO zcl_lnt_position.
     DATA(t13) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t13->has = abap_true.
-    t13->value = CONV f( 1 ).
-    t10 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t13 ).
-    DATA(t15) = CONV string( zcl_lnt_built_in=>filename ).
+    t13->value = 1.
     DATA t16 TYPE REF TO zcl_lnt_iscope_identifier.
     DATA t17 TYPE REF TO zcl_lnt_iscope_identifier.
     DATA t26 TYPE REF TO zcl_lnt_position.
-    t17 = NEW zcl_lnt_iscope_identifier( i_stype = |_builtin| i_sname = |_builtin| i_filename = t15 i_start = t10 i_end = t26 ).
+    t17 = NEW zcl_lnt_iscope_identifier( i_stype = |_builtin| i_sname = |_builtin| i_filename = zcl_lnt_built_in=>filename i_start = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t13 ) i_end = t26 ).
     CREATE OBJECT t17->zlnt_view_ownkeys_b0e8086400eb.
     t17->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.
     DATA t28 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
@@ -175,7 +172,7 @@ CLASS zcl_lnt_current_scope IMPLEMENTATION.
     t94 = t3.
     DATA(t102) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t102->has = abap_true.
-    t102->value = CONV f( 1 ).
+    t102->value = 1.
     DATA t105 TYPE REF TO zcl_lnt_iscope_identifier.
     DATA t106 TYPE REF TO zcl_lnt_iscope_identifier.
     DATA t115 TYPE REF TO zcl_lnt_position.
@@ -263,10 +260,9 @@ CLASS zcl_lnt_current_scope IMPLEMENTATION.
       DATA t26 TYPE REF TO zcl_lnt_lx_identifier.
       DATA(t30) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t30->has = abap_true.
-      t30->value = CONV f( 1 ).
+      t30->value = 1.
       t26 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t30 ) i_str = |abap_bool| ).
       DATA t33 TYPE REF TO zcl_lnt_typed_identifier.
-      DATA(t35) = CONV string( zcl_lnt_built_in=>filename ).
       DATA t40 TYPE REF TO zcl_lnt_abstract_type_data.
       DATA t41 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       DATA(t45) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
@@ -299,17 +295,16 @@ CLASS zcl_lnt_current_scope IMPLEMENTATION.
       ENDIF.
       DATA t68 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       DATA t69 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
-      t33 = NEW zcl_lnt_typed_identifier( i_token = t26 i_filename = t35 i_type_9913 = NEW zcl_lnt_character_type( i_length = CONV f( 1 ) i_extra = t40 ) i_meta = t68 i_value = t69 ).
+      t33 = NEW zcl_lnt_typed_identifier( i_token = t26 i_filename = zcl_lnt_built_in=>filename i_type_9913 = NEW zcl_lnt_character_type( i_length = CONV f( 1 ) i_extra = t40 ) i_meta = t68 i_value = t69 ).
       t22->load( ).
       APPEND t33 TO t22->items.
       t22->save( ).
       DATA t71 TYPE REF TO zcl_lnt_lx_identifier.
       DATA(t75) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t75->has = abap_true.
-      t75->value = CONV f( 1 ).
+      t75->value = 1.
       t71 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t75 ) i_str = |cursor| ).
       DATA t78 TYPE REF TO zcl_lnt_typed_identifier.
-      DATA(t80) = CONV string( zcl_lnt_built_in=>filename ).
       DATA t84 TYPE REF TO zcl_lnt_abstract_type_data.
       DATA t85 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       DATA(t89) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
@@ -342,7 +337,7 @@ CLASS zcl_lnt_current_scope IMPLEMENTATION.
       ENDIF.
       DATA t112 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       DATA t113 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
-      t78 = NEW zcl_lnt_typed_identifier( i_token = t71 i_filename = t80 i_type_9913 = zcl_lnt_integer_type=>get_db65( i_input_967e = t84 ) i_meta = t112 i_value = t113 ).
+      t78 = NEW zcl_lnt_typed_identifier( i_token = t71 i_filename = zcl_lnt_built_in=>filename i_type_9913 = zcl_lnt_integer_type=>get_db65( i_input_967e = t84 ) i_meta = t112 i_value = t113 ).
       t22->load( ).
       APPEND t78 TO t22->items.
       t22->save( ).

@@ -277,7 +277,7 @@ CLASS zcl_lnt_fnd_glbl_dfntns IMPLEMENTATION.
       ENDIF.
       t176 = abap_false.
       DATA(t194) = VALUE f( ).
-      t194 = CONV f( 0 ).
+      t194 = 0.
       DATA t196 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
       CLEAR t196.
       CREATE OBJECT t196.
@@ -360,11 +360,11 @@ CLASS zcl_lnt_fnd_glbl_dfntns IMPLEMENTATION.
     t2 = i_obj_1ed0->get_definition( ).
     DATA t8 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
     IF xsdbool( t2 IS INITIAL ) = abap_true.
-      result = CONV f( 1 ).
+      result = 1.
       RETURN.
     ENDIF.
     DATA(t13) = VALUE f( ).
-    t13 = CONV f( 0 ).
+    t13 = 0.
     DATA t15 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t15 = t2->get_type_definitions( )->get_all( ).
     DATA t19 TYPE REF TO zcl_lnt_type_definitions_entry.
@@ -625,7 +625,7 @@ CLASS zcl_lnt_fnd_glbl_dfntns IMPLEMENTATION.
       t2 = xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_void_type ).
     ENDIF.
     IF t2 = abap_true.
-      result = CONV f( 1 ).
+      result = 1.
       RETURN.
     ENDIF.
     IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_ty_table_type ) = abap_true.
@@ -646,7 +646,7 @@ CLASS zcl_lnt_fnd_glbl_dfntns IMPLEMENTATION.
     ENDIF.
     IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_structure_type ) = abap_true.
       DATA(t30) = VALUE f( ).
-      t30 = CONV f( 0 ).
+      t30 = 0.
       DATA t32 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
       DATA t34 TYPE REF TO zcl_lnt_structure_type.
       t34 ?= t1.
@@ -715,7 +715,7 @@ CLASS zcl_lnt_fnd_glbl_dfntns IMPLEMENTATION.
 
 
 
-    result = CONV f( 0 ).
+    result = 0.
 
   ENDMETHOD.
 

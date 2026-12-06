@@ -24,8 +24,7 @@ CLASS zcl_lnt_abstract_file IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_filename.
-    DATA(t1) = CONV string( me->filename ).
-    result = t1.
+    result = me->filename.
 
   ENDMETHOD.
 
@@ -33,8 +32,7 @@ CLASS zcl_lnt_abstract_file IMPLEMENTATION.
     CONSTANTS range_i32_lower TYPE f VALUE '-2147483648'.
     CONSTANTS range_i32_upper TYPE f VALUE '2147483647'.
     DATA t1 TYPE string.
-    DATA(t2) = CONV string( me->filename ).
-    t1 = t2.
+    t1 = me->filename.
     DATA(t3) = VALUE int8( ).
     DATA t5 TYPE string.
     t5 = t1.

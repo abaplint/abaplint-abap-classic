@@ -74,8 +74,7 @@ CLASS zcl_lnt_hex_type IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_length.
-    DATA(t1) = CONV f( me->length ).
-    result = t1.
+    result = me->length.
 
   ENDMETHOD.
 
@@ -84,7 +83,7 @@ CLASS zcl_lnt_hex_type IMPLEMENTATION.
     DATA(t2) = VALUE string( ).
     DATA(t3) = |```x LENGTH |.
     DATA(t4) = VALUE string( ).
-    DATA(t5) = CONV f( me->length ).
+    DATA(t5) = me->length.
     IF t5 <> trunc( t5 ) OR t5 > range_safe_integer OR t5 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -101,7 +100,7 @@ CLASS zcl_lnt_hex_type IMPLEMENTATION.
     CONSTANTS range_safe_integer TYPE f VALUE '9007199254740991'.
     DATA(t2) = |x LENGTH |.
     DATA(t3) = VALUE string( ).
-    DATA(t4) = CONV f( me->length ).
+    DATA(t4) = me->length.
     IF t4 <> trunc( t4 ) OR t4 > range_safe_integer OR t4 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -127,7 +126,7 @@ CLASS zcl_lnt_hex_type IMPLEMENTATION.
     DATA(t2) = VALUE string( ).
     DATA(t3) = |abap.raw( |.
     DATA(t4) = VALUE string( ).
-    DATA(t5) = CONV f( me->length ).
+    DATA(t5) = me->length.
     IF t5 <> trunc( t5 ) OR t5 > range_safe_integer OR t5 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.

@@ -360,7 +360,7 @@ CLASS zcl_lnt_help IMPLEMENTATION.
     t33 = t4->zlnt_view_read_no_a9574d1ec283( ).
     DATA(t36) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t36->has = abap_true.
-    t36->value = CONV f( 1 ).
+    t36->value = 1.
     t31 = zlnt_runtime_numb_290eb04a9758=>text( zlnt_runtime_numb_290eb04a9758=>calculate( left = t33 right = t36 op = `+` ) ).
     DATA(t37) = strlen( t9 ).
     t8 = |{ t9 }{ t31 }|.

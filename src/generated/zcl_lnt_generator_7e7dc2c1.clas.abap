@@ -24,13 +24,12 @@ CLASS zcl_lnt_generator_7e7dc2c1 IMPLEMENTATION.
   METHOD next.
     CONSTANTS range_i32_lower TYPE f VALUE '-2147483648'.
     CONSTANTS range_i32_upper TYPE f VALUE '2147483647'.
-    DATA(t1) = CONV abap_bool( me->closed ).
-    IF t1 = abap_true.
+    IF me->closed = abap_true.
       DATA t4 TYPE REF TO zif_lnt_object.
       result = NEW zcl_lnt_generator_17955b8b( i_done = abap_true i_value = t4 ).
       RETURN.
     ENDIF.
-    DATA(t6) = CONV f( me->index ).
+    DATA(t6) = me->index.
     DATA t7 TYPE f.
     DATA(t9) = me->array.
     t9->load( ).
@@ -44,7 +43,7 @@ CLASS zcl_lnt_generator_7e7dc2c1 IMPLEMENTATION.
     ENDIF.
     DATA t15 TYPE REF TO zif_lnt_object.
     DATA(t17) = VALUE i( ).
-    DATA(t18) = CONV f( me->index ).
+    DATA(t18) = me->index.
     IF t18 > range_i32_upper.
       t17 = range_i32_upper.
     ELSEIF t18 < range_i32_lower.
@@ -63,9 +62,8 @@ CLASS zcl_lnt_generator_7e7dc2c1 IMPLEMENTATION.
     ELSE.
       t15 ?= t19.
     ENDIF.
-    DATA(t23) = CONV f( me->index ).
     DATA(t24) = CONV f( 1 ).
-    me->index = t23 + t24.
+    me->index = me->index + t24.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `index`.
     result = NEW zcl_lnt_generator_17955b8b( i_done = abap_false i_value = t15 ).
 

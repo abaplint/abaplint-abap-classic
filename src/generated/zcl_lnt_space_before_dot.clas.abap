@@ -147,7 +147,7 @@ CLASS zcl_lnt_space_before_dot IMPLEMENTATION.
     CREATE OBJECT t3.
     DATA t5 TYPE REF TO zcl_lnt_abstract_token.
     DATA t7 TYPE f.
-    t7 = CONV f( 0 ).
+    t7 = 0.
     DATA t14 TYPE REF TO zcl_lnt_structure_node.
     t14 = t1->structure.
     DATA t16 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.

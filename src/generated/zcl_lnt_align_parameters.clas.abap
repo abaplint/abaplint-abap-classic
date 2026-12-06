@@ -367,10 +367,10 @@ CLASS zcl_lnt_align_parameters IMPLEMENTATION.
     DATA t9 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
     DATA(t11) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t11->has = abap_true.
-    t11->value = CONV f( 0 ).
+    t11->value = 0.
     t9 = t11.
     DATA t12 TYPE f.
-    t12 = CONV f( 0 ).
+    t12 = 0.
     DATA t14 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t14 = t1->parameters.
     DATA t16 TYPE REF TO zcl_lnt_iparameter_data.
@@ -413,7 +413,7 @@ CLASS zcl_lnt_align_parameters IMPLEMENTATION.
       t23 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t24 right = t45 op = `+` ).
       DATA(t47) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t47->has = abap_true.
-      t47->value = CONV f( 1 ).
+      t47->value = 1.
       t21 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t23 right = t47 op = `+` ).
       IF xsdbool( t16->eq->row = t12 ) = abap_true.
         CLEAR result.

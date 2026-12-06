@@ -29,9 +29,6 @@ CLASS zcl_lnt_check_syntax IMPLEMENTATION.
 
   METHOD get_metadata.
     DATA t1 TYPE REF TO zcl_lnt_irule_metadata.
-    DATA t2 TYPE string.
-    DATA(t3) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
-    t2 = t3.
     DATA t12 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     CREATE OBJECT t12.
     t12->load( ).
@@ -42,7 +39,7 @@ CLASS zcl_lnt_check_syntax IMPLEMENTATION.
     DATA t22 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
     DATA t24 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
     DATA t26 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
-    t1 = NEW zcl_lnt_irule_metadata( i_key = t2 i_title = |Check syntax| i_short_description = |Enables syntax check and variable resolution| i_bad_example = t18 i_good_example = t20 i_extended_information = t22 i_tags = t12 i_pragma = t24 i_pseudo_comment = t26 ).
+    t1 = NEW zcl_lnt_irule_metadata( i_key = zcl_lnt_syntax_input_module=>check_syntax_key i_title = |Check syntax| i_short_description = |Enables syntax check and variable resolution| i_bad_example = t18 i_good_example = t20 i_extended_information = t22 i_tags = t12 i_pragma = t24 i_pseudo_comment = t26 ).
     CREATE OBJECT t1->zlnt_view_ownkeys_b0e8086400eb.
     t1->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.
     DATA t28 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.

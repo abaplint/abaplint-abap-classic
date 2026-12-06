@@ -214,7 +214,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t53 = t2->col.
     DATA(t59) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t59->has = abap_true.
-    t59->value = CONV f( 1 ).
+    t59->value = 1.
     t52 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t53 right = t59 op = `-` ).
     DATA t61 TYPE f.
     DATA t62 TYPE f.
@@ -227,7 +227,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t71 = t2->col.
     DATA(t77) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t77->has = abap_true.
-    t77->value = CONV f( 1 ).
+    t77->value = 1.
     t70 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t71 right = t77 op = `-` ).
     DATA t78 TYPE f.
     t78 = strlen( t12 ).
@@ -306,7 +306,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t51 = t2->col.
     DATA(t57) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t57->has = abap_true.
-    t57->value = CONV f( 1 ).
+    t57->value = 1.
     t50 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t51 right = t57 op = `-` ).
     DATA t59 TYPE f.
     DATA t60 TYPE f.
@@ -318,7 +318,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t68 = t12->col.
     DATA(t74) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t74->has = abap_true.
-    t74->value = CONV f( 1 ).
+    t74->value = 1.
     t67 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t68 right = t74 op = `-` ).
     DATA t75 TYPE REF TO zcl_lnt_range.
     DATA t76 TYPE REF TO zcl_lnt_no_position.
@@ -479,7 +479,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t98 = t47->col.
     DATA(t104) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t104->has = abap_true.
-    t104->value = CONV f( 1 ).
+    t104->value = 1.
     t97 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t98 right = t104 op = `-` ).
     DATA t106 TYPE f.
     DATA t107 TYPE f.
@@ -492,7 +492,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t116 = t47->col.
     DATA(t122) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t122->has = abap_true.
-    t122->value = CONV f( 1 ).
+    t122->value = 1.
     t115 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t116 right = t122 op = `-` ).
     DATA t123 TYPE f.
     t123 = strlen( t57 ).
@@ -674,7 +674,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t93 = t44->col.
     DATA(t99) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t99->has = abap_true.
-    t99->value = CONV f( 1 ).
+    t99->value = 1.
     t92 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t93 right = t99 op = `-` ).
     DATA t101 TYPE f.
     DATA t102 TYPE f.
@@ -686,7 +686,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t110 = t54->col.
     DATA(t116) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t116->has = abap_true.
-    t116->value = CONV f( 1 ).
+    t116->value = 1.
     t109 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t110 right = t116 op = `-` ).
     DATA t117 TYPE REF TO zcl_lnt_range.
     DATA t118 TYPE REF TO zcl_lnt_no_position.
@@ -789,7 +789,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t192 = t141->col.
     DATA(t198) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t198->has = abap_true.
-    t198->value = CONV f( 1 ).
+    t198->value = 1.
     t191 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t192 right = t198 op = `-` ).
     DATA t200 TYPE f.
     DATA t201 TYPE f.
@@ -802,7 +802,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
     t210 = t141->col.
     DATA(t216) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t216->has = abap_true.
-    t216->value = CONV f( 1 ).
+    t216->value = 1.
     t209 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t210 right = t216 op = `-` ).
     DATA t217 TYPE f.
     t217 = strlen( t151 ).
@@ -1314,7 +1314,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
       t109 = t11->col.
       DATA(t115) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t115->has = abap_true.
-      t115->value = CONV f( 1 ).
+      t115->value = 1.
       t108 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t109 right = t115 op = `-` ).
       DATA t117 TYPE f.
       DATA t118 TYPE f.
@@ -1326,7 +1326,7 @@ CLASS zcl_lnt_symbols IMPLEMENTATION.
       t127 = t21->col.
       DATA(t134) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t134->has = abap_true.
-      t134->value = CONV f( 1 ).
+      t134->value = 1.
       t126 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t127 right = t134 op = `-` ).
       DATA t135 TYPE REF TO zcl_lnt_range.
       CLEAR t135.

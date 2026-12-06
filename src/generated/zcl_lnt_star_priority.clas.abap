@@ -50,7 +50,7 @@ CLASS zcl_lnt_star_priority IMPLEMENTATION.
         CLEAR t18.
         IF xsdbool( xsdbool( t6 IS INITIAL ) = abap_false ) = abap_true.
           DATA t23 TYPE int8.
-          t23 = CONV int8( 2147483647 ).
+          t23 = 2147483647.
           DATA t25 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
           t25 = t6.
           DATA t27 TYPE REF TO zcl_lnt_st_result.

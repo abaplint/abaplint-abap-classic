@@ -739,7 +739,7 @@ CLASS zcl_lnt_remove_descriptions IMPLEMENTATION.
       CLEAR t164.
       DATA(t167) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t167->has = abap_true.
-      t167->value = CONV f( 1 ).
+      t167->value = 1.
       t164 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t167 ).
       DATA t169 TYPE REF TO zcl_lnt_issue.
       CLEAR t169.

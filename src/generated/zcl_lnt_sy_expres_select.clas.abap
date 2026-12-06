@@ -973,9 +973,9 @@ CLASS zcl_lnt_sy_expres_select IMPLEMENTATION.
     DATA(t15) = VALUE f( ).
     DATA(t16) = VALUE f( ).
     DATA(t17) = VALUE f( ).
-    t17 = CONV f( -1 ).
+    t17 = -1.
     DATA(t19) = VALUE f( ).
-    t19 = CONV f( -1 ).
+    t19 = -1.
     DATA t22 TYPE REF TO zcl_lnt_abstract_token.
     DATA t23 TYPE REF TO object.
     DATA(t24) = VALUE i( ).
@@ -3019,7 +3019,7 @@ CLASS zcl_lnt_sy_expres_select IMPLEMENTATION.
     DATA(t6) = zlnt_runtime_desc_78196487750d=>zlnt_member_d321_17502cdda795.
     t3 = i_from->find_all_expressions( i_type_9913 = t6 ).
     DATA t8 TYPE f.
-    t8 = CONV f( -1 ).
+    t8 = -1.
     DATA t10 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t10.
     DATA t13 TYPE REF TO zif_lnt_union_c74a232f.

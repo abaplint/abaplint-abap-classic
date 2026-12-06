@@ -311,7 +311,7 @@ CLASS zcl_lnt_ln_brk_mltpl_prmtrs IMPLEMENTATION.
             t114 = t124->col.
             DATA(t129) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
             t129->has = abap_true.
-            t129->value = CONV f( 1 ).
+            t129->value = 1.
             t113 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t114 right = t129 op = `-` ).
             DATA(t130) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t113 ) ).
             DATA(t131) = strlen( t109 ).

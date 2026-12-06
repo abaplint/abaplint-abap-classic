@@ -99,7 +99,7 @@ CLASS zcl_lnt_spag_helper IMPLEMENTATION.
         DATA t52 TYPE REF TO zcl_lnt_position.
         t52 = t46->start.
         IF t50->equals( i_p = t52 ) = abap_true.
-          t48 = CONV f( 0 ).
+          t48 = 0.
         ELSE.
           DATA(t55) = VALUE f( ).
           DATA(t56) = VALUE i( ).
@@ -711,7 +711,7 @@ CLASS zcl_lnt_spag_helper IMPLEMENTATION.
     DATA t6 TYPE REF TO zcl_lnt_position.
     t6 = t2->start.
     IF t4->equals( i_p = t6 ) = abap_true.
-      result = CONV f( 0 ).
+      result = 0.
       RETURN.
     ENDIF.
     DATA(t9) = VALUE f( ).

@@ -40,7 +40,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `tokens`.
     me->token_index = t5.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `tokenIndex`.
-    me->node_count = CONV f( 0 ).
+    me->node_count = 0.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `nodeCount`.
     DATA t13 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
     IF xsdbool( xsdbool( t3 IS INITIAL ) = abap_false ) = abap_true.
@@ -68,7 +68,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
   METHOD peek.
     DATA t1 TYPE REF TO zcl_lnt_abstract_token.
     DATA(t2) = me->tokens.
-    DATA(t3) = CONV i( me->token_index ).
+    DATA(t3) = me->token_index.
     t3 = t3 + 1.
     DATA t4 TYPE REF TO object.
     t2->load( ).
@@ -94,8 +94,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     DATA(t6) = VALUE i( ).
     DATA t7 TYPE f.
     DATA t8 TYPE f.
-    DATA(t9) = CONV i( me->token_index ).
-    t8 = t9.
+    t8 = me->token_index.
     t7 = t8 + i_offset.
     IF t7 > range_i32_upper.
       t6 = range_i32_upper.
@@ -125,8 +124,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     DATA(t3) = me->tokens.
     DATA t4 TYPE int8.
     DATA t5 TYPE int8.
-    DATA(t6) = CONV i( me->token_index ).
-    t5 = t6.
+    t5 = me->token_index.
     DATA(t7) = CONV int8( 1 ).
     t4 = t5 + t7.
     DATA t8 TYPE REF TO zcl_lnt_result_node.
@@ -154,9 +152,8 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     ENDIF.
     t8 = t10.
     DATA t22 TYPE f.
-    DATA(t23) = CONV f( me->node_count ).
     DATA(t24) = CONV f( 1 ).
-    t22 = t23 + t24.
+    t22 = me->node_count + t24.
     result = zcl_lnt_st_result=>from_chain( i_tokens = t3 i_token_index = t4 i_nodes_5198 = t8 i_node_count = t22 ).
 
   ENDMETHOD.
@@ -167,8 +164,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     DATA t3 TYPE REF TO zcl_lnt_result_node.
     t3 = me->nodes_0226.
     DATA t5 TYPE f.
-    DATA(t6) = CONV f( me->node_count ).
-    t5 = t6.
+    t5 = me->node_count.
     DATA t7 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t7.
     DO.
@@ -233,9 +229,8 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     t10 = me->nodes_0226->node.
     me->nodes_0226 = me->nodes_0226->previous.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `nodes`.
-    DATA(t17) = CONV f( me->node_count ).
     DATA(t18) = CONV f( 1 ).
-    me->node_count = t17 - t18.
+    me->node_count = me->node_count - t18.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `nodeCount`.
     result = t10.
 
@@ -248,7 +243,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     DATA t2 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t2.
     DATA(t3) = VALUE i( ).
-    DATA(t4) = CONV f( me->node_count ).
+    DATA(t4) = me->node_count.
     IF t4 > range_i32_upper.
       t3 = range_i32_upper.
     ELSEIF t4 < range_i32_lower.
@@ -264,9 +259,8 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     DATA t6 TYPE REF TO zcl_lnt_result_node.
     t6 = me->nodes_0226.
     DATA t8 TYPE f.
-    DATA(t10) = CONV f( me->node_count ).
     DATA(t11) = CONV f( 1 ).
-    t8 = t10 - t11.
+    t8 = me->node_count - t11.
     DO.
       IF xsdbool( t8 >= CONV f( 0 ) ) = abap_false.
         EXIT.
@@ -300,7 +294,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     DATA(t1) = i_n_0c97.
     CLEAR me->nodes_0226.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `nodes`.
-    me->node_count = CONV f( 0 ).
+    me->node_count = 0.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `nodeCount`.
     DATA t5 TYPE REF TO zif_lnt_union_4cf1d054.
     DATA t6 TYPE REF TO object.
@@ -352,9 +346,8 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
       ENDIF.
       me->nodes_0226 = t12.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `nodes`.
-      DATA(t25) = CONV f( me->node_count ).
       DATA(t26) = CONV f( 1 ).
-      me->node_count = t25 + t26.
+      me->node_count = me->node_count + t26.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `nodeCount`.
     ENDDO.
   ENDMETHOD.
@@ -366,8 +359,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
 
   METHOD get_token_index.
     DATA t1 TYPE f.
-    DATA(t2) = CONV i( me->token_index ).
-    t1 = t2.
+    t1 = me->token_index.
     result = t1.
 
   ENDMETHOD.
@@ -380,8 +372,7 @@ CLASS zcl_lnt_st_result IMPLEMENTATION.
     t5->load( ).
     t3 = lines( t5->items ).
     DATA t6 TYPE int8.
-    DATA(t7) = CONV i( me->token_index ).
-    t6 = t7.
+    t6 = me->token_index.
     t2 = t3 - t6.
     t1 = t2.
     result = t1.

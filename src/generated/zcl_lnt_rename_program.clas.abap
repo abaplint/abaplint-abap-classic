@@ -735,7 +735,7 @@ CLASS zcl_lnt_rename_program IMPLEMENTATION.
                 CLEAR t423.
                 CREATE OBJECT t423.
                 t423->tag = zlnt_runtime_dyna_a429568d5be8=>tag_number.
-                t423->nval = CONV f( 1 ).
+                t423->nval = 1.
                 t415 = NEW zcl_lnt_opt_vrsn_txt_dcmn_idnt( i_uri = t416 i_version = t423 ).
                 CREATE OBJECT t415->zlnt_view_ownkeys_b0e8086400eb.
                 t415->zlnt_view_ownkeys_b0e8086400eb->tag = zlnt_runtime_dyna_a429568d5be8=>tag_object.

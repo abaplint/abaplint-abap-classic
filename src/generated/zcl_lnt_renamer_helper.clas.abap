@@ -241,7 +241,7 @@ CLASS zcl_lnt_renamer_helper IMPLEMENTATION.
         t126 = t160.
         DATA(t194) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t194->has = abap_true.
-        t194->value = CONV f( 0 ).
+        t194->value = 0.
         IF zlnt_runtime_numb_290eb04a9758=>compare( left = t126 right = t194 op = `>` ) = abap_true.
           DATA t196 TYPE REF TO zcl_lnt_fi_identifier.
           CLEAR t196.
@@ -372,7 +372,7 @@ CLASS zcl_lnt_renamer_helper IMPLEMENTATION.
       t52 = t12->token->start->col.
       DATA(t64) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t64->has = abap_true.
-      t64->value = CONV f( 1 ).
+      t64->value = 1.
       t51 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t52 right = t64 op = `-` ).
       DATA t66 TYPE f.
       DATA t67 TYPE f.
@@ -385,7 +385,7 @@ CLASS zcl_lnt_renamer_helper IMPLEMENTATION.
       t82 = t12->token->start->col.
       DATA(t94) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t94->has = abap_true.
-      t94->value = CONV f( 1 ).
+      t94->value = 1.
       t81 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t82 right = t94 op = `-` ).
       DATA t95 TYPE f.
       t95 = strlen( t2 ).
@@ -2037,7 +2037,7 @@ CLASS zcl_lnt_renamer_helper IMPLEMENTATION.
       t85 = t9->token->start->col.
       DATA(t99) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t99->has = abap_true.
-      t99->value = CONV f( 1 ).
+      t99->value = 1.
       t84 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t85 right = t99 op = `-` ).
       DATA t101 TYPE f.
       DATA t102 TYPE f.
@@ -2050,7 +2050,7 @@ CLASS zcl_lnt_renamer_helper IMPLEMENTATION.
       t119 = t9->token->start->col.
       DATA(t133) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t133->has = abap_true.
-      t133->value = CONV f( 1 ).
+      t133->value = 1.
       t118 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t119 right = t133 op = `-` ).
       DATA t134 TYPE f.
       t134 = strlen( t2 ).

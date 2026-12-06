@@ -35,10 +35,9 @@ CLASS zcl_lnt_sy_conv_body IMPLEMENTATION.
       t32->load( ).
       APPEND t34 TO t32->items.
       t32->save( ).
-      DATA(t43) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t44) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t44->has = abap_true.
-      t44->value = t43.
+      t44->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t46 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t44 i_qualified_name = t46 ).
       RETURN.

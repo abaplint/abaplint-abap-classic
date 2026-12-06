@@ -6055,7 +6055,7 @@ CLASS zcl_lnt_obsolete_statement IMPLEMENTATION.
         t71 = t40->col.
         DATA(t77) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t77->has = abap_true.
-        t77->value = CONV f( 1 ).
+        t77->value = 1.
         t40 = NEW zcl_lnt_position( i_row = t65 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t71 right = t77 op = `+` ) ).
         DATA t82 TYPE REF TO zcl_lnt_position.
         t82 = t37->start.
@@ -6529,7 +6529,7 @@ CLASS zcl_lnt_obsolete_statement IMPLEMENTATION.
               t541 = t526->col.
               DATA(t547) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
               t547->has = abap_true.
-              t547->value = CONV f( 1 ).
+              t547->value = 1.
               t526 = NEW zcl_lnt_position( i_row = t535 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t541 right = t547 op = `-` ) ).
               DATA t554 TYPE REF TO zcl_lnt_abstract_token.
               DATA t555 TYPE REF TO zcl_lnt_abstract_token.

@@ -239,14 +239,13 @@ CLASS zcl_lnt_character_type IMPLEMENTATION.
       t74->value = t71.
       t2->zlnt_view_write_s_f5f18077e8ab( p0 = t74 ).
     ENDIF.
-    DATA(t77) = CONV f( me->length ).
+    DATA(t77) = me->length.
     result = NEW zcl_lnt_character_type( i_length = t77 i_extra = t2 ).
 
   ENDMETHOD.
 
   METHOD get_length.
-    DATA(t1) = CONV f( me->length ).
-    result = t1.
+    result = me->length.
 
   ENDMETHOD.
 
@@ -255,7 +254,7 @@ CLASS zcl_lnt_character_type IMPLEMENTATION.
     DATA(t2) = VALUE string( ).
     DATA(t3) = |```c LENGTH |.
     DATA(t4) = VALUE string( ).
-    DATA(t5) = CONV f( me->length ).
+    DATA(t5) = me->length.
     IF t5 <> trunc( t5 ) OR t5 > range_safe_integer OR t5 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -272,7 +271,7 @@ CLASS zcl_lnt_character_type IMPLEMENTATION.
     CONSTANTS range_safe_integer TYPE f VALUE '9007199254740991'.
     DATA(t2) = |c LENGTH |.
     DATA(t3) = VALUE string( ).
-    DATA(t4) = CONV f( me->length ).
+    DATA(t4) = me->length.
     IF t4 <> trunc( t4 ) OR t4 > range_safe_integer OR t4 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -303,7 +302,7 @@ CLASS zcl_lnt_character_type IMPLEMENTATION.
     DATA(t2) = VALUE string( ).
     DATA(t3) = |abap.char( |.
     DATA(t4) = VALUE string( ).
-    DATA(t5) = CONV f( me->length ).
+    DATA(t5) = me->length.
     IF t5 <> trunc( t5 ) OR t5 > range_safe_integer OR t5 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.

@@ -190,7 +190,7 @@ CLASS zcl_lnt_structure_parser IMPLEMENTATION.
       DATA t41 TYPE REF TO zcl_lnt_position.
       DATA(t44) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t44->has = abap_true.
-      t44->value = CONV f( 1 ).
+      t44->value = 1.
       t41 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t44 ).
       DATA t45 TYPE string.
       t45 = t25->error_description.

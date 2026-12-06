@@ -3248,7 +3248,7 @@ CLASS zcl_lnt_cds_check_syntax IMPLEMENTATION.
         t44 = t51->replace( p0 = t46 p1 = |'| ).
         DATA t57 TYPE f.
         t57 = strlen( t44 ).
-        DATA(t61) = CONV f( zcl_lnt_cds_chck_syntx_mdl=>max_label_length ).
+        DATA(t61) = zcl_lnt_cds_chck_syntx_mdl=>max_label_length.
         IF xsdbool( t57 > t61 ) = abap_true.
           DATA(t62) = VALUE string( ).
           DATA(t64) = VALUE string( ).
@@ -3262,7 +3262,7 @@ CLASS zcl_lnt_cds_check_syntax IMPLEMENTATION.
           DATA(t74) = strlen( t66 ).
           t65 = |{ t66 }{ | characters, maximum is | }|.
           DATA(t75) = VALUE string( ).
-          DATA(t76) = CONV f( zcl_lnt_cds_chck_syntx_mdl=>max_label_length ).
+          DATA(t76) = zcl_lnt_cds_chck_syntx_mdl=>max_label_length.
           IF t76 <> trunc( t76 ) OR t76 > range_safe_integer OR t76 < 0 - range_safe_integer.
             RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
           ENDIF.

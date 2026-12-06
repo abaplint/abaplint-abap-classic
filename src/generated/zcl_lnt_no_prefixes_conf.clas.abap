@@ -72,7 +72,7 @@ CLASS zcl_lnt_no_prefixes_conf IMPLEMENTATION.
     me->zlnt_view_write_s_5d2436c6d6c3( p0 = abap_true ).
     DATA(t15) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t15->has = abap_true.
-    t15->value = CONV f( 10 ).
+    t15->value = 10.
     me->zlnt_view_write_s_17c92bfb8c4c( p0 = t15 ).
   ENDMETHOD.
 

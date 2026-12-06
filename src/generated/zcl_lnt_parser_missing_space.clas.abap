@@ -134,7 +134,7 @@ CLASS zcl_lnt_parser_missing_space IMPLEMENTATION.
     DATA t4 TYPE REF TO zcl_lnt_position.
     DATA(t8) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t8->has = abap_true.
-    t8->value = CONV f( 0 ).
+    t8->value = 0.
     t4 = NEW zcl_lnt_position( i_row = CONV f( 0 ) i_col = t8 ).
     DATA t9 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t9 = t1->statements.
@@ -627,7 +627,7 @@ CLASS zcl_lnt_parser_missing_space IMPLEMENTATION.
                           t334 = t297->start->col.
                           DATA(t344) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
                           t344->has = abap_true.
-                          t344->value = CONV f( 1 ).
+                          t344->value = 1.
                           t333 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t334 right = t344 op = `+` ).
                           DATA t352 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
                           t352 = t304->start->col.
@@ -872,7 +872,7 @@ CLASS zcl_lnt_parser_missing_space IMPLEMENTATION.
           t81 = t30->start->col.
           DATA(t91) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t91->has = abap_true.
-          t91->value = CONV f( 1 ).
+          t91->value = 1.
           t80 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t81 right = t91 op = `+` ).
           DATA t92 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
           DATA t98 TYPE REF TO zcl_lnt_position.
@@ -1149,7 +1149,7 @@ CLASS zcl_lnt_parser_missing_space IMPLEMENTATION.
           t81 = t30->start->col.
           DATA(t91) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t91->has = abap_true.
-          t91->value = CONV f( 1 ).
+          t91->value = 1.
           t80 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t81 right = t91 op = `+` ).
           DATA t92 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
           DATA t98 TYPE REF TO zcl_lnt_position.
@@ -1345,7 +1345,7 @@ CLASS zcl_lnt_parser_missing_space IMPLEMENTATION.
           t81 = t30->start->col.
           DATA(t91) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t91->has = abap_true.
-          t91->value = CONV f( 1 ).
+          t91->value = 1.
           t80 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t81 right = t91 op = `+` ).
           DATA t92 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
           DATA t98 TYPE REF TO zcl_lnt_position.
@@ -2208,7 +2208,7 @@ CLASS zcl_lnt_parser_missing_space IMPLEMENTATION.
         t107 = t35->start->col.
         DATA(t118) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t118->has = abap_true.
-        t118->value = CONV f( 1 ).
+        t118->value = 1.
         t106 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t107 right = t118 op = `+` ).
         DATA t127 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
         t127 = t51->start->col.
@@ -2372,7 +2372,7 @@ CLASS zcl_lnt_parser_missing_space IMPLEMENTATION.
       t45 = t9->start->col.
       DATA(t55) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t55->has = abap_true.
-      t55->value = CONV f( 1 ).
+      t55->value = 1.
       t44 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t45 right = t55 op = `+` ).
       DATA t63 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
       t63 = t16->start->col.

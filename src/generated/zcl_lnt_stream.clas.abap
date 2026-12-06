@@ -21,7 +21,7 @@ CLASS zcl_lnt_stream IMPLEMENTATION.
 
   METHOD take_next.
     DATA(t2) = VALUE string( ).
-    DATA(t3) = CONV string( me->buffer ).
+    DATA(t3) = me->buffer.
     DATA(t4) = 0.
     DATA(t5) = 1.
     DATA(t6) = strlen( t3 ).
@@ -35,8 +35,7 @@ CLASS zcl_lnt_stream IMPLEMENTATION.
     t6 = t5 - t4.
     t2 = t3+t4(t6).
     DATA t8 TYPE string.
-    DATA(t9) = CONV string( me->buffer ).
-    t8 = t9.
+    t8 = me->buffer.
     DATA(t10) = VALUE string( ).
     DATA(t12) = 1.
     DATA t13 TYPE i.
@@ -59,7 +58,7 @@ CLASS zcl_lnt_stream IMPLEMENTATION.
 
   METHOD peek_next.
     DATA(t2) = VALUE string( ).
-    DATA(t3) = CONV string( me->buffer ).
+    DATA(t3) = me->buffer.
     DATA(t4) = 0.
     DATA(t5) = 1.
     DATA(t6) = strlen( t3 ).
@@ -78,8 +77,7 @@ CLASS zcl_lnt_stream IMPLEMENTATION.
 
   METHOD length.
     DATA t1 TYPE f.
-    DATA(t3) = CONV string( me->buffer ).
-    t1 = strlen( t3 ).
+    t1 = strlen( me->buffer ).
     result = t1.
 
   ENDMETHOD.

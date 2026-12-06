@@ -43,7 +43,7 @@ CLASS zcl_lnt_expression_node IMPLEMENTATION.
   METHOD constructor.
     DATA(t1) = i_expression.
     super->constructor( ).
-    me->token_count = CONV f( 0 ).
+    me->token_count = 0.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `tokenCount`.
     me->expression = t1.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `expression`.
@@ -100,8 +100,7 @@ CLASS zcl_lnt_expression_node IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD count_tokens.
-    DATA(t1) = CONV f( me->token_count ).
-    result = t1.
+    result = me->token_count.
 
   ENDMETHOD.
 
@@ -1683,7 +1682,7 @@ CLASS zcl_lnt_expression_node IMPLEMENTATION.
       ELSE.
         t9 ?= t10.
       ENDIF.
-      DATA(t15) = CONV f( me->token_count ).
+      DATA(t15) = me->token_count.
       DATA t16 TYPE f.
       t16 = t9->count_tokens( ).
       me->token_count = t15 + t16.

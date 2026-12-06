@@ -451,9 +451,9 @@ CLASS zcl_lnt_parser_bad_exceptions IMPLEMENTATION.
     t2 = i_statement->get_tokens( ).
     DATA(t5) = VALUE f( ).
     DATA t7 TYPE f.
-    t7 = CONV f( -1 ).
+    t7 = -1.
     DATA t9 TYPE f.
-    t9 = CONV f( -1 ).
+    t9 = -1.
     DATA t12 TYPE REF TO zcl_lnt_abstract_token.
     DATA t13 TYPE REF TO object.
     DATA(t14) = VALUE i( ).
