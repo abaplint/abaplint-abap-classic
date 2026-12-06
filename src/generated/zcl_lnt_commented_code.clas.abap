@@ -382,7 +382,7 @@ CLASS zcl_lnt_commented_code IMPLEMENTATION.
           t98 = t99.
           DATA(t103) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t103->has = abap_true.
-          t103->value = CONV f( 1 ).
+          t103->value = 1.
           t16 = NEW zcl_lnt_position( i_row = t98 i_col = t103 ).
         ENDIF.
         DATA(t106) = VALUE string( ).

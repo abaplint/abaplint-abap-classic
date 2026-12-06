@@ -120,8 +120,7 @@ CLASS zcl_lnt_event_definition IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD is_static_4685.
-    DATA(t1) = CONV abap_bool( me->is_static_b389 ).
-    result = t1.
+    result = me->is_static_b389.
 
   ENDMETHOD.
 

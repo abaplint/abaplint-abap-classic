@@ -176,7 +176,7 @@ CLASS zcl_lnt_check_comments IMPLEMENTATION.
     IF t19 = abap_true.
       DATA(t34) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t34->has = abap_true.
-      t34->value = CONV f( 10 ).
+      t34->value = 10.
       t16 = t34.
     ENDIF.
     DATA t36 TYPE REF TO zlnt_runtime_arra_595b0cb55f64.

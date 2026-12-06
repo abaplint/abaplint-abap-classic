@@ -211,7 +211,7 @@ CLASS zcl_lnt_start_at_tab IMPLEMENTATION.
       t72 = t37->col.
       DATA(t78) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t78->has = abap_true.
-      t78->value = CONV f( 1 ).
+      t78->value = 1.
       t71 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t72 right = t78 op = `-` ).
       DATA(t79) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t71 ) ).
       DATA t80 TYPE f.
@@ -225,7 +225,7 @@ CLASS zcl_lnt_start_at_tab IMPLEMENTATION.
       t70 = t83.
       DATA(t85) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t85->has = abap_true.
-      t85->value = CONV f( 0 ).
+      t85->value = 0.
       t69 = zlnt_runtime_numb_290eb04a9758=>compare( left = t70 right = t85 op = `!=` ).
       t68 = t69.
       IF t69 = abap_true.

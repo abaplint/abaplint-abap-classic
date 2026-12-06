@@ -85,8 +85,7 @@ CLASS zcl_lnt_abstract_object IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_name.
-    DATA(t1) = CONV string( me->name ).
-    result = t1.
+    result = me->name.
 
   ENDMETHOD.
 
@@ -257,8 +256,7 @@ CLASS zcl_lnt_abstract_object IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD is_dirty.
-    DATA(t1) = CONV abap_bool( me->dirty ).
-    result = t1.
+    result = me->dirty.
 
   ENDMETHOD.
 
@@ -273,9 +271,9 @@ CLASS zcl_lnt_abstract_object IMPLEMENTATION.
     DATA t15 TYPE REF TO zcl_lnt_position.
     DATA(t18) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t18->has = abap_true.
-    t18->value = CONV f( 1 ).
+    t18->value = 1.
     t15 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t18 ).
-    DATA(t19) = CONV string( me->name ).
+    DATA(t19) = me->name.
     result = NEW zcl_lnt_fi_identifier( i_token = NEW zcl_lnt_lx_identifier( i_start = t15 i_str = t19 ) i_filename = t1->get_filename( ) ).
 
   ENDMETHOD.
@@ -286,7 +284,7 @@ CLASS zcl_lnt_abstract_object IMPLEMENTATION.
     DATA t4 TYPE string.
     DATA t5 TYPE string.
     DATA t6 TYPE string.
-    DATA(t7) = CONV string( me->name ).
+    DATA(t7) = me->name.
     DATA(t8) = strlen( t7 ).
     t6 = t7.
     TRANSLATE t6 TO LOWER CASE.
@@ -310,7 +308,7 @@ CLASS zcl_lnt_abstract_object IMPLEMENTATION.
     DATA t25 TYPE string.
     DATA t26 TYPE string.
     DATA t27 TYPE string.
-    DATA(t28) = CONV string( me->name ).
+    DATA(t28) = me->name.
     DATA(t29) = strlen( t28 ).
     t27 = t28.
     TRANSLATE t27 TO LOWER CASE.

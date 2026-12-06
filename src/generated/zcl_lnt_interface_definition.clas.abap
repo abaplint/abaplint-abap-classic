@@ -523,7 +523,7 @@ CLASS zcl_lnt_interface_definition IMPLEMENTATION.
           CREATE OBJECT t137.
           t137->tag = zlnt_runtime_dyna_a429568d5be8=>tag_string.
           t137->sval = |Object|.
-          DATA(t139) = CONV string( me->filename ).
+          DATA(t139) = me->filename.
           DATA t142 TYPE REF TO zcl_lnt_ireference_extras.
           CLEAR t142.
           DATA t143 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
@@ -620,7 +620,7 @@ CLASS zcl_lnt_interface_definition IMPLEMENTATION.
             CREATE OBJECT t203.
             t203->tag = zlnt_runtime_dyna_a429568d5be8=>tag_string.
             t203->sval = |Object (Void)|.
-            DATA(t205) = CONV string( me->filename ).
+            DATA(t205) = me->filename.
             DATA t206 TYPE REF TO zcl_lnt_ireference_extras.
             CLEAR t206.
             t199->add_reference( i_usage = t11 i_referencing = t202 i_type_9913 = t203 i_filename = t205 i_extra = t206 ).

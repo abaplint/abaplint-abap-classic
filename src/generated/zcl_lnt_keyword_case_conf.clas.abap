@@ -78,7 +78,7 @@ CLASS zcl_lnt_keyword_case_conf IMPLEMENTATION.
     me->zlnt_view_write_s_380cf81d7f21( p0 = t14 ).
     DATA(t16) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t16->has = abap_true.
-    t16->value = CONV f( 10 ).
+    t16->value = 10.
     me->zlnt_view_write_s_a55fb27298a6( p0 = t16 ).
   ENDMETHOD.
 

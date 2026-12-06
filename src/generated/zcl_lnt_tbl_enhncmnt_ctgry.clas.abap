@@ -157,7 +157,7 @@ CLASS zcl_lnt_tbl_enhncmnt_ctgry IMPLEMENTATION.
       DATA t48 TYPE REF TO zcl_lnt_position.
       DATA(t51) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t51->has = abap_true.
-      t51->value = CONV f( 1 ).
+      t51->value = 1.
       t48 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t51 ).
       DATA t53 TYPE REF TO zcl_lnt_issue.
       DATA t54 TYPE REF TO zif_lnt_file.

@@ -139,7 +139,7 @@ CLASS zcl_lnt_unnecessary_return IMPLEMENTATION.
     DATA t20 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t20 = t1->statements.
     DATA t26 TYPE f.
-    t26 = CONV f( 0 ).
+    t26 = 0.
     DATA t28 TYPE i.
     t28 = 0.
     DO.
@@ -182,7 +182,7 @@ CLASS zcl_lnt_unnecessary_return IMPLEMENTATION.
         t44 = xsdbool( t41 IS BOUND AND t41 IS INSTANCE OF zcl_lnt_st_function_module ).
       ENDIF.
       IF t44 = abap_true.
-        t26 = CONV f( 0 ).
+        t26 = 0.
         DATA(t55) = 1.
         t28 = t28 + t55.
         CONTINUE.

@@ -836,44 +836,38 @@ CLASS zcl_lnt_method_definition IMPLEMENTATION.
     ENDDO.
     me->visibility = t2.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `visibility`.
-    DATA(t556) = CONV abap_bool( me->abstract ).
+    DATA(t556) = me->abstract.
     me->parameters = NEW zcl_lnt_ty_method_parameters( i_node = t1 i_input_967e = t3 i_abstract_method = t556 ).
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `parameters`.
   ENDMETHOD.
 
   METHOD get_visibility.
-    DATA(t1) = CONV f( me->visibility ).
-    result = t1.
+    result = me->visibility.
 
   ENDMETHOD.
 
   METHOD get_class_name.
-    DATA(t1) = CONV string( me->class_name ).
-    result = t1.
+    result = me->class_name.
 
   ENDMETHOD.
 
   METHOD is_redefinition.
-    DATA(t1) = CONV abap_bool( me->redefinition ).
-    result = t1.
+    result = me->redefinition.
 
   ENDMETHOD.
 
   METHOD is_abstract.
-    DATA(t1) = CONV abap_bool( me->abstract ).
-    result = t1.
+    result = me->abstract.
 
   ENDMETHOD.
 
   METHOD is_static_4685.
-    DATA(t1) = CONV abap_bool( me->static_9977 ).
-    result = t1.
+    result = me->static_9977.
 
   ENDMETHOD.
 
   METHOD is_event_handler.
-    DATA(t1) = CONV abap_bool( me->event_handler ).
-    result = t1.
+    result = me->event_handler.
 
   ENDMETHOD.
 

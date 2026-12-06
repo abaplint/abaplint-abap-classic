@@ -210,7 +210,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
         DATA t37 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
         CLEAR t37.
         DATA t38 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
-        DATA(t39) = CONV string( me->file_contents ).
+        DATA(t39) = me->file_contents.
         DATA(t40) = |\n|.
         DATA(t41) = strlen( t39 ).
         DATA(t42) = VALUE i( ).
@@ -292,7 +292,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
         t74 = t20->col.
         DATA(t80) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t80->has = abap_true.
-        t80->value = CONV f( 1 ).
+        t80->value = 1.
         t72 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t74 right = t80 op = `-` ) ).
         DATA(t81) = strlen( t47 ).
         IF t71 < 0.
@@ -328,7 +328,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
         t91 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t92 right = t101 op = `+` ).
         DATA(t103) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t103->has = abap_true.
-        t103->value = CONV f( 1 ).
+        t103->value = 1.
         t89 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t91 right = t103 op = `-` ) ).
         DATA(t104) = VALUE i( ).
         t104 = strlen( t85 ).
@@ -578,7 +578,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
           DATA t254 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
           CLEAR t254.
           DATA t255 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
-          DATA(t256) = CONV string( me->file_contents ).
+          DATA(t256) = me->file_contents.
           DATA(t257) = |\n|.
           DATA(t258) = strlen( t256 ).
           DATA(t259) = VALUE i( ).
@@ -660,7 +660,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
           t291 = t132->col.
           DATA(t297) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t297->has = abap_true.
-          t297->value = CONV f( 1 ).
+          t297->value = 1.
           t289 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t291 right = t297 op = `-` ) ).
           DATA(t298) = strlen( t264 ).
           IF t288 < 0.
@@ -696,7 +696,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
           t308 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t309 right = t318 op = `+` ).
           DATA(t320) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t320->has = abap_true.
-          t320->value = CONV f( 1 ).
+          t320->value = 1.
           t306 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t308 right = t320 op = `-` ) ).
           DATA(t321) = VALUE i( ).
           t321 = strlen( t302 ).
@@ -768,8 +768,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
       ENDIF.
 
     ENDDO.
-    DATA(t345) = CONV string( me->file_contents ).
-    result = t345.
+    result = me->file_contents.
 
   ENDMETHOD.
 
@@ -960,7 +959,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
     DATA(t2) = i_str.
     DATA t3 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     DATA t4 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
-    DATA(t5) = CONV string( me->file_contents ).
+    DATA(t5) = me->file_contents.
     DATA(t6) = |\n|.
     DATA(t7) = strlen( t5 ).
     DATA t8 TYPE i.
@@ -1041,7 +1040,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
     t40 = t1->col.
     DATA(t46) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t46->has = abap_true.
-    t46->value = CONV f( 1 ).
+    t46->value = 1.
     t38 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t40 right = t46 op = `-` ) ).
     DATA(t47) = strlen( t13 ).
     IF t37 < 0.
@@ -1075,7 +1074,7 @@ CLASS zcl_lnt_fix_case IMPLEMENTATION.
     t57 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t58 right = t67 op = `+` ).
     DATA(t69) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t69->has = abap_true.
-    t69->value = CONV f( 1 ).
+    t69->value = 1.
     t55 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t57 right = t69 op = `-` ) ).
     DATA t70 TYPE i.
     t70 = strlen( t51 ).

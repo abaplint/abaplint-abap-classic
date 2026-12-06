@@ -19,7 +19,7 @@ CLASS zcl_lnt_method_length_stats IMPLEMENTATION.
     DATA t6 TYPE string.
     t6 = ||.
     DATA t8 TYPE f.
-    t8 = CONV f( 0 ).
+    t8 = 0.
     DATA t10 TYPE abap_bool.
     t10 = abap_false.
     IF xsdbool( xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_abap_object ) = abap_false ) = abap_true.
@@ -86,7 +86,7 @@ CLASS zcl_lnt_method_length_stats IMPLEMENTATION.
           t4 = t35->get_first_token( )->start.
           t6 = zcl_lnt_method_length_stats=>find_name( i_stat = t35 ).
           t10 = abap_true.
-          t8 = CONV f( 0 ).
+          t8 = 0.
         ELSE.
           IF xsdbool( t40 IS BOUND AND t40 IS INSTANCE OF zcl_lnt_st_clss_implmnttn ) = abap_true.
             DATA t61 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.

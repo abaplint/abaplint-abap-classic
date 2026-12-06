@@ -1991,10 +1991,9 @@ CLASS zcl_lnt_sy_method_parameters IMPLEMENTATION.
           t266->save( ).
           DATA t276 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t276.
-          DATA(t278) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
           DATA(t279) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
           t279->has = abap_true.
-          t279->value = t278.
+          t279->value = zcl_lnt_syntax_input_module=>check_syntax_key.
           t276 = t279.
           DATA t281 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t281.

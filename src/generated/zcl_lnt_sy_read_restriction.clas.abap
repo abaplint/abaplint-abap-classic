@@ -255,7 +255,7 @@ CLASS zcl_lnt_sy_read_restriction IMPLEMENTATION.
     DATA t82 TYPE REF TO zlnt_runtime_opti_7f2541396f43.
     t79 = t1->get_tokens( i_with_pragmas = t82 ).
     DATA t83 TYPE f.
-    t83 = CONV f( 0 ).
+    t83 = 0.
     DO.
       DATA t86 TYPE f.
       DATA(t88) = CONV f( 2 ).

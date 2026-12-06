@@ -119,7 +119,7 @@ CLASS zcl_lnt_token_node IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD count_tokens.
-    result = CONV f( 1 ).
+    result = 1.
 
   ENDMETHOD.
 

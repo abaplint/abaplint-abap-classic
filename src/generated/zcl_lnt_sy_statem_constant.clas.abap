@@ -137,10 +137,9 @@ CLASS zcl_lnt_sy_statem_constant IMPLEMENTATION.
         DATA(t122) = VALUE string( ).
         t122 = t2->filename.
         DATA t124 TYPE REF TO zcl_lnt_void_type.
-        DATA(t127) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
         DATA(t128) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
         t128->has = abap_true.
-        t128->value = t127.
+        t128->value = zcl_lnt_syntax_input_module=>check_syntax_key.
         DATA t130 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
         t124 = zcl_lnt_void_type=>get_db65( i_voided = t128 i_qualified_name = t130 ).
         DATA t131 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.

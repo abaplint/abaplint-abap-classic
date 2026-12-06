@@ -800,10 +800,9 @@ CLASS zcl_lnt_sy_statics IMPLEMENTATION.
                 CLEAR t542.
                 DATA t543 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t543.
-                DATA(t545) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
                 DATA(t546) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                 t546->has = abap_true.
-                t546->value = t545.
+                t546->value = zcl_lnt_syntax_input_module=>check_syntax_key.
                 t543 = t546.
                 DATA t548 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t548.

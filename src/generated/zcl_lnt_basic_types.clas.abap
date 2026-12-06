@@ -733,19 +733,16 @@ CLASS zcl_lnt_basic_types IMPLEMENTATION.
     DATA t566 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
     t553 = t555->lookup_builtin_type( i_name = t562 i_length = t564 i_decimals_2eed = t565 i_qualified_name = t566 ).
     IF xsdbool( t553 IS BOUND ) = abap_true.
-      DATA t572 TYPE REF TO zcl_lnt_lx_identifier.
       DATA t573 TYPE REF TO zcl_lnt_position.
       DATA(t576) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t576->has = abap_true.
-      t576->value = CONV f( 1 ).
+      t576->value = 1.
       t573 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t576 ).
       DATA t577 TYPE string.
       t577 = t1->value.
-      t572 = NEW zcl_lnt_lx_identifier( i_start = t573 i_str = t577 ).
-      DATA(t579) = CONV string( zcl_lnt_built_in=>filename ).
       DATA t582 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
       DATA t583 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
-      result = NEW zcl_lnt_typed_identifier( i_token = t572 i_filename = t579 i_type_9913 = t553 i_meta = t582 i_value = t583 ).
+      result = NEW zcl_lnt_typed_identifier( i_token = NEW zcl_lnt_lx_identifier( i_start = t573 i_str = t577 ) i_filename = zcl_lnt_built_in=>filename i_type_9913 = t553 i_meta = t582 i_value = t583 ).
       RETURN.
     ENDIF.
     DATA t585 TYPE REF TO zcl_lnt_typed_identifier.
@@ -5767,7 +5764,7 @@ CLASS zcl_lnt_basic_types IMPLEMENTATION.
             ENDIF.
             IF t1002 = abap_true.
               DATA(t1017) = VALUE f( ).
-              t1017 = CONV f( 1 ).
+              t1017 = 1.
               DATA t1019 TYPE REF TO zcl_lnt_expression_node.
               DATA(t1022) = zlnt_runtime_desc_78196487750d=>zlnt_member_d142_ab91f6798a5a.
               t1019 = t1->find_direct_expression( i_type_9913 = t1022 ).

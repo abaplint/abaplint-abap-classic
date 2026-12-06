@@ -1139,7 +1139,7 @@ CLASS zcl_lnt_message_exists_rule IMPLEMENTATION.
       RETURN.
     ENDIF.
     DATA t19 TYPE f.
-    t19 = CONV f( 0 ).
+    t19 = 0.
     DATA t21 TYPE abap_bool.
     t21 = abap_false.
     DATA t23 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.

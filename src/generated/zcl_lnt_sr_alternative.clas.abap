@@ -216,7 +216,7 @@ CLASS zcl_lnt_sr_alternative IMPLEMENTATION.
     DATA(t2) = i_parent.
     me->setup_map( ).
     DATA t3 TYPE f.
-    t3 = CONV f( 0 ).
+    t3 = 0.
     DATA t5 TYPE string.
     t5 = ||.
     t1->load( ).

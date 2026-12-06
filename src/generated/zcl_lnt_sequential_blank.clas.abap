@@ -165,7 +165,7 @@ CLASS zcl_lnt_sequential_blank IMPLEMENTATION.
     DATA t4 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     t4 = t1->file->get_raw_rows( ).
     DATA t11 TYPE f.
-    t11 = CONV f( 0 ).
+    t11 = 0.
     DATA t13 TYPE i.
     t13 = 0.
     DO.
@@ -177,13 +177,13 @@ CLASS zcl_lnt_sequential_blank IMPLEMENTATION.
         DATA(t25) = CONV f( 1 ).
         t11 = t11 + t25.
       ELSE.
-        t11 = CONV f( 0 ).
+        t11 = 0.
       ENDIF.
       DATA t29 TYPE f.
       t29 = me->conf->zlnt_view_read_sr_b5fa62719708( ).
       IF xsdbool( t11 = t29 ) = abap_true.
         DATA t31 TYPE f.
-        t31 = CONV f( 1 ).
+        t31 = 1.
         DO.
           DATA t33 TYPE abap_bool.
           DATA t34 TYPE abap_bool.
@@ -229,7 +229,7 @@ CLASS zcl_lnt_sequential_blank IMPLEMENTATION.
         t61 = t62.
         DATA(t66) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t66->has = abap_true.
-        t66->value = CONV f( 1 ).
+        t66->value = 1.
         t60 = NEW zcl_lnt_position( i_row = t61 i_col = t66 ).
         DATA t68 TYPE REF TO zcl_lnt_position.
         CLEAR t68.

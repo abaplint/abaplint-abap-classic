@@ -99,10 +99,9 @@ CLASS zcl_lnt_sy_source_field IMPLEMENTATION.
         APPEND t93 TO t91->items.
         t91->save( ).
       ENDIF.
-      DATA(t102) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t103) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t103->has = abap_true.
-      t103->value = t102.
+      t103->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t105 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t103 i_qualified_name = t105 ).
       RETURN.

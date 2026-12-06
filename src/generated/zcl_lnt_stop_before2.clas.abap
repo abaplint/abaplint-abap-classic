@@ -119,10 +119,7 @@ CLASS zcl_lnt_stop_before2 IMPLEMENTATION.
       ENDIF.
       DATA t29 TYPE abap_bool.
       DATA t30 TYPE abap_bool.
-      DATA t31 TYPE string.
-      t31 = t10->str_upper.
-      DATA(t36) = CONV string( me->t1 ).
-      t30 = xsdbool( t31 = t36 ).
+      t30 = xsdbool( t10->str_upper = me->t1 ).
       t29 = t30.
       IF t30 = abap_true.
         DATA(t37) = VALUE abap_bool( ).
@@ -181,7 +178,7 @@ CLASS zcl_lnt_stop_before2 IMPLEMENTATION.
         ENDIF.
         t38 = t58.
         DATA t69 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
-        DATA(t71) = CONV string( me->t2 ).
+        DATA(t71) = me->t2.
         DATA(t72) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
         t72->has = abap_true.
         t72->value = t71.
@@ -219,14 +216,12 @@ CLASS zcl_lnt_stop_before2 IMPLEMENTATION.
     DATA t3 TYPE string.
     DATA t4 TYPE string.
     DATA(t5) = |Railroad.Terminal('stopBefore(|.
-    DATA(t6) = CONV string( me->t1 ).
     DATA(t7) = strlen( t5 ).
-    t4 = |{ t5 }{ t6 }|.
+    t4 = |{ t5 }{ me->t1 }|.
     DATA(t9) = strlen( t4 ).
     t3 = |{ t4 }{ | | }|.
-    DATA(t10) = CONV string( me->t2 ).
     DATA(t11) = strlen( t3 ).
-    t2 = |{ t3 }{ t10 }|.
+    t2 = |{ t3 }{ me->t2 }|.
     DATA(t13) = strlen( t2 ).
     result = |{ t2 }{ |)')| }|.
 
@@ -237,14 +232,12 @@ CLASS zcl_lnt_stop_before2 IMPLEMENTATION.
     DATA t3 TYPE string.
     DATA t4 TYPE string.
     DATA(t5) = |stopBefore(|.
-    DATA(t6) = CONV string( me->t1 ).
     DATA(t7) = strlen( t5 ).
-    t4 = |{ t5 }{ t6 }|.
+    t4 = |{ t5 }{ me->t1 }|.
     DATA(t9) = strlen( t4 ).
     t3 = |{ t4 }{ |,| }|.
-    DATA(t10) = CONV string( me->t2 ).
     DATA(t11) = strlen( t3 ).
-    t2 = |{ t3 }{ t10 }|.
+    t2 = |{ t3 }{ me->t2 }|.
     DATA(t13) = strlen( t2 ).
     result = |{ t2 }{ |)| }|.
 

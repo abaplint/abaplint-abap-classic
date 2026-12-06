@@ -269,7 +269,7 @@ CLASS zcl_lnt_dynpro_checks IMPLEMENTATION.
           DATA t102 TYPE REF TO zcl_lnt_position.
           DATA(t105) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t105->has = abap_true.
-          t105->value = CONV f( 1 ).
+          t105->value = 1.
           t102 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t105 ).
           DATA(t107) = VALUE string( ).
           DATA t108 TYPE REF TO zcl_lnt_irule_metadata.
@@ -856,7 +856,7 @@ CLASS zcl_lnt_dynpro_checks IMPLEMENTATION.
         DATA t239 TYPE REF TO zcl_lnt_position.
         DATA(t242) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t242->has = abap_true.
-        t242->value = CONV f( 1 ).
+        t242->value = 1.
         t239 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t242 ).
         DATA(t244) = VALUE string( ).
         DATA t245 TYPE REF TO zcl_lnt_irule_metadata.
@@ -1067,7 +1067,7 @@ CLASS zcl_lnt_dynpro_checks IMPLEMENTATION.
     DATA t24 TYPE f.
     DATA t25 TYPE f.
     t25 = t1->height.
-    t24 = CONV f( 1 ).
+    t24 = 1.
     IF t24 = 0 AND t25 = 0.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -1079,7 +1079,7 @@ CLASS zcl_lnt_dynpro_checks IMPLEMENTATION.
     DATA t29 TYPE f.
     DATA t30 TYPE f.
     t30 = t2->height.
-    t29 = CONV f( 1 ).
+    t29 = 1.
     IF t29 = 0 AND t30 = 0.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -1127,7 +1127,7 @@ CLASS zcl_lnt_dynpro_checks IMPLEMENTATION.
       t67 = t1->length.
     ENDIF.
     t63 = t67.
-    t62 = CONV f( 1 ).
+    t62 = 1.
     IF t62 = 0 AND t63 = 0.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -1152,7 +1152,7 @@ CLASS zcl_lnt_dynpro_checks IMPLEMENTATION.
       t85 = t2->length.
     ENDIF.
     t81 = t85.
-    t80 = CONV f( 1 ).
+    t80 = 1.
     IF t80 = 0 AND t81 = 0.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.

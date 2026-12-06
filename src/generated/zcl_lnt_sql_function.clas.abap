@@ -1483,8 +1483,7 @@ CLASS zcl_lnt_sql_function IMPLEMENTATION.
       RETURN.
     ENDIF.
     DATA(t66) = VALUE f( ).
-    DATA(t67) = CONV i( zcl_lnt_sql_function_module=>variadic ).
-    t66 = t67.
+    t66 = zcl_lnt_sql_function_module=>variadic.
     IF xsdbool( t3 = t66 ) = abap_true.
       DATA t69 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
       IF t4 IS BOUND.
@@ -1689,7 +1688,7 @@ CLASS zcl_lnt_sql_function IMPLEMENTATION.
     DATA t125 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t125.
     DATA(t127) = VALUE f( ).
-    t127 = CONV f( 1 ).
+    t127 = 1.
     DO.
       IF xsdbool( t127 < t3 ) = abap_false.
         EXIT.

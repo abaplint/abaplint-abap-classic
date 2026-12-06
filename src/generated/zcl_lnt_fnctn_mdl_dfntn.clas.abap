@@ -42,14 +42,12 @@ CLASS zcl_lnt_fnctn_mdl_dfntn IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_name.
-    DATA(t1) = CONV string( me->name ).
-    result = t1.
+    result = me->name.
 
   ENDMETHOD.
 
   METHOD is_global_parameters.
-    DATA(t1) = CONV abap_bool( me->global_parameters ).
-    result = t1.
+    result = me->global_parameters.
 
   ENDMETHOD.
 

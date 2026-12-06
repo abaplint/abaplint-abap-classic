@@ -109,7 +109,7 @@ CLASS zcl_lnt_lsp_utils IMPLEMENTATION.
     t17 = t1->start->col.
     DATA(t27) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t27->has = abap_true.
-    t27->value = CONV f( 1 ).
+    t27->value = 1.
     t16 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t17 right = t27 op = `-` ).
     DATA t29 TYPE f.
     DATA t30 TYPE f.
@@ -143,7 +143,7 @@ CLASS zcl_lnt_lsp_utils IMPLEMENTATION.
     t60 = NEW zcl_lnt_position( i_row = t66 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t73 right = t84 op = `+` ) )->col.
     DATA(t88) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t88->has = abap_true.
-    t88->value = CONV f( 1 ).
+    t88->value = 1.
     t59 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t60 right = t88 op = `-` ).
     DATA t89 TYPE REF TO zcl_lnt_range.
     DATA t90 TYPE REF TO zcl_lnt_no_position.
@@ -200,7 +200,7 @@ CLASS zcl_lnt_lsp_utils IMPLEMENTATION.
     t13 = t1->col.
     DATA(t19) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t19->has = abap_true.
-    t19->value = CONV f( 1 ).
+    t19->value = 1.
     DATA t20 TYPE REF TO zcl_lnt_no_position.
     t20 = NEW zcl_lnt_no_position( i_line = t4 i_character = zlnt_runtime_numb_290eb04a9758=>calculate( left = t13 right = t19 op = `-` ) ).
     CREATE OBJECT t20->zlnt_view_ownkeys_b0e8086400eb.
@@ -271,7 +271,7 @@ CLASS zcl_lnt_lsp_utils IMPLEMENTATION.
     t25 = t2->zlnt_view_read_sr_5fb39d89ef2d( )->zlnt_view_read_no_a9574d1ec283( ).
     DATA(t29) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t29->has = abap_true.
-    t29->value = CONV f( 1 ).
+    t29->value = 1.
     t17 = NEW zcl_lnt_position( i_row = t19 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t25 right = t29 op = `+` ) ).
     DATA t30 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t30 = t3->statements.

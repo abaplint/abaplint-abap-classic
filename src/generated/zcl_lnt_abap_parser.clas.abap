@@ -167,8 +167,7 @@ CLASS zcl_lnt_abap_parser IMPLEMENTATION.
       t24->tokens = t32.
       DELETE t24->zlnt_record_delet_0597644d88b4 WHERE table_line = `tokens`.
       DATA t34 TYPE f.
-      DATA(t35) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-      t34 = t35.
+      t34 = zcl_lnt_lexer_module=>mode_normal.
       t24->m = t34.
       DELETE t24->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
       t24->process( i_raw = t26->get_raw( ) ).
@@ -215,7 +214,7 @@ CLASS zcl_lnt_abap_parser IMPLEMENTATION.
     DATA t62 TYPE REF TO zcl_lnt_statement_parser.
     DATA(t63) = me->release_3664.
     DATA(t64) = me->reg.
-    DATA(t67) = CONV string( me->language_version ).
+    DATA(t67) = me->language_version.
     DATA(t68) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
     t68->has = abap_true.
     t68->value = t67.

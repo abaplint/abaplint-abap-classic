@@ -429,7 +429,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     DATA(t1) = i_low_obj.
     DATA t2 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t2.
-    me->counter = CONV f( 1 ).
+    me->counter = 1.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `counter`.
     DATA t5 TYPE REF TO zif_lnt_configuration.
     t5 = me->low_reg->get_config( ).
@@ -708,7 +708,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       DATA(t226) = VALUE abap_bool( ).
       t226 = abap_false.
       DATA(t228) = VALUE f( ).
-      t228 = CONV f( 0 ).
+      t228 = 0.
       DO.
         DATA(t232) = VALUE f( ).
         t194->load( ).
@@ -2597,7 +2597,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
         t536 = t503->col.
         DATA(t542) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t542->has = abap_true.
-        t542->value = CONV f( 1 ).
+        t542->value = 1.
         t529 = NEW zcl_lnt_position( i_row = t530 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t536 right = t542 op = `+` ) ).
         DATA t544 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
         CLEAR t544.
@@ -2612,7 +2612,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
         t563 = t548->col.
         DATA(t569) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t569->has = abap_true.
-        t569->value = CONV f( 1 ).
+        t569->value = 1.
         t40->value = zcl_lnt_edit_helper=>merge( i_fix1 = zcl_lnt_edit_helper=>delete_range( i_file = t3 i_start = NEW zcl_lnt_position( i_row = t557 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t563 right = t569 op = `-` ) ) i_end = t548 ) i_fix2 = t544 ).
         DELETE t40->zlnt_record_delet_0597644d88b4 WHERE table_line = `value`.
         DATA t586 TYPE REF TO zcl_lnt_abstract_token.
@@ -3508,7 +3508,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t95 = t101->col.
     DATA(t106) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t106->has = abap_true.
-    t106->value = CONV f( 1 ).
+    t106->value = 1.
     t94 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t95 right = t106 op = `-` ).
     DATA(t107) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t94 ) ).
     DATA(t108) = strlen( t90 ).
@@ -4039,7 +4039,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t44 = t50->col.
     DATA(t55) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t55->has = abap_true.
-    t55->value = CONV f( 1 ).
+    t55->value = 1.
     t43 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t44 right = t55 op = `-` ).
     DATA(t56) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t43 ) ).
     DATA(t57) = strlen( t39 ).
@@ -5260,7 +5260,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t137 = t1->get_first_token( )->start->col.
       DATA(t148) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t148->has = abap_true.
-      t148->value = CONV f( 1 ).
+      t148->value = 1.
       t136 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t137 right = t148 op = `-` ).
       DATA(t149) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t136 ) ).
       DATA(t150) = strlen( t132 ).
@@ -5523,7 +5523,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t63 = t69->col.
       DATA(t74) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t74->has = abap_true.
-      t74->value = CONV f( 1 ).
+      t74->value = 1.
       t62 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t63 right = t74 op = `-` ).
       DATA(t75) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t62 ) ).
       DATA(t76) = strlen( t58 ).
@@ -5763,7 +5763,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t46 = t52->col.
       DATA(t57) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t57->has = abap_true.
-      t57->value = CONV f( 1 ).
+      t57->value = 1.
       t45 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t46 right = t57 op = `-` ).
       DATA(t58) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t45 ) ).
       DATA(t59) = strlen( t41 ).
@@ -5993,7 +5993,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t73 = t79->col.
       DATA(t84) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t84->has = abap_true.
-      t84->value = CONV f( 1 ).
+      t84->value = 1.
       t72 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t73 right = t84 op = `-` ).
       DATA(t85) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t72 ) ).
       DATA(t86) = strlen( t68 ).
@@ -6217,7 +6217,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t63 = t69->col.
       DATA(t74) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t74->has = abap_true.
-      t74->value = CONV f( 1 ).
+      t74->value = 1.
       t62 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t63 right = t74 op = `-` ).
       DATA(t75) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t62 ) ).
       DATA(t76) = strlen( t58 ).
@@ -6657,7 +6657,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t142 = t2->get_first_token( )->start->col.
       DATA(t153) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t153->has = abap_true.
-      t153->value = CONV f( 1 ).
+      t153->value = 1.
       t141 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t142 right = t153 op = `-` ).
       DATA(t154) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t141 ) ).
       DATA(t155) = strlen( t137 ).
@@ -7192,7 +7192,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
         t83 = t89->col.
         DATA(t94) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t94->has = abap_true.
-        t94->value = CONV f( 1 ).
+        t94->value = 1.
         t82 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t83 right = t94 op = `-` ).
         DATA(t95) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t82 ) ).
         DATA(t96) = strlen( t78 ).
@@ -7703,7 +7703,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t89 = t95->col.
     DATA(t100) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t100->has = abap_true.
-    t100->value = CONV f( 1 ).
+    t100->value = 1.
     t88 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t89 right = t100 op = `-` ).
     DATA(t101) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t88 ) ).
     DATA(t102) = strlen( t84 ).
@@ -8035,7 +8035,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t116 = t122->col.
     DATA(t127) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t127->has = abap_true.
-    t127->value = CONV f( 1 ).
+    t127->value = 1.
     t115 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t116 right = t127 op = `-` ).
     DATA(t128) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t115 ) ).
     DATA(t129) = strlen( t111 ).
@@ -8486,7 +8486,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t260 = t266->col.
     DATA(t271) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t271->has = abap_true.
-    t271->value = CONV f( 1 ).
+    t271->value = 1.
     t259 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t260 right = t271 op = `-` ).
     DATA(t272) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t259 ) ).
     DATA(t273) = strlen( t255 ).
@@ -9180,7 +9180,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t305 = t311->col.
     DATA(t316) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t316->has = abap_true.
-    t316->value = CONV f( 1 ).
+    t316->value = 1.
     t304 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t305 right = t316 op = `-` ).
     DATA(t317) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t304 ) ).
     DATA(t318) = strlen( t300 ).
@@ -9397,7 +9397,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t320 = |{ t493 }{ t494 }|.
     ENDIF.
     DATA t508 TYPE f.
-    t508 = CONV f( 1 ).
+    t508 = 1.
     DATA t511 TYPE REF TO zcl_lnt_expression_node.
     DATA t512 TYPE REF TO object.
     DATA(t513) = VALUE i( ).
@@ -10113,7 +10113,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     DATA t91 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
     DATA(t94) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t94->has = abap_true.
-    t94->value = CONV f( 1 ).
+    t94->value = 1.
     t91 = t94.
     DATA(t96) = VALUE abap_bool( ).
     DATA(t97) = VALUE abap_bool( ).
@@ -10316,7 +10316,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     DATA t239 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
     DATA(t242) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t242->has = abap_true.
-    t242->value = CONV f( 2 ).
+    t242->value = 2.
     t239 = t242.
     DATA(t244) = VALUE abap_bool( ).
     DATA(t245) = VALUE abap_bool( ).
@@ -13476,7 +13476,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t136 = t142->col.
     DATA(t147) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t147->has = abap_true.
-    t147->value = CONV f( 1 ).
+    t147->value = 1.
     t135 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t136 right = t147 op = `-` ).
     DATA(t148) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t135 ) ).
     DATA(t149) = strlen( t131 ).
@@ -13871,7 +13871,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     DATA(t107) = strlen( t80 ).
     t78 = |{ t80 }{ |,\n| }|.
     DATA(t108) = VALUE f( ).
-    t108 = CONV f( 1 ).
+    t108 = 1.
     DATA t110 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     DATA t111 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     DATA t112 TYPE REF TO zcl_lnt_structure_node.
@@ -14291,7 +14291,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t111 = t117->col.
     DATA(t122) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t122->has = abap_true.
-    t122->value = CONV f( 1 ).
+    t122->value = 1.
     t110 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t111 right = t122 op = `-` ).
     DATA(t123) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t110 ) ).
     DATA(t124) = strlen( t106 ).
@@ -14934,7 +14934,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t82 = t88->col.
       DATA(t93) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t93->has = abap_true.
-      t93->value = CONV f( 1 ).
+      t93->value = 1.
       t81 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t82 right = t93 op = `-` ).
       DATA(t94) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t81 ) ).
       DATA(t95) = strlen( t77 ).
@@ -15270,7 +15270,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t90 = t96->col.
     DATA(t101) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t101->has = abap_true.
-    t101->value = CONV f( 1 ).
+    t101->value = 1.
     t89 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t90 right = t101 op = `-` ).
     DATA(t102) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t89 ) ).
     DATA(t103) = strlen( t85 ).
@@ -15552,7 +15552,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
     t122 = t128->col.
     DATA(t133) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t133->has = abap_true.
-    t133->value = CONV f( 1 ).
+    t133->value = 1.
     t121 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t122 right = t133 op = `-` ).
     DATA(t134) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t121 ) ).
     DATA(t135) = strlen( t117 ).
@@ -17277,7 +17277,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t129 = t135->col.
       DATA(t140) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t140->has = abap_true.
-      t140->value = CONV f( 1 ).
+      t140->value = 1.
       t128 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t129 right = t140 op = `-` ).
       DATA(t141) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t128 ) ).
       DATA(t142) = strlen( t124 ).
@@ -17806,7 +17806,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t147 = t2->get_first_token( )->start->col.
       DATA(t158) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t158->has = abap_true.
-      t158->value = CONV f( 1 ).
+      t158->value = 1.
       t146 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t147 right = t158 op = `-` ).
       DATA(t159) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t146 ) ).
       DATA(t160) = strlen( t142 ).
@@ -18428,7 +18428,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t64 = t70->col.
       DATA(t75) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t75->has = abap_true.
-      t75->value = CONV f( 1 ).
+      t75->value = 1.
       t63 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t64 right = t75 op = `-` ).
       DATA(t76) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t63 ) ).
       DATA(t77) = strlen( t59 ).
@@ -19189,7 +19189,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t99 = t2->get_first_token( )->start->col.
       DATA(t110) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t110->has = abap_true.
-      t110->value = CONV f( 1 ).
+      t110->value = 1.
       t98 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t99 right = t110 op = `-` ).
       DATA(t111) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t98 ) ).
       DATA(t112) = strlen( t94 ).
@@ -19842,7 +19842,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t132 = t2->get_first_token( )->start->col.
       DATA(t143) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t143->has = abap_true.
-      t143->value = CONV f( 1 ).
+      t143->value = 1.
       t131 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t132 right = t143 op = `-` ).
       DATA(t144) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t131 ) ).
       DATA(t145) = strlen( t127 ).
@@ -20148,7 +20148,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
               DATA t389 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
               DATA(t392) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
               t392->has = abap_true.
-              t392->value = CONV f( 1 ).
+              t392->value = 1.
               t389 = t392.
               DATA(t394) = VALUE abap_bool( ).
               DATA(t395) = VALUE abap_bool( ).
@@ -20772,7 +20772,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
         DATA t788 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
         DATA(t791) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t791->has = abap_true.
-        t791->value = CONV f( 3 ).
+        t791->value = 3.
         t788 = t791.
         DATA(t793) = VALUE abap_bool( ).
         DATA(t794) = VALUE abap_bool( ).
@@ -22173,7 +22173,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t244 = t250->col.
       DATA(t255) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t255->has = abap_true.
-      t255->value = CONV f( 1 ).
+      t255->value = 1.
       t243 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t244 right = t255 op = `-` ).
       DATA(t256) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t243 ) ).
       DATA(t257) = strlen( t239 ).
@@ -22573,7 +22573,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t221 = t227->col.
       DATA(t232) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t232->has = abap_true.
-      t232->value = CONV f( 1 ).
+      t232->value = 1.
       t220 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t221 right = t232 op = `-` ).
       DATA(t233) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t220 ) ).
       DATA(t234) = strlen( t216 ).
@@ -22993,7 +22993,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t157 = t2->get_first_token( )->start->col.
       DATA(t168) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t168->has = abap_true.
-      t168->value = CONV f( 1 ).
+      t168->value = 1.
       t156 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t157 right = t168 op = `-` ).
       DATA(t169) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t156 ) ).
       DATA(t170) = strlen( t152 ).
@@ -23526,7 +23526,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t82 = t2->get_first_token( )->start->col.
       DATA(t93) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t93->has = abap_true.
-      t93->value = CONV f( 1 ).
+      t93->value = 1.
       t81 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t82 right = t93 op = `-` ).
       DATA(t94) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t81 ) ).
       DATA(t95) = strlen( t77 ).
@@ -24129,7 +24129,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t88 = t94->col.
       DATA(t99) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t99->has = abap_true.
-      t99->value = CONV f( 1 ).
+      t99->value = 1.
       t87 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t88 right = t99 op = `-` ).
       DATA(t100) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t87 ) ).
       DATA(t101) = strlen( t83 ).
@@ -24188,7 +24188,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t132 = t138->col.
       DATA(t143) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t143->has = abap_true.
-      t143->value = CONV f( 1 ).
+      t143->value = 1.
       t131 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t132 right = t143 op = `-` ).
       DATA(t144) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t131 ) ).
       DATA(t145) = strlen( t127 ).
@@ -24374,7 +24374,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       DATA(t33) = VALUE string( ).
       DATA(t34) = |temprr|.
       DATA(t35) = VALUE string( ).
-      DATA(t36) = CONV f( me->counter ).
+      DATA(t36) = me->counter.
       IF t36 <> trunc( t36 ) OR t36 > range_safe_integer OR t36 < 0 - range_safe_integer.
         RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
       ENDIF.
@@ -24382,9 +24382,8 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t35 = |{ t37 }|.
       DATA(t38) = strlen( t34 ).
       t33 = |{ t34 }{ t35 }|.
-      DATA(t40) = CONV f( me->counter ).
       DATA(t41) = CONV f( 1 ).
-      me->counter = t40 + t41.
+      me->counter = me->counter + t41.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `counter`.
       DATA t45 TYPE string.
       t45 = t33.
@@ -24435,7 +24434,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       DATA(t90) = VALUE string( ).
       DATA(t91) = |temp|.
       DATA(t92) = VALUE string( ).
-      DATA(t93) = CONV f( me->counter ).
+      DATA(t93) = me->counter.
       IF t93 <> trunc( t93 ) OR t93 > range_safe_integer OR t93 < 0 - range_safe_integer.
         RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
       ENDIF.
@@ -24459,9 +24458,8 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t84 = t98.
       DATA t112 TYPE abap_bool.
       t112 = me->exists_recursive( i_spag = t12 i_name = t84 ).
-      DATA(t117) = CONV f( me->counter ).
       DATA(t118) = CONV f( 1 ).
-      me->counter = t117 + t118.
+      me->counter = me->counter + t118.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `counter`.
       IF xsdbool( t112 = abap_false ) = abap_true.
         result = t84.
@@ -25121,7 +25119,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
           DATA t170 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
           DATA(t173) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t173->has = abap_true.
-          t173->value = CONV f( 4 ).
+          t173->value = 4.
           t170 = t173.
           DATA(t175) = VALUE abap_bool( ).
           DATA(t176) = VALUE abap_bool( ).
@@ -26689,7 +26687,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
         t268 = t274->col.
         DATA(t279) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t279->has = abap_true.
-        t279->value = CONV f( 1 ).
+        t279->value = 1.
         t267 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t268 right = t279 op = `-` ).
         DATA(t280) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t267 ) ).
         DATA(t281) = strlen( t263 ).
@@ -27239,7 +27237,7 @@ CLASS zcl_lnt_downport IMPLEMENTATION.
       t192 = t198->col.
       DATA(t203) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t203->has = abap_true.
-      t203->value = CONV f( 1 ).
+      t203->value = 1.
       t191 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t192 right = t203 op = `-` ).
       DATA(t204) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t191 ) ).
       DATA(t205) = strlen( t187 ).

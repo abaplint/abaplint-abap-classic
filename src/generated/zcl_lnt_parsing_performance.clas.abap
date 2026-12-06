@@ -20,9 +20,9 @@ CLASS zcl_lnt_parsing_performance IMPLEMENTATION.
     DATA t1 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t1.
     zcl_lnt_parsing_performance=>results = t1.
-    zcl_lnt_parsing_performance=>lexing = CONV f( 0 ).
-    zcl_lnt_parsing_performance=>statements = CONV f( 0 ).
-    zcl_lnt_parsing_performance=>structure = CONV f( 0 ).
+    zcl_lnt_parsing_performance=>lexing = 0.
+    zcl_lnt_parsing_performance=>statements = 0.
+    zcl_lnt_parsing_performance=>structure = 0.
   ENDMETHOD.
 
   METHOD push.
@@ -32,18 +32,15 @@ CLASS zcl_lnt_parsing_performance IMPLEMENTATION.
     DATA t4 TYPE REF TO zcl_lnt_shape_8fc6df03.
     t4 = t2->runtime_extra.
     IF xsdbool( t4 IS BOUND ) = abap_true.
-      DATA(t7) = CONV f( zcl_lnt_parsing_performance=>lexing ).
       DATA t8 TYPE f.
       t8 = t2->runtime_extra->lexing.
-      zcl_lnt_parsing_performance=>lexing = t7 + t8.
-      DATA(t13) = CONV f( zcl_lnt_parsing_performance=>statements ).
+      zcl_lnt_parsing_performance=>lexing = zcl_lnt_parsing_performance=>lexing + t8.
       DATA t14 TYPE f.
       t14 = t2->runtime_extra->statements.
-      zcl_lnt_parsing_performance=>statements = t13 + t14.
-      DATA(t19) = CONV f( zcl_lnt_parsing_performance=>structure ).
+      zcl_lnt_parsing_performance=>statements = zcl_lnt_parsing_performance=>statements + t14.
       DATA t20 TYPE f.
       t20 = t2->runtime_extra->structure.
-      zcl_lnt_parsing_performance=>structure = t19 + t20.
+      zcl_lnt_parsing_performance=>structure = zcl_lnt_parsing_performance=>structure + t20.
     ENDIF.
     IF xsdbool( t2->runtime < CONV f( 100 ) ) = abap_true.
       RETURN.

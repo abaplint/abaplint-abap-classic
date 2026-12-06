@@ -137,7 +137,7 @@ CLASS zcl_lnt_edit_draft IMPLEMENTATION.
     t99 = t1->col.
     DATA(t105) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t105->has = abap_true.
-    t105->value = CONV f( 1 ).
+    t105->value = 1.
     t97 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t99 right = t105 op = `-` ) ).
     DATA(t106) = strlen( t72 ).
     IF t96 < 0.
@@ -171,7 +171,7 @@ CLASS zcl_lnt_edit_draft IMPLEMENTATION.
     t116 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t117 right = t126 op = `+` ).
     DATA(t128) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t128->has = abap_true.
-    t128->value = CONV f( 1 ).
+    t128->value = 1.
     t114 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t116 right = t128 op = `-` ) ).
     DATA t129 TYPE i.
     t129 = strlen( t110 ).
@@ -269,14 +269,14 @@ CLASS zcl_lnt_edit_draft IMPLEMENTATION.
         t62 = me->start->col.
         DATA(t69) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t69->has = abap_true.
-        t69->value = CONV f( 1 ).
+        t69->value = 1.
         t60 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t62 right = t69 op = `-` ) ).
         DATA t70 TYPE i.
         DATA t72 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
         t72 = me->end->col.
         DATA(t79) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t79->has = abap_true.
-        t79->value = CONV f( 1 ).
+        t79->value = 1.
         t70 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t72 right = t79 op = `-` ) ).
         DATA(t80) = strlen( t54 ).
         t60 = COND i( WHEN t60 < 0 THEN 0 WHEN t60 > t80 THEN t80 ELSE t60 ).
@@ -320,7 +320,7 @@ CLASS zcl_lnt_edit_draft IMPLEMENTATION.
           t101 = me->start->col.
           DATA(t108) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t108->has = abap_true.
-          t108->value = CONV f( 1 ).
+          t108->value = 1.
           t99 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t101 right = t108 op = `-` ) ).
           DATA t109 TYPE i.
           t109 = strlen( t90 ).
@@ -368,7 +368,7 @@ CLASS zcl_lnt_edit_draft IMPLEMENTATION.
             t135 = me->end->col.
             DATA(t142) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
             t142->has = abap_true.
-            t142->value = CONV f( 1 ).
+            t142->value = 1.
             t133 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t135 right = t142 op = `-` ) ).
             DATA(t143) = strlen( t126 ).
             t132 = COND i( WHEN t132 < 0 THEN 0 WHEN t132 > t143 THEN t143 ELSE t132 ).

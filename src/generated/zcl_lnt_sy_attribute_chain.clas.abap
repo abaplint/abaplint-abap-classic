@@ -31,10 +31,9 @@ CLASS zcl_lnt_sy_attribute_chain IMPLEMENTATION.
       t12->load( ).
       APPEND t14 TO t12->items.
       t12->save( ).
-      DATA(t23) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t24) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t24->has = abap_true.
-      t24->value = t23.
+      t24->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t26 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t24 i_qualified_name = t26 ).
       RETURN.
@@ -68,10 +67,9 @@ CLASS zcl_lnt_sy_attribute_chain IMPLEMENTATION.
       t38->load( ).
       APPEND t40 TO t38->items.
       t38->save( ).
-      DATA(t49) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t50) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t50->has = abap_true.
-      t50->value = t49.
+      t50->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t52 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t50 i_qualified_name = t52 ).
       RETURN.
@@ -358,10 +356,9 @@ CLASS zcl_lnt_sy_attribute_chain IMPLEMENTATION.
       t306->load( ).
       APPEND t308 TO t306->items.
       t306->save( ).
-      DATA(t317) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t318) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t318->has = abap_true.
-      t318->value = t317.
+      t318->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t320 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t318 i_qualified_name = t320 ).
       RETURN.
@@ -415,10 +412,9 @@ CLASS zcl_lnt_sy_attribute_chain IMPLEMENTATION.
       t389->load( ).
       APPEND t391 TO t389->items.
       t389->save( ).
-      DATA(t399) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t400) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t400->has = abap_true.
-      t400->value = t399.
+      t400->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t402 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t400 i_qualified_name = t402 ).
       RETURN.
@@ -538,10 +534,9 @@ CLASS zcl_lnt_sy_attribute_chain IMPLEMENTATION.
           t474->save( ).
           DATA t483 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t483.
-          DATA(t485) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
           DATA(t486) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
           t486->has = abap_true.
-          t486->value = t485.
+          t486->value = zcl_lnt_syntax_input_module=>check_syntax_key.
           t483 = t486.
           DATA t488 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t488.
@@ -582,10 +577,9 @@ CLASS zcl_lnt_sy_attribute_chain IMPLEMENTATION.
             t504->save( ).
             DATA t513 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
             CLEAR t513.
-            DATA(t515) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
             DATA(t516) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
             t516->has = abap_true.
-            t516->value = t515.
+            t516->value = zcl_lnt_syntax_input_module=>check_syntax_key.
             t513 = t516.
             DATA t518 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
             CLEAR t518.
@@ -700,10 +694,9 @@ CLASS zcl_lnt_sy_attribute_chain IMPLEMENTATION.
                 t580->save( ).
                 DATA t591 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t591.
-                DATA(t593) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
                 DATA(t594) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                 t594->has = abap_true.
-                t594->value = t593.
+                t594->value = zcl_lnt_syntax_input_module=>check_syntax_key.
                 t591 = t594.
                 DATA t596 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t596.

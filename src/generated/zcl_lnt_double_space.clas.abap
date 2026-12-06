@@ -235,9 +235,9 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
         t63 ?= t64.
       ENDIF.
       DATA t70 TYPE f.
-      t70 = CONV f( -1 ).
+      t70 = -1.
       DATA t72 TYPE f.
-      t72 = CONV f( -1 ).
+      t72 = -1.
       DATA t75 TYPE REF TO zcl_lnt_issue.
       CLEAR t75.
       DATA t76 TYPE REF TO object.
@@ -387,7 +387,7 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
         t120 = t4->col.
         DATA(t127) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t127->has = abap_true.
-        t127->value = CONV f( 2 ).
+        t127->value = 2.
         IF zlnt_runtime_numb_290eb04a9758=>compare( left = t110 right = zlnt_runtime_numb_290eb04a9758=>calculate( left = t120 right = t127 op = `+` ) op = `>` ) = abap_true.
           DATA t128 TYPE REF TO zcl_lnt_position.
           DATA t130 TYPE f.
@@ -396,7 +396,7 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
           t137 = t4->col.
           DATA(t144) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t144->has = abap_true.
-          t144->value = CONV f( 2 ).
+          t144->value = 2.
           t128 = NEW zcl_lnt_position( i_row = t130 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t137 right = t144 op = `+` ) ).
           DATA t145 TYPE REF TO zcl_lnt_position.
           DATA t147 TYPE f.
@@ -603,7 +603,7 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
         t60 = NEW zcl_lnt_position( i_row = t67 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t74 right = t85 op = `+` ) )->col.
         DATA(t89) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t89->has = abap_true.
-        t89->value = CONV f( 1 ).
+        t89->value = 1.
         t59 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t60 right = t89 op = `+` ).
         DATA t97 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
         t97 = t9->start->col.
@@ -625,7 +625,7 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
         t112 = t113->start->col.
         DATA(t123) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t123->has = abap_true.
-        t123->value = CONV f( 2 ).
+        t123->value = 2.
         t99 = NEW zcl_lnt_position( i_row = t101 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t112 right = t123 op = `+` ) ).
         DATA t124 TYPE REF TO zcl_lnt_position.
         DATA t126 TYPE f.
@@ -800,7 +800,7 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
         t268 = NEW zcl_lnt_position( i_row = t275 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t282 right = t293 op = `+` ) )->col.
         DATA(t297) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t297->has = abap_true.
-        t297->value = CONV f( 1 ).
+        t297->value = 1.
         t267 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t268 right = t297 op = `+` ).
         DATA t299 TYPE REF TO zif_lnt_union_24b9bfb5.
         t299 ?= t9.
@@ -836,7 +836,7 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
         t332 = NEW zcl_lnt_position( i_row = t339 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t346 right = t357 op = `+` ) )->col.
         DATA(t361) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t361->has = abap_true.
-        t361->value = CONV f( 1 ).
+        t361->value = 1.
         t301 = NEW zcl_lnt_position( i_row = t303 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t332 right = t361 op = `+` ) ).
         DATA t362 TYPE REF TO zcl_lnt_position.
         DATA t364 TYPE f.
@@ -1184,7 +1184,7 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
         t112 = NEW zcl_lnt_position( i_row = t120 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t127 right = t138 op = `+` ) )->col.
         DATA(t142) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t142->has = abap_true.
-        t142->value = CONV f( 1 ).
+        t142->value = 1.
         t111 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t112 right = t142 op = `+` ).
         DATA t143 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
         DATA t149 TYPE REF TO zcl_lnt_position.
@@ -1222,7 +1222,7 @@ CLASS zcl_lnt_double_space IMPLEMENTATION.
         t185 = NEW zcl_lnt_position( i_row = t193 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t200 right = t211 op = `+` ) )->col.
         DATA(t215) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t215->has = abap_true.
-        t215->value = CONV f( 1 ).
+        t215->value = 1.
         t153 = NEW zcl_lnt_position( i_row = t155 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t185 right = t215 op = `+` ) ).
         DATA t216 TYPE REF TO zcl_lnt_position.
         DATA t218 TYPE f.

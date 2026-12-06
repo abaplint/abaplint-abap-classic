@@ -27,10 +27,9 @@ CLASS zcl_lnt_sy_cast IMPLEMENTATION.
       t17->load( ).
       APPEND t19 TO t17->items.
       t17->save( ).
-      DATA(t28) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t29) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t29->has = abap_true.
-      t29->value = t28.
+      t29->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t31 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t29 i_qualified_name = t31 ).
       RETURN.
@@ -77,10 +76,9 @@ CLASS zcl_lnt_sy_cast IMPLEMENTATION.
       t71->load( ).
       APPEND t73 TO t71->items.
       t71->save( ).
-      DATA(t82) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t83) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t83->has = abap_true.
-      t83->value = t82.
+      t83->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t85 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t83 i_qualified_name = t85 ).
       RETURN.
@@ -104,10 +102,9 @@ CLASS zcl_lnt_sy_cast IMPLEMENTATION.
         t104->load( ).
         APPEND t106 TO t104->items.
         t104->save( ).
-        DATA(t115) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
         DATA(t116) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
         t116->has = abap_true.
-        t116->value = t115.
+        t116->value = zcl_lnt_syntax_input_module=>check_syntax_key.
         DATA t118 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
         result = zcl_lnt_void_type=>get_db65( i_voided = t116 i_qualified_name = t118 ).
         RETURN.
@@ -444,10 +441,9 @@ CLASS zcl_lnt_sy_cast IMPLEMENTATION.
             t453->load( ).
             APPEND t455 TO t453->items.
             t453->save( ).
-            DATA(t465) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
             DATA(t466) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
             t466->has = abap_true.
-            t466->value = t465.
+            t466->value = zcl_lnt_syntax_input_module=>check_syntax_key.
             DATA t468 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
             result = zcl_lnt_void_type=>get_db65( i_voided = t466 i_qualified_name = t468 ).
             RETURN.
@@ -473,10 +469,9 @@ CLASS zcl_lnt_sy_cast IMPLEMENTATION.
       t486->load( ).
       APPEND t488 TO t486->items.
       t486->save( ).
-      DATA(t497) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t498) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t498->has = abap_true.
-      t498->value = t497.
+      t498->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t500 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t498 i_qualified_name = t500 ).
       RETURN.

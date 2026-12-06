@@ -27,8 +27,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
     me->tokens = t4.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `tokens`.
     DATA t5 TYPE f.
-    DATA(t6) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-    t5 = t6.
+    t5 = zcl_lnt_lexer_module=>mode_normal.
     me->m = t5.
     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
     me->process( i_raw = t1->get_raw( ) ).
@@ -198,8 +197,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
         ENDIF.
         IF t76 = abap_true.
           DATA t87 TYPE f.
-          DATA(t88) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-          t87 = t88.
+          t87 = zcl_lnt_lexer_stream_module=>eof.
           t75 = t87.
         ELSE.
           DATA(t89) = VALUE f( ).
@@ -246,22 +244,18 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
         DATA(t103) = VALUE abap_bool( ).
         DATA t104 TYPE abap_bool.
         DATA t105 TYPE abap_bool.
-        DATA(t107) = CONV i( zcl_lnt_lexer_module=>ch_space ).
-        t105 = xsdbool( t67 = t107 ).
+        t105 = xsdbool( t67 = zcl_lnt_lexer_module=>ch_space ).
         t104 = t105.
         IF t105 = abap_false.
-          DATA(t110) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-          t104 = xsdbool( t67 = t110 ).
+          t104 = xsdbool( t67 = zcl_lnt_lexer_module=>ch_nl ).
         ENDIF.
         t103 = t104.
         IF t104 = abap_false.
-          DATA(t113) = CONV i( zcl_lnt_lexer_module=>ch_tab ).
-          t103 = xsdbool( t67 = t113 ).
+          t103 = xsdbool( t67 = zcl_lnt_lexer_module=>ch_tab ).
         ENDIF.
         t102 = t103.
         IF t103 = abap_false.
-          DATA(t116) = CONV i( zcl_lnt_lexer_module=>ch_colon ).
-          t102 = xsdbool( t67 = t116 ).
+          t102 = xsdbool( t67 = zcl_lnt_lexer_module=>ch_colon ).
         ENDIF.
         IF t102 = abap_true.
           t50 = abap_true.
@@ -283,8 +277,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       t135 = strlen( t123->raw ).
       IF xsdbool( t126 >= t135 ) = abap_true.
         DATA t140 TYPE f.
-        DATA(t141) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-        t140 = t141.
+        t140 = zcl_lnt_lexer_stream_module=>eof.
         t132 = t140.
       ELSE.
         DATA(t142) = VALUE f( ).
@@ -329,42 +322,34 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       DATA(t160) = VALUE abap_bool( ).
       DATA t161 TYPE abap_bool.
       DATA t162 TYPE abap_bool.
-      DATA(t164) = CONV i( zcl_lnt_lexer_module=>ch_space ).
-      t162 = xsdbool( t120 = t164 ).
+      t162 = xsdbool( t120 = zcl_lnt_lexer_module=>ch_space ).
       t161 = t162.
       IF t162 = abap_false.
-        DATA(t167) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-        t161 = xsdbool( t120 = t167 ).
+        t161 = xsdbool( t120 = zcl_lnt_lexer_module=>ch_nl ).
       ENDIF.
       t160 = t161.
       IF t161 = abap_false.
-        DATA(t170) = CONV i( zcl_lnt_lexer_module=>ch_tab ).
-        t160 = xsdbool( t120 = t170 ).
+        t160 = xsdbool( t120 = zcl_lnt_lexer_module=>ch_tab ).
       ENDIF.
       t159 = t160.
       IF t160 = abap_false.
-        DATA(t173) = CONV i( zcl_lnt_lexer_module=>ch_colon ).
-        t159 = xsdbool( t120 = t173 ).
+        t159 = xsdbool( t120 = zcl_lnt_lexer_module=>ch_colon ).
       ENDIF.
       t158 = t159.
       IF t159 = abap_false.
-        DATA(t176) = CONV i( zcl_lnt_lexer_module=>ch_comma ).
-        t158 = xsdbool( t120 = t176 ).
+        t158 = xsdbool( t120 = zcl_lnt_lexer_module=>ch_comma ).
       ENDIF.
       t157 = t158.
       IF t158 = abap_false.
-        DATA(t179) = CONV i( zcl_lnt_lexer_module=>ch_dot ).
-        t157 = xsdbool( t120 = t179 ).
+        t157 = xsdbool( t120 = zcl_lnt_lexer_module=>ch_dot ).
       ENDIF.
       t156 = t157.
       IF t157 = abap_false.
-        DATA(t182) = CONV i( zcl_lnt_lexer_module=>eof ).
-        t156 = xsdbool( t120 = t182 ).
+        t156 = xsdbool( t120 = zcl_lnt_lexer_module=>eof ).
       ENDIF.
       t155 = t156.
       IF t156 = abap_false.
-        DATA(t185) = CONV i( zcl_lnt_lexer_module=>ch_dquote ).
-        t155 = xsdbool( t120 = t185 ).
+        t155 = xsdbool( t120 = zcl_lnt_lexer_module=>ch_dquote ).
       ENDIF.
       IF t155 = abap_true.
         t118 = abap_true.
@@ -388,36 +373,28 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
         t187 = NEW zcl_lnt_virtual_position( i_virtual = t200 i_row = t202 i_col = t207 ).
       ENDIF.
       DATA t212 TYPE REF TO zcl_lnt_abstract_token.
-      DATA(t215) = CONV f( me->m ).
       DATA t216 TYPE f.
-      DATA(t217) = CONV i( zcl_lnt_lexer_module=>mode_comment ).
-      t216 = t217.
-      IF xsdbool( t215 = t216 ) = abap_true.
+      t216 = zcl_lnt_lexer_module=>mode_comment.
+      IF xsdbool( me->m = t216 ) = abap_true.
         t212 = NEW zcl_lnt_lx_comment( i_start = t187 i_str = t1 ).
       ELSE.
         DATA t221 TYPE abap_bool.
         DATA t222 TYPE abap_bool.
-        DATA(t223) = CONV f( me->m ).
         DATA t224 TYPE f.
-        DATA(t225) = CONV i( zcl_lnt_lexer_module=>mode_ping ).
-        t224 = t225.
-        t222 = xsdbool( t223 = t224 ).
+        t224 = zcl_lnt_lexer_module=>mode_ping.
+        t222 = xsdbool( me->m = t224 ).
         t221 = t222.
         IF t222 = abap_false.
-          DATA(t227) = CONV f( me->m ).
           DATA t228 TYPE f.
-          DATA(t229) = CONV i( zcl_lnt_lexer_module=>mode_str ).
-          t228 = t229.
-          t221 = xsdbool( t227 = t228 ).
+          t228 = zcl_lnt_lexer_module=>mode_str.
+          t221 = xsdbool( me->m = t228 ).
         ENDIF.
         IF t221 = abap_true.
           t212 = NEW zcl_lnt_string_token( i_start = t187 i_str = t1 ).
         ELSE.
-          DATA(t234) = CONV f( me->m ).
           DATA t235 TYPE f.
-          DATA(t236) = CONV i( zcl_lnt_lexer_module=>mode_template ).
-          t235 = t236.
-          IF xsdbool( t234 = t235 ) = abap_true.
+          t235 = zcl_lnt_lexer_module=>mode_template.
+          IF xsdbool( me->m = t235 ) = abap_true.
             DATA(t237) = VALUE string( ).
             DATA(t238) = VALUE string( ).
             DATA(t240) = 0.
@@ -765,11 +742,9 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       t600 = xsdbool( t212 IS INITIAL ).
       t599 = t600.
       IF t600 = abap_true.
-        DATA(t608) = CONV f( me->m ).
         DATA t609 TYPE f.
-        DATA(t610) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-        t609 = t610.
-        t599 = xsdbool( t608 = t609 ).
+        t609 = zcl_lnt_lexer_module=>mode_normal.
+        t599 = xsdbool( me->m = t609 ).
       ENDIF.
       t598 = t599.
       IF t599 = abap_true.
@@ -797,8 +772,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
         t634 = strlen( t622->raw ).
         IF xsdbool( t625 >= t634 ) = abap_true.
           DATA t639 TYPE f.
-          DATA(t640) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-          t639 = t640.
+          t639 = zcl_lnt_lexer_stream_module=>eof.
           t631 = t639.
         ELSE.
           DATA(t641) = VALUE f( ).
@@ -834,7 +808,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
           t631 = t641.
         ENDIF.
         t620 = t631.
-        DATA(t654) = CONV i( zcl_lnt_lexer_module=>eof ).
+        DATA(t654) = zcl_lnt_lexer_module=>eof.
         IF xsdbool( t620 = t654 ) = abap_true.
           t618 = 1.
         ELSE.
@@ -874,8 +848,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
         ENDIF.
         IF t682 = abap_true.
           DATA t693 TYPE f.
-          DATA(t694) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-          t693 = t694.
+          t693 = zcl_lnt_lexer_stream_module=>eof.
           t681 = t693.
         ELSE.
           DATA(t695) = VALUE f( ).
@@ -922,22 +895,18 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
         DATA(t710) = VALUE abap_bool( ).
         DATA t711 TYPE abap_bool.
         DATA t712 TYPE abap_bool.
-        DATA(t714) = CONV i( zcl_lnt_lexer_module=>ch_space ).
-        t712 = xsdbool( t673 = t714 ).
+        t712 = xsdbool( t673 = zcl_lnt_lexer_module=>ch_space ).
         t711 = t712.
         IF t712 = abap_false.
-          DATA(t717) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-          t711 = xsdbool( t673 = t717 ).
+          t711 = xsdbool( t673 = zcl_lnt_lexer_module=>ch_nl ).
         ENDIF.
         t710 = t711.
         IF t711 = abap_false.
-          DATA(t720) = CONV i( zcl_lnt_lexer_module=>ch_tab ).
-          t710 = xsdbool( t673 = t720 ).
+          t710 = xsdbool( t673 = zcl_lnt_lexer_module=>ch_tab ).
         ENDIF.
         t709 = t710.
         IF t710 = abap_false.
-          DATA(t723) = CONV i( zcl_lnt_lexer_module=>ch_colon ).
-          t709 = xsdbool( t673 = t723 ).
+          t709 = xsdbool( t673 = zcl_lnt_lexer_module=>ch_colon ).
         ENDIF.
         IF xsdbool( t709 = abap_false ) = abap_true.
           t212 = NEW zcl_lnt_association_name( i_start = t187 i_str = t1 ).
@@ -990,15 +959,13 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       DATA(t22) = VALUE f( ).
       IF xsdbool( t20->offset < 0 ) = abap_true.
         DATA t27 TYPE f.
-        DATA(t28) = CONV i( zcl_lnt_lexer_stream_module=>nl ).
-        t27 = t28.
+        t27 = zcl_lnt_lexer_stream_module=>nl.
         t22 = t27.
       ELSE.
         DATA(t29) = VALUE f( ).
         IF xsdbool( t20->offset >= strlen( t20->raw ) ) = abap_true.
           DATA t37 TYPE f.
-          DATA(t38) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-          t37 = t38.
+          t37 = zcl_lnt_lexer_stream_module=>eof.
           t29 = t37.
         ELSE.
           DATA(t39) = VALUE f( ).
@@ -1086,8 +1053,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       t98 = strlen( t86->raw ).
       IF xsdbool( t89 >= t98 ) = abap_true.
         DATA t103 TYPE f.
-        DATA(t104) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-        t103 = t104.
+        t103 = zcl_lnt_lexer_stream_module=>eof.
         t95 = t103.
       ELSE.
         DATA(t105) = VALUE f( ).
@@ -1141,8 +1107,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       t133 = strlen( t121->raw ).
       IF xsdbool( t124 >= t133 ) = abap_true.
         DATA t138 TYPE f.
-        DATA(t139) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-        t138 = t139.
+        t138 = zcl_lnt_lexer_stream_module=>eof.
         t130 = t138.
       ELSE.
         DATA(t140) = VALUE f( ).
@@ -1182,11 +1147,9 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       ENDIF.
       t119 = t130.
       t118 = t119.
-      DATA(t154) = CONV f( me->m ).
       DATA t155 TYPE f.
-      DATA(t156) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-      t155 = t156.
-      IF xsdbool( t154 = t155 ) = abap_true.
+      t155 = zcl_lnt_lexer_module=>mode_normal.
+      IF xsdbool( me->m = t155 ) = abap_true.
         DATA t158 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
         CLEAR t158.
         IF zcl_lnt_lexer_module=>zlnt_builtin_init_109a3f357d7e = abap_false.
@@ -1198,87 +1161,74 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
         IF t158->has( p0 = t159 ) = abap_true.
           me->add_51c1( ).
         ELSE.
-          DATA(t163) = CONV i( zcl_lnt_lexer_module=>ch_quote ).
+          DATA(t163) = zcl_lnt_lexer_module=>ch_quote.
           IF xsdbool( t83 = t163 ) = abap_true.
             me->add_51c1( ).
             DATA t164 TYPE f.
-            DATA(t165) = CONV i( zcl_lnt_lexer_module=>mode_str ).
-            t164 = t165.
+            t164 = zcl_lnt_lexer_module=>mode_str.
             me->m = t164.
             DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
           ELSE.
             DATA t166 TYPE abap_bool.
             DATA t167 TYPE abap_bool.
-            DATA(t169) = CONV i( zcl_lnt_lexer_module=>ch_pipe ).
-            t167 = xsdbool( t83 = t169 ).
+            t167 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_pipe ).
             t166 = t167.
             IF t167 = abap_false.
-              DATA(t172) = CONV i( zcl_lnt_lexer_module=>ch_rbrace ).
-              t166 = xsdbool( t83 = t172 ).
+              t166 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_rbrace ).
             ENDIF.
             IF t166 = abap_true.
               me->add_51c1( ).
               DATA t173 TYPE f.
-              DATA(t174) = CONV i( zcl_lnt_lexer_module=>mode_template ).
-              t173 = t174.
+              t173 = zcl_lnt_lexer_module=>mode_template.
               me->m = t173.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
             ELSE.
-              DATA(t177) = CONV i( zcl_lnt_lexer_module=>ch_backtick ).
+              DATA(t177) = zcl_lnt_lexer_module=>ch_backtick.
               IF xsdbool( t83 = t177 ) = abap_true.
                 me->add_51c1( ).
                 DATA t178 TYPE f.
-                DATA(t179) = CONV i( zcl_lnt_lexer_module=>mode_ping ).
-                t178 = t179.
+                t178 = zcl_lnt_lexer_module=>mode_ping.
                 me->m = t178.
                 DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
               ELSE.
                 DATA t180 TYPE abap_bool.
                 DATA t181 TYPE abap_bool.
-                DATA(t183) = CONV i( zcl_lnt_lexer_module=>ch_hash ).
-                t181 = xsdbool( t83 = t183 ).
+                t181 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_hash ).
                 t180 = t181.
                 IF t181 = abap_true.
-                  DATA(t186) = CONV i( zcl_lnt_lexer_module=>ch_hash ).
-                  t180 = xsdbool( t118 = t186 ).
+                  t180 = xsdbool( t118 = zcl_lnt_lexer_module=>ch_hash ).
                 ENDIF.
                 IF t180 = abap_true.
                   me->add_51c1( ).
                   DATA t187 TYPE f.
-                  DATA(t188) = CONV i( zcl_lnt_lexer_module=>mode_pragma ).
-                  t187 = t188.
+                  t187 = zcl_lnt_lexer_module=>mode_pragma.
                   me->m = t187.
                   DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
                 ELSE.
                   DATA t189 TYPE abap_bool.
                   DATA t190 TYPE abap_bool.
-                  DATA(t192) = CONV i( zcl_lnt_lexer_module=>ch_dquote ).
-                  t190 = xsdbool( t83 = t192 ).
+                  t190 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_dquote ).
                   t189 = t190.
                   IF t190 = abap_false.
                     DATA t193 TYPE abap_bool.
                     DATA t194 TYPE abap_bool.
-                    DATA(t196) = CONV i( zcl_lnt_lexer_module=>ch_star ).
-                    t194 = xsdbool( t83 = t196 ).
+                    t194 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_star ).
                     t193 = t194.
                     IF t194 = abap_true.
-                      DATA(t199) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-                      t193 = xsdbool( t17 = t199 ).
+                      t193 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_nl ).
                     ENDIF.
                     t189 = t193.
                   ENDIF.
                   IF t189 = abap_true.
                     me->add_51c1( ).
                     DATA t200 TYPE f.
-                    DATA(t201) = CONV i( zcl_lnt_lexer_module=>mode_comment ).
-                    t200 = t201.
+                    t200 = zcl_lnt_lexer_module=>mode_comment.
                     me->m = t200.
                     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
                   ELSE.
                     DATA t202 TYPE abap_bool.
                     DATA t203 TYPE abap_bool.
-                    DATA(t205) = CONV i( zcl_lnt_lexer_module=>ch_at ).
-                    t203 = xsdbool( t83 = t205 ).
+                    t203 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_at ).
                     t202 = t203.
                     IF t203 = abap_true.
                       DATA(t208) = VALUE string( ).
@@ -1388,17 +1338,14 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                       DATA(t241) = VALUE abap_bool( ).
                       DATA t242 TYPE abap_bool.
                       DATA t243 TYPE abap_bool.
-                      DATA(t245) = CONV i( zcl_lnt_lexer_module=>ch_dash ).
-                      t243 = xsdbool( t83 = t245 ).
+                      t243 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_dash ).
                       t242 = t243.
                       IF t243 = abap_false.
-                        DATA(t248) = CONV i( zcl_lnt_lexer_module=>ch_equals ).
-                        t242 = xsdbool( t83 = t248 ).
+                        t242 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_equals ).
                       ENDIF.
                       t241 = t242.
                       IF t242 = abap_true.
-                        DATA(t251) = CONV i( zcl_lnt_lexer_module=>ch_gt ).
-                        t241 = xsdbool( t118 = t251 ).
+                        t241 = xsdbool( t118 = zcl_lnt_lexer_module=>ch_gt ).
                       ENDIF.
                       IF t241 = abap_true.
                         me->add_51c1( ).
@@ -1406,12 +1353,10 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                         DATA(t252) = VALUE abap_bool( ).
                         DATA t253 TYPE abap_bool.
                         DATA t254 TYPE abap_bool.
-                        DATA(t256) = CONV i( zcl_lnt_lexer_module=>ch_gt ).
-                        t254 = xsdbool( t17 = t256 ).
+                        t254 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_gt ).
                         t253 = t254.
                         IF t254 = abap_true.
-                          DATA(t259) = CONV i( zcl_lnt_lexer_module=>ch_space ).
-                          t253 = xsdbool( t83 <> t259 ).
+                          t253 = xsdbool( t83 <> zcl_lnt_lexer_module=>ch_space ).
                         ENDIF.
                         t252 = t253.
                         IF t253 = abap_true.
@@ -1428,8 +1373,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                           DATA(t272) = VALUE f( ).
                           IF xsdbool( t267 < 0 ) = abap_true.
                             DATA t276 TYPE f.
-                            DATA(t277) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-                            t276 = t277.
+                            t276 = zcl_lnt_lexer_stream_module=>eof.
                             t272 = t276.
                           ELSE.
                             DATA(t278) = VALUE f( ).
@@ -1466,8 +1410,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                             t272 = t278.
                           ENDIF.
                           t262 = t272.
-                          DATA(t290) = CONV i( zcl_lnt_lexer_module=>ch_dash ).
-                          t261 = xsdbool( t262 = t290 ).
+                          t261 = xsdbool( t262 = zcl_lnt_lexer_module=>ch_dash ).
                           t260 = t261.
                           IF t261 = abap_false.
                             DATA(t292) = VALUE i( ).
@@ -1481,8 +1424,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                             DATA(t302) = VALUE f( ).
                             IF xsdbool( t297 < 0 ) = abap_true.
                               DATA t306 TYPE f.
-                              DATA(t307) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-                              t306 = t307.
+                              t306 = zcl_lnt_lexer_stream_module=>eof.
                               t302 = t306.
                             ELSE.
                               DATA(t308) = VALUE f( ).
@@ -1519,8 +1461,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                               t302 = t308.
                             ENDIF.
                             t292 = t302.
-                            DATA(t320) = CONV i( zcl_lnt_lexer_module=>ch_equals ).
-                            t260 = xsdbool( t292 = t320 ).
+                            t260 = xsdbool( t292 = zcl_lnt_lexer_module=>ch_equals ).
                           ENDIF.
                           t252 = t260.
                         ENDIF.
@@ -1559,12 +1500,10 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                             IF t337 = abap_false.
                               DATA t341 TYPE abap_bool.
                               DATA t342 TYPE abap_bool.
-                              DATA(t344) = CONV i( zcl_lnt_lexer_module=>ch_dash ).
-                              t342 = xsdbool( t17 = t344 ).
+                              t342 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_dash ).
                               t341 = t342.
                               IF t342 = abap_true.
-                                DATA(t347) = CONV i( zcl_lnt_lexer_module=>ch_gt ).
-                                t341 = xsdbool( t83 <> t347 ).
+                                t341 = xsdbool( t83 <> zcl_lnt_lexer_module=>ch_gt ).
                               ENDIF.
                               t336 = t341.
                             ENDIF.
@@ -1585,11 +1524,9 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       ELSE.
         DATA t348 TYPE abap_bool.
         DATA t349 TYPE abap_bool.
-        DATA(t350) = CONV f( me->m ).
         DATA t351 TYPE f.
-        DATA(t352) = CONV i( zcl_lnt_lexer_module=>mode_pragma ).
-        t351 = t352.
-        t349 = xsdbool( t350 = t351 ).
+        t351 = zcl_lnt_lexer_module=>mode_pragma.
+        t349 = xsdbool( me->m = t351 ).
         t348 = t349.
         IF t349 = abap_true.
           DATA(t353) = VALUE abap_bool( ).
@@ -1597,35 +1534,29 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
           DATA(t355) = VALUE abap_bool( ).
           DATA t356 TYPE abap_bool.
           DATA t357 TYPE abap_bool.
-          DATA(t359) = CONV i( zcl_lnt_lexer_module=>ch_comma ).
-          t357 = xsdbool( t83 = t359 ).
+          t357 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_comma ).
           t356 = t357.
           IF t357 = abap_false.
-            DATA(t362) = CONV i( zcl_lnt_lexer_module=>ch_colon ).
-            t356 = xsdbool( t83 = t362 ).
+            t356 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_colon ).
           ENDIF.
           t355 = t356.
           IF t356 = abap_false.
-            DATA(t365) = CONV i( zcl_lnt_lexer_module=>ch_dot ).
-            t355 = xsdbool( t83 = t365 ).
+            t355 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_dot ).
           ENDIF.
           t354 = t355.
           IF t355 = abap_false.
-            DATA(t368) = CONV i( zcl_lnt_lexer_module=>ch_space ).
-            t354 = xsdbool( t83 = t368 ).
+            t354 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_space ).
           ENDIF.
           t353 = t354.
           IF t354 = abap_false.
-            DATA(t371) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-            t353 = xsdbool( t83 = t371 ).
+            t353 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_nl ).
           ENDIF.
           t348 = t353.
         ENDIF.
         IF t348 = abap_true.
           me->add_51c1( ).
           DATA t372 TYPE f.
-          DATA(t373) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-          t372 = t373.
+          t372 = zcl_lnt_lexer_module=>mode_normal.
           me->m = t372.
           DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
         ELSE.
@@ -1635,11 +1566,9 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
           DATA(t377) = VALUE abap_bool( ).
           DATA t378 TYPE abap_bool.
           DATA t379 TYPE abap_bool.
-          DATA(t380) = CONV f( me->m ).
           DATA t381 TYPE f.
-          DATA(t382) = CONV i( zcl_lnt_lexer_module=>mode_ping ).
-          t381 = t382.
-          t379 = xsdbool( t380 = t381 ).
+          t381 = zcl_lnt_lexer_module=>mode_ping.
+          t379 = xsdbool( me->m = t381 ).
           t378 = t379.
           IF t379 = abap_true.
             DATA t384 TYPE int8.
@@ -1658,32 +1587,27 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
           ENDIF.
           t377 = t378.
           IF t378 = abap_true.
-            DATA(t399) = CONV i( zcl_lnt_lexer_module=>ch_backtick ).
-            t377 = xsdbool( t17 = t399 ).
+            t377 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_backtick ).
           ENDIF.
           t376 = t377.
           IF t377 = abap_true.
             DATA t401 TYPE abap_bool.
             DATA t402 TYPE abap_bool.
-            DATA(t404) = CONV i( zcl_lnt_lexer_module=>ch_backtick ).
-            t402 = xsdbool( t83 = t404 ).
+            t402 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_backtick ).
             t401 = t402.
             IF t402 = abap_true.
-              DATA(t407) = CONV i( zcl_lnt_lexer_module=>ch_backtick ).
-              t401 = xsdbool( t118 = t407 ).
+              t401 = xsdbool( t118 = zcl_lnt_lexer_module=>ch_backtick ).
             ENDIF.
             t376 = xsdbool( t401 = abap_false ).
           ENDIF.
           t375 = t376.
           IF t376 = abap_true.
-            DATA(t410) = CONV i( zcl_lnt_lexer_module=>ch_backtick ).
-            t375 = xsdbool( t83 <> t410 ).
+            t375 = xsdbool( t83 <> zcl_lnt_lexer_module=>ch_backtick ).
           ENDIF.
           t374 = t375.
           IF t375 = abap_true.
             DATA t413 TYPE f.
-            DATA(t414) = CONV i( zcl_lnt_lexer_module=>ch_backtick ).
-            t413 = t414.
+            t413 = zcl_lnt_lexer_module=>ch_backtick.
             t374 = me->buffer->count_is_even( i_char = t413 ).
           ENDIF.
           IF t374 = abap_true.
@@ -1698,17 +1622,15 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
             IF t416->has( p0 = t417 ) = abap_true.
               me->add_51c1( ).
             ENDIF.
-            DATA(t421) = CONV i( zcl_lnt_lexer_module=>ch_dquote ).
+            DATA(t421) = zcl_lnt_lexer_module=>ch_dquote.
             IF xsdbool( t83 = t421 ) = abap_true.
               DATA t422 TYPE f.
-              DATA(t423) = CONV i( zcl_lnt_lexer_module=>mode_comment ).
-              t422 = t423.
+              t422 = zcl_lnt_lexer_module=>mode_comment.
               me->m = t422.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
             ELSE.
               DATA t424 TYPE f.
-              DATA(t425) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-              t424 = t425.
+              t424 = zcl_lnt_lexer_module=>mode_normal.
               me->m = t424.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
             ENDIF.
@@ -1717,11 +1639,9 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
             DATA(t427) = VALUE abap_bool( ).
             DATA t428 TYPE abap_bool.
             DATA t429 TYPE abap_bool.
-            DATA(t430) = CONV f( me->m ).
             DATA t431 TYPE f.
-            DATA(t432) = CONV i( zcl_lnt_lexer_module=>mode_template ).
-            t431 = t432.
-            t429 = xsdbool( t430 = t431 ).
+            t431 = zcl_lnt_lexer_module=>mode_template.
+            t429 = xsdbool( me->m = t431 ).
             t428 = t429.
             IF t429 = abap_true.
               DATA t434 TYPE int8.
@@ -1742,12 +1662,10 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
             IF t428 = abap_true.
               DATA t447 TYPE abap_bool.
               DATA t448 TYPE abap_bool.
-              DATA(t450) = CONV i( zcl_lnt_lexer_module=>ch_pipe ).
-              t448 = xsdbool( t17 = t450 ).
+              t448 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_pipe ).
               t447 = t448.
               IF t448 = abap_false.
-                DATA(t453) = CONV i( zcl_lnt_lexer_module=>ch_lbrace ).
-                t447 = xsdbool( t17 = t453 ).
+                t447 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_lbrace ).
               ENDIF.
               t427 = t447.
             ENDIF.
@@ -1766,8 +1684,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
               DATA(t466) = VALUE f( ).
               IF xsdbool( t461 < 0 ) = abap_true.
                 DATA t470 TYPE f.
-                DATA(t471) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-                t470 = t471.
+                t470 = zcl_lnt_lexer_stream_module=>eof.
                 t466 = t470.
               ELSE.
                 DATA(t472) = VALUE f( ).
@@ -1804,8 +1721,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                 t466 = t472.
               ENDIF.
               t456 = t466.
-              DATA(t484) = CONV i( zcl_lnt_lexer_module=>ch_backslash ).
-              t455 = xsdbool( t456 <> t484 ).
+              t455 = xsdbool( t456 <> zcl_lnt_lexer_module=>ch_backslash ).
               t454 = t455.
               IF t455 = abap_false.
                 DATA(t485) = VALUE abap_bool( ).
@@ -1821,8 +1737,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                 DATA(t497) = VALUE f( ).
                 IF xsdbool( t492 < 0 ) = abap_true.
                   DATA t501 TYPE f.
-                  DATA(t502) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-                  t501 = t502.
+                  t501 = zcl_lnt_lexer_stream_module=>eof.
                   t497 = t501.
                 ELSE.
                   DATA(t503) = VALUE f( ).
@@ -1859,8 +1774,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                   t497 = t503.
                 ENDIF.
                 t487 = t497.
-                DATA(t515) = CONV i( zcl_lnt_lexer_module=>ch_backslash ).
-                t486 = xsdbool( t487 = t515 ).
+                t486 = xsdbool( t487 = zcl_lnt_lexer_module=>ch_backslash ).
                 t485 = t486.
                 IF t486 = abap_true.
                   DATA(t517) = VALUE i( ).
@@ -1874,8 +1788,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                   DATA(t527) = VALUE f( ).
                   IF xsdbool( t522 < 0 ) = abap_true.
                     DATA t531 TYPE f.
-                    DATA(t532) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-                    t531 = t532.
+                    t531 = zcl_lnt_lexer_stream_module=>eof.
                     t527 = t531.
                   ELSE.
                     DATA(t533) = VALUE f( ).
@@ -1912,8 +1825,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                     t527 = t533.
                   ENDIF.
                   t517 = t527.
-                  DATA(t545) = CONV i( zcl_lnt_lexer_module=>ch_backslash ).
-                  t485 = xsdbool( t517 = t545 ).
+                  t485 = xsdbool( t517 = zcl_lnt_lexer_module=>ch_backslash ).
                 ENDIF.
                 t454 = t485.
               ENDIF.
@@ -1922,8 +1834,7 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
             IF t426 = abap_true.
               DATA t546 TYPE abap_bool.
               DATA t547 TYPE abap_bool.
-              DATA(t549) = CONV i( zcl_lnt_lexer_module=>ch_lbrace ).
-              t547 = xsdbool( t17 = t549 ).
+              t547 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_lbrace ).
               t546 = t547.
               IF t547 = abap_false.
                 DATA t551 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
@@ -1940,28 +1851,23 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                 me->add_51c1( ).
               ENDIF.
               DATA t554 TYPE f.
-              DATA(t555) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-              t554 = t555.
+              t554 = zcl_lnt_lexer_module=>mode_normal.
               me->m = t554.
               DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
             ELSE.
               DATA(t556) = VALUE abap_bool( ).
               DATA t557 TYPE abap_bool.
               DATA t558 TYPE abap_bool.
-              DATA(t559) = CONV f( me->m ).
               DATA t560 TYPE f.
-              DATA(t561) = CONV i( zcl_lnt_lexer_module=>mode_template ).
-              t560 = t561.
-              t558 = xsdbool( t559 = t560 ).
+              t560 = zcl_lnt_lexer_module=>mode_template.
+              t558 = xsdbool( me->m = t560 ).
               t557 = t558.
               IF t558 = abap_true.
-                DATA(t564) = CONV i( zcl_lnt_lexer_module=>ch_rbrace ).
-                t557 = xsdbool( t83 = t564 ).
+                t557 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_rbrace ).
               ENDIF.
               t556 = t557.
               IF t557 = abap_true.
-                DATA(t567) = CONV i( zcl_lnt_lexer_module=>ch_backslash ).
-                t556 = xsdbool( t17 <> t567 ).
+                t556 = xsdbool( t17 <> zcl_lnt_lexer_module=>ch_backslash ).
               ENDIF.
               IF t556 = abap_true.
                 me->add_51c1( ).
@@ -1972,15 +1878,12 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                 DATA(t571) = VALUE abap_bool( ).
                 DATA t572 TYPE abap_bool.
                 DATA t573 TYPE abap_bool.
-                DATA(t574) = CONV f( me->m ).
                 DATA t575 TYPE f.
-                DATA(t576) = CONV i( zcl_lnt_lexer_module=>mode_str ).
-                t575 = t576.
-                t573 = xsdbool( t574 = t575 ).
+                t575 = zcl_lnt_lexer_module=>mode_str.
+                t573 = xsdbool( me->m = t575 ).
                 t572 = t573.
                 IF t573 = abap_true.
-                  DATA(t579) = CONV i( zcl_lnt_lexer_module=>ch_quote ).
-                  t572 = xsdbool( t17 = t579 ).
+                  t572 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_quote ).
                 ENDIF.
                 t571 = t572.
                 IF t572 = abap_true.
@@ -2002,25 +1905,21 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                 IF t571 = abap_true.
                   DATA t595 TYPE abap_bool.
                   DATA t596 TYPE abap_bool.
-                  DATA(t598) = CONV i( zcl_lnt_lexer_module=>ch_quote ).
-                  t596 = xsdbool( t83 = t598 ).
+                  t596 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_quote ).
                   t595 = t596.
                   IF t596 = abap_true.
-                    DATA(t601) = CONV i( zcl_lnt_lexer_module=>ch_quote ).
-                    t595 = xsdbool( t118 = t601 ).
+                    t595 = xsdbool( t118 = zcl_lnt_lexer_module=>ch_quote ).
                   ENDIF.
                   t570 = xsdbool( t595 = abap_false ).
                 ENDIF.
                 t569 = t570.
                 IF t570 = abap_true.
-                  DATA(t604) = CONV i( zcl_lnt_lexer_module=>ch_quote ).
-                  t569 = xsdbool( t83 <> t604 ).
+                  t569 = xsdbool( t83 <> zcl_lnt_lexer_module=>ch_quote ).
                 ENDIF.
                 t568 = t569.
                 IF t569 = abap_true.
                   DATA t607 TYPE f.
-                  DATA(t608) = CONV i( zcl_lnt_lexer_module=>ch_quote ).
-                  t607 = t608.
+                  t607 = zcl_lnt_lexer_module=>ch_quote.
                   t568 = me->buffer->count_is_even( i_char = t607 ).
                 ENDIF.
                 IF t568 = abap_true.
@@ -2035,52 +1934,43 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
                   IF t610->has( p0 = t611 ) = abap_true.
                     me->add_51c1( ).
                   ENDIF.
-                  DATA(t615) = CONV i( zcl_lnt_lexer_module=>ch_dquote ).
+                  DATA(t615) = zcl_lnt_lexer_module=>ch_dquote.
                   IF xsdbool( t83 = t615 ) = abap_true.
                     DATA t616 TYPE f.
-                    DATA(t617) = CONV i( zcl_lnt_lexer_module=>mode_comment ).
-                    t616 = t617.
+                    t616 = zcl_lnt_lexer_module=>mode_comment.
                     me->m = t616.
                     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
                   ELSE.
                     DATA t618 TYPE f.
-                    DATA(t619) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-                    t618 = t619.
+                    t618 = zcl_lnt_lexer_module=>mode_normal.
                     me->m = t618.
                     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
                   ENDIF.
                 ELSE.
                   DATA t620 TYPE abap_bool.
                   DATA t621 TYPE abap_bool.
-                  DATA(t623) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-                  t621 = xsdbool( t83 = t623 ).
+                  t621 = xsdbool( t83 = zcl_lnt_lexer_module=>ch_nl ).
                   t620 = t621.
                   IF t621 = abap_true.
-                    DATA(t625) = CONV f( me->m ).
                     DATA t626 TYPE f.
-                    DATA(t627) = CONV i( zcl_lnt_lexer_module=>mode_template ).
-                    t626 = t627.
-                    t620 = xsdbool( t625 <> t626 ).
+                    t626 = zcl_lnt_lexer_module=>mode_template.
+                    t620 = xsdbool( me->m <> t626 ).
                   ENDIF.
                   IF t620 = abap_true.
                     me->add_51c1( ).
                     DATA t628 TYPE f.
-                    DATA(t629) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-                    t628 = t629.
+                    t628 = zcl_lnt_lexer_module=>mode_normal.
                     me->m = t628.
                     DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
                   ELSE.
                     DATA t630 TYPE abap_bool.
                     DATA t631 TYPE abap_bool.
-                    DATA(t632) = CONV f( me->m ).
                     DATA t633 TYPE f.
-                    DATA(t634) = CONV i( zcl_lnt_lexer_module=>mode_template ).
-                    t633 = t634.
-                    t631 = xsdbool( t632 = t633 ).
+                    t633 = zcl_lnt_lexer_module=>mode_template.
+                    t631 = xsdbool( me->m = t633 ).
                     t630 = t631.
                     IF t631 = abap_true.
-                      DATA(t637) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-                      t630 = xsdbool( t17 = t637 ).
+                      t630 = xsdbool( t17 = zcl_lnt_lexer_module=>ch_nl ).
                     ENDIF.
                     IF t630 = abap_true.
                       me->add_51c1( ).
@@ -2098,15 +1988,13 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
       DATA(t645) = VALUE f( ).
       IF xsdbool( t640->offset < 0 ) = abap_true.
         DATA t650 TYPE f.
-        DATA(t651) = CONV i( zcl_lnt_lexer_stream_module=>nl ).
-        t650 = t651.
+        t650 = zcl_lnt_lexer_stream_module=>nl.
         t645 = t650.
       ELSE.
         DATA(t652) = VALUE f( ).
         IF xsdbool( t640->offset >= strlen( t640->raw ) ) = abap_true.
           DATA t660 TYPE f.
-          DATA(t661) = CONV i( zcl_lnt_lexer_stream_module=>eof ).
-          t660 = t661.
+          t660 = zcl_lnt_lexer_stream_module=>eof.
           t652 = t660.
         ELSE.
           DATA(t662) = VALUE f( ).
@@ -2147,9 +2035,9 @@ CLASS zcl_lnt_lexer IMPLEMENTATION.
         t645 = t652.
       ENDIF.
       t644 = t645.
-      DATA(t675) = CONV i( zcl_lnt_lexer_stream_module=>nl ).
+      DATA(t675) = zcl_lnt_lexer_stream_module=>nl.
       IF xsdbool( t644 = t675 ) = abap_true.
-        t640->col = CONV f( 1 ).
+        t640->col = 1.
         DELETE t640->zlnt_record_delet_0597644d88b4 WHERE table_line = `col`.
         DATA t680 TYPE f.
         t680 = t640->row.

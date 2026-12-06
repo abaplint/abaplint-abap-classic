@@ -378,7 +378,7 @@ CLASS zcl_lnt_cloud_types IMPLEMENTATION.
     DATA t12 TYPE REF TO zcl_lnt_position.
     DATA(t15) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t15->has = abap_true.
-    t15->value = CONV f( 1 ).
+    t15->value = 1.
     t12 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t15 ).
     DATA t17 TYPE REF TO zcl_lnt_issue.
     DATA t18 TYPE REF TO zif_lnt_file.

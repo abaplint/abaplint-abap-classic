@@ -122,7 +122,7 @@ CLASS zcl_lnt_empty_statement IMPLEMENTATION.
     DATA t10 TYPE REF TO zcl_lnt_position.
     DATA(t14) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t14->has = abap_true.
-    t14->value = CONV f( 1 ).
+    t14->value = 1.
     t10 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t14 ).
     DATA t16 TYPE REF TO zcl_lnt_statement_node.
     DATA t17 TYPE REF TO object.

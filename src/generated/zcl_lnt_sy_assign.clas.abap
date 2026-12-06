@@ -565,7 +565,7 @@ CLASS zcl_lnt_sy_assign IMPLEMENTATION.
     DATA t457 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
     DATA(t460) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t460->has = abap_true.
-    t460->value = CONV f( 5 ).
+    t460->value = 5.
     t457 = t460.
     DATA(t462) = VALUE abap_bool( ).
     DATA(t463) = VALUE abap_bool( ).

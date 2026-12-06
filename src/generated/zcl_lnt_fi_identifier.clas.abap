@@ -85,10 +85,7 @@ CLASS zcl_lnt_fi_identifier IMPLEMENTATION.
     t3 = t4->equals( i_p = t16 ).
     t2 = t3.
     IF t3 = abap_true.
-      DATA t19 TYPE string.
-      t19 = t1->filename.
-      DATA(t24) = CONV string( me->filename ).
-      t2 = xsdbool( t19 = t24 ).
+      t2 = xsdbool( t1->filename = me->filename ).
     ENDIF.
     result = t2.
 
@@ -100,8 +97,7 @@ CLASS zcl_lnt_fi_identifier IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_filename.
-    DATA(t1) = CONV string( me->filename ).
-    result = t1.
+    result = me->filename.
 
   ENDMETHOD.
 

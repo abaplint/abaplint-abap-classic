@@ -162,7 +162,7 @@ CLASS zcl_lnt_code_actions IMPLEMENTATION.
     t11 = t2->zlnt_view_read_no_afe0c94a5142( )->zlnt_view_read_no_a9574d1ec283( ).
     DATA(t15) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t15->has = abap_true.
-    t15->value = CONV f( 1 ).
+    t15->value = 1.
     t3 = NEW zcl_lnt_position( i_row = t5 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t11 right = t15 op = `+` ) ).
     DATA t16 TYPE REF TO zcl_lnt_position.
     DATA t18 TYPE f.
@@ -174,7 +174,7 @@ CLASS zcl_lnt_code_actions IMPLEMENTATION.
     t24 = t2->zlnt_view_read_no_04608ad22a15( )->zlnt_view_read_no_a9574d1ec283( ).
     DATA(t28) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t28->has = abap_true.
-    t28->value = CONV f( 1 ).
+    t28->value = 1.
     t16 = NEW zcl_lnt_position( i_row = t18 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t24 right = t28 op = `+` ) ).
     DATA(t29) = VALUE abap_bool( ).
     DATA(t30) = VALUE abap_bool( ).

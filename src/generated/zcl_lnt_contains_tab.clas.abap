@@ -141,7 +141,7 @@ CLASS zcl_lnt_contains_tab IMPLEMENTATION.
       DATA(t9) = me->conf.
       DATA(t13) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t13->has = abap_true.
-      t13->value = CONV f( 1 ).
+      t13->value = 1.
       t9->zlnt_view_write_s_951a733d555d( p0 = t13 ).
     ENDIF.
     result = me->conf.
@@ -240,7 +240,7 @@ CLASS zcl_lnt_contains_tab IMPLEMENTATION.
         t40 = t41.
         IF xsdbool( t40 >= 0 ) = abap_true.
           DATA t50 TYPE f.
-          t50 = CONV f( 1 ).
+          t50 = 1.
           DO.
             DATA(t54) = VALUE string( ).
             DATA(t55) = VALUE string( ).

@@ -202,7 +202,7 @@ CLASS zcl_lnt_inlay_hints IMPLEMENTATION.
         CLEAR t152.
         DATA(t156) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t156->has = abap_true.
-        t156->value = CONV f( 1 ).
+        t156->value = 1.
         t152 = t156.
         DATA t158 TYPE REF TO zlnt_runtime_opti_7f2541396f43.
         CLEAR t158.

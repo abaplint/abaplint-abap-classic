@@ -335,7 +335,7 @@ CLASS zcl_lnt_prfx_is_crrnt_clss IMPLEMENTATION.
           t150 = t97->start->col.
           DATA(t161) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t161->has = abap_true.
-          t161->value = CONV f( 2 ).
+          t161->value = 2.
           DATA t163 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
           t163 = zcl_lnt_edit_helper=>delete_range( i_file = t1 i_start = t109 i_end = NEW zcl_lnt_position( i_row = t139 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t150 right = t161 op = `+` ) ) ).
           DATA t168 TYPE REF TO zcl_lnt_issue.
@@ -737,7 +737,7 @@ CLASS zcl_lnt_prfx_is_crrnt_clss IMPLEMENTATION.
             t167 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t168 right = t177 op = `+` ).
             DATA(t179) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
             t179->has = abap_true.
-            t179->value = CONV f( 2 ).
+            t179->value = 2.
             t159 = NEW zcl_lnt_position( i_row = t161 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t167 right = t179 op = `+` ) ).
             DATA t181 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
             t181 = zcl_lnt_edit_helper=>delete_range( i_file = t1 i_start = t155 i_end = t159 ).
@@ -920,7 +920,7 @@ CLASS zcl_lnt_prfx_is_crrnt_clss IMPLEMENTATION.
               t301 = t285->col.
               DATA(t308) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
               t308->has = abap_true.
-              t308->value = CONV f( 4 ).
+              t308->value = 4.
               t292 = NEW zcl_lnt_position( i_row = t294 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t301 right = t308 op = `+` ) ).
               DATA t310 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
               t310 = zcl_lnt_edit_helper=>delete_range( i_file = t1 i_start = t285 i_end = t292 ).

@@ -37,7 +37,7 @@ CLASS zcl_lnt_word IMPLEMENTATION.
   METHOD list_keywords.
     DATA t2 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     CREATE OBJECT t2.
-    DATA(t5) = CONV string( me->s ).
+    DATA(t5) = me->s.
     t2->load( ).
     APPEND t5 TO t2->items.
     t2->save( ).
@@ -96,7 +96,6 @@ CLASS zcl_lnt_word IMPLEMENTATION.
       t11 = xsdbool( t12 <> CONV int8( 0 ) ).
       t10 = t11.
       IF t11 = abap_true.
-        DATA(t27) = VALUE string( ).
         DATA t30 TYPE REF TO zcl_lnt_st_result.
         t30 = t5.
         DATA t32 TYPE REF TO zcl_lnt_abstract_token.
@@ -122,9 +121,7 @@ CLASS zcl_lnt_word IMPLEMENTATION.
         ELSE.
           t32 ?= t37.
         ENDIF.
-        t27 = t32->str_upper.
-        DATA(t42) = CONV string( me->s ).
-        t10 = xsdbool( t27 = t42 ).
+        t10 = xsdbool( t32->str_upper = me->s ).
       ENDIF.
       IF t10 = abap_true.
         DATA t44 TYPE REF TO zcl_lnt_st_result.
@@ -213,9 +210,8 @@ CLASS zcl_lnt_word IMPLEMENTATION.
   METHOD railroad.
     DATA t2 TYPE string.
     DATA(t3) = |Railroad.Terminal('"|.
-    DATA(t4) = CONV string( me->s ).
     DATA(t5) = strlen( t3 ).
-    t2 = |{ t3 }{ t4 }|.
+    t2 = |{ t3 }{ me->s }|.
     DATA(t7) = strlen( t2 ).
     result = |{ t2 }{ |"')| }|.
 
@@ -224,9 +220,8 @@ CLASS zcl_lnt_word IMPLEMENTATION.
   METHOD to_str.
     DATA t2 TYPE string.
     DATA(t3) = |"|.
-    DATA(t4) = CONV string( me->s ).
     DATA(t5) = strlen( t3 ).
-    t2 = |{ t3 }{ t4 }|.
+    t2 = |{ t3 }{ me->s }|.
     DATA(t7) = strlen( t2 ).
     result = |{ t2 }{ |"| }|.
 
@@ -235,7 +230,7 @@ CLASS zcl_lnt_word IMPLEMENTATION.
   METHOD first.
     DATA t2 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     CREATE OBJECT t2.
-    DATA(t5) = CONV string( me->s ).
+    DATA(t5) = me->s.
     t2->load( ).
     APPEND t5 TO t2->items.
     t2->save( ).
@@ -269,7 +264,6 @@ CLASS zcl_lnt_word IMPLEMENTATION.
     t7 = xsdbool( t8 <> CONV int8( 0 ) ).
     t6 = t7.
     IF t7 = abap_true.
-      DATA(t23) = VALUE string( ).
       DATA t26 TYPE REF TO zcl_lnt_st_result.
       t26 = t4.
       DATA t28 TYPE REF TO zcl_lnt_abstract_token.
@@ -290,9 +284,7 @@ CLASS zcl_lnt_word IMPLEMENTATION.
       ELSE.
         t28 ?= t33.
       ENDIF.
-      t23 = t28->str_upper.
-      DATA(t38) = CONV string( me->s ).
-      t6 = xsdbool( t23 = t38 ).
+      t6 = xsdbool( t28->str_upper = me->s ).
     ENDIF.
     IF t6 = abap_true.
       DATA t40 TYPE REF TO zcl_lnt_st_result.

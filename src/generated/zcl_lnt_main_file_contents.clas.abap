@@ -173,7 +173,7 @@ CLASS zcl_lnt_main_file_contents IMPLEMENTATION.
     ENDIF.
     IF t40 = abap_true.
       DATA t70 TYPE f.
-      t70 = CONV f( 0 ).
+      t70 = 0.
       DATA t72 TYPE REF TO zcl_lnt_statement_node.
       DATA t73 TYPE REF TO zcl_lnt_statement_node.
       DATA t74 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
@@ -265,7 +265,7 @@ CLASS zcl_lnt_main_file_contents IMPLEMENTATION.
         DATA t129 TYPE REF TO zcl_lnt_position.
         DATA(t132) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t132->has = abap_true.
-        t132->value = CONV f( 1 ).
+        t132->value = 1.
         t129 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t132 ).
         DATA t134 TYPE REF TO zcl_lnt_issue.
         DATA t135 TYPE REF TO zcl_lnt_abap_file.
@@ -529,7 +529,7 @@ CLASS zcl_lnt_main_file_contents IMPLEMENTATION.
     ELSE.
       IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_ob_type_pool ) = abap_true.
         DATA t365 TYPE f.
-        t365 = CONV f( 0 ).
+        t365 = 0.
         DATA t367 TYPE REF TO zcl_lnt_statement_node.
         DATA t368 TYPE REF TO zcl_lnt_statement_node.
         DATA t369 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
@@ -612,7 +612,7 @@ CLASS zcl_lnt_main_file_contents IMPLEMENTATION.
           DATA t420 TYPE REF TO zcl_lnt_position.
           DATA(t423) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t423->has = abap_true.
-          t423->value = CONV f( 1 ).
+          t423->value = 1.
           t420 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t423 ).
           DATA t425 TYPE REF TO zcl_lnt_issue.
           DATA t426 TYPE REF TO zcl_lnt_abap_file.

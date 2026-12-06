@@ -132,10 +132,9 @@ CLASS zcl_lnt_sy_statem_data IMPLEMENTATION.
         t113 = t114->token.
         DATA t119 TYPE string.
         t119 = t2->filename.
-        DATA(t124) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
         DATA(t125) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
         t125->has = abap_true.
-        t125->value = t124.
+        t125->value = zcl_lnt_syntax_input_module=>check_syntax_key.
         DATA t127 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
         DATA t128 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
         DATA t129 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
@@ -395,10 +394,9 @@ CLASS zcl_lnt_sy_statem_data IMPLEMENTATION.
         t314 = t315->token.
         DATA t320 TYPE string.
         t320 = t2->filename.
-        DATA(t325) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
         DATA(t326) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
         t326->has = abap_true.
-        t326->value = t325.
+        t326->value = zcl_lnt_syntax_input_module=>check_syntax_key.
         DATA t328 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
         DATA t329 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
         DATA t330 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.

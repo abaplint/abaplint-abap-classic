@@ -179,8 +179,7 @@ CLASS zcl_lnt_include_graph IMPLEMENTATION.
     t37 = xsdbool( xsdbool( t21 IS INITIAL ) = abap_false ).
     t36 = t37.
     IF t37 = abap_true.
-      DATA(t46) = CONV abap_bool( me->allow_unused ).
-      t36 = xsdbool( t46 = abap_false ).
+      t36 = xsdbool( me->allow_unused = abap_false ).
     ENDIF.
     t35 = t36.
     IF t36 = abap_true.
@@ -243,7 +242,7 @@ CLASS zcl_lnt_include_graph IMPLEMENTATION.
       DATA t90 TYPE REF TO zcl_lnt_position.
       DATA(t93) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t93->has = abap_true.
-      t93->value = CONV f( 1 ).
+      t93->value = 1.
       t90 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t93 ).
       DATA(t95) = VALUE string( ).
       DATA t97 TYPE REF TO zcl_lnt_check_include.
@@ -308,7 +307,7 @@ CLASS zcl_lnt_include_graph IMPLEMENTATION.
         t99->zlnt_json_ownkeys_70e5fd461788->put( p0 = |tags| p1 = t144 ).
       ENDIF.
       t95 = t99->key.
-      DATA(t147) = CONV string( me->severity ).
+      DATA(t147) = me->severity.
       DATA(t148) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t148->has = abap_true.
       t148->value = t147.
@@ -644,7 +643,7 @@ CLASS zcl_lnt_include_graph IMPLEMENTATION.
                 t131 = t135->key.
                 DATA t181 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t181.
-                DATA(t183) = CONV string( me->severity ).
+                DATA(t183) = me->severity.
                 DATA(t184) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                 t184->has = abap_true.
                 t184->value = t183.
@@ -754,7 +753,7 @@ CLASS zcl_lnt_include_graph IMPLEMENTATION.
                 t203 = t207->key.
                 DATA t253 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t253.
-                DATA(t255) = CONV string( me->severity ).
+                DATA(t255) = me->severity.
                 DATA(t256) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                 t256->has = abap_true.
                 t256->value = t255.

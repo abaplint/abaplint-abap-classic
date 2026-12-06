@@ -150,7 +150,7 @@ CLASS zcl_lnt_sy_mthd_implmnttn IMPLEMENTATION.
       DATA t149 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
       DATA(t152) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t152->has = abap_true.
-      t152->value = CONV f( 1 ).
+      t152->value = 1.
       t149 = t152.
       DATA(t154) = VALUE abap_bool( ).
       DATA(t155) = VALUE abap_bool( ).

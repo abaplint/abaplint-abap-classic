@@ -140,9 +140,9 @@ CLASS zcl_lnt_max_one_statement IMPLEMENTATION.
     DATA t2 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     CREATE OBJECT t2.
     DATA t4 TYPE f.
-    t4 = CONV f( 0 ).
+    t4 = 0.
     DATA t6 TYPE f.
-    t6 = CONV f( 0 ).
+    t6 = 0.
     DATA t8 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     t8 = t1->statements.
     DATA t13 TYPE REF TO zcl_lnt_statement_node.

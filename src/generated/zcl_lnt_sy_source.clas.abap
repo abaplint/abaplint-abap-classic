@@ -495,10 +495,9 @@ CLASS zcl_lnt_sy_source IMPLEMENTATION.
                             t499->load( ).
                             APPEND t501 TO t499->items.
                             t499->save( ).
-                            DATA(t511) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
                             DATA(t512) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                             t512->has = abap_true.
-                            t512->value = t511.
+                            t512->value = zcl_lnt_syntax_input_module=>check_syntax_key.
                             DATA t514 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                             result = zcl_lnt_void_type=>get_db65( i_voided = t512 i_qualified_name = t514 ).
                             RETURN.
@@ -563,10 +562,9 @@ CLASS zcl_lnt_sy_source IMPLEMENTATION.
                               t539->load( ).
                               APPEND t541 TO t539->items.
                               t539->save( ).
-                              DATA(t551) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
                               DATA(t552) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                               t552->has = abap_true.
-                              t552->value = t551.
+                              t552->value = zcl_lnt_syntax_input_module=>check_syntax_key.
                               DATA t554 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                               result = zcl_lnt_void_type=>get_db65( i_voided = t552 i_qualified_name = t554 ).
                               RETURN.
@@ -843,10 +841,9 @@ CLASS zcl_lnt_sy_source IMPLEMENTATION.
             t866->save( ).
             DATA t876 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
             CLEAR t876.
-            DATA(t878) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
             DATA(t879) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
             t879->has = abap_true.
-            t879->value = t878.
+            t879->value = zcl_lnt_syntax_input_module=>check_syntax_key.
             t876 = t879.
             DATA t881 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
             CLEAR t881.
@@ -1064,10 +1061,9 @@ CLASS zcl_lnt_sy_source IMPLEMENTATION.
           t1051->save( ).
           DATA t1061 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t1061.
-          DATA(t1063) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
           DATA(t1064) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
           t1064->has = abap_true.
-          t1064->value = t1063.
+          t1064->value = zcl_lnt_syntax_input_module=>check_syntax_key.
           t1061 = t1064.
           DATA t1066 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t1066.
@@ -1390,42 +1386,42 @@ CLASS zcl_lnt_sy_source IMPLEMENTATION.
     IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_dec_float34_type ) = abap_true.
       DATA(t7) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t7->has = abap_true.
-      t7->value = CONV f( 6 ).
+      t7->value = 6.
       result = t7.
       RETURN.
     ENDIF.
     IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_dec_float16_type ) = abap_true.
       DATA(t14) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t14->has = abap_true.
-      t14->value = CONV f( 5 ).
+      t14->value = 5.
       result = t14.
       RETURN.
     ENDIF.
     IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_float_type ) = abap_true.
       DATA(t21) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t21->has = abap_true.
-      t21->value = CONV f( 4 ).
+      t21->value = 4.
       result = t21.
       RETURN.
     ENDIF.
     IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_packed_type ) = abap_true.
       DATA(t28) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t28->has = abap_true.
-      t28->value = CONV f( 3 ).
+      t28->value = 3.
       result = t28.
       RETURN.
     ENDIF.
     IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_integer8_type ) = abap_true.
       DATA(t35) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t35->has = abap_true.
-      t35->value = CONV f( 2 ).
+      t35->value = 2.
       result = t35.
       RETURN.
     ENDIF.
     IF xsdbool( t1 IS BOUND AND t1 IS INSTANCE OF zcl_lnt_integer_type ) = abap_true.
       DATA(t42) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t42->has = abap_true.
-      t42->value = CONV f( 1 ).
+      t42->value = 1.
       result = t42.
       RETURN.
     ENDIF.
@@ -2027,10 +2023,9 @@ CLASS zcl_lnt_sy_source IMPLEMENTATION.
           t185->load( ).
           APPEND t187 TO t185->items.
           t185->save( ).
-          DATA(t196) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
           DATA(t197) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
           t197->has = abap_true.
-          t197->value = t196.
+          t197->value = zcl_lnt_syntax_input_module=>check_syntax_key.
           DATA t199 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           result = zcl_lnt_void_type=>get_db65( i_voided = t197 i_qualified_name = t199 ).
           RETURN.

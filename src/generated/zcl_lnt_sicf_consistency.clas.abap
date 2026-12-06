@@ -258,7 +258,7 @@ CLASS zcl_lnt_sicf_consistency IMPLEMENTATION.
           DATA t116 TYPE REF TO zcl_lnt_position.
           DATA(t119) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t119->has = abap_true.
-          t119->value = CONV f( 1 ).
+          t119->value = 1.
           t116 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t119 ).
           DATA(t121) = VALUE string( ).
           DATA t122 TYPE REF TO zcl_lnt_irule_metadata.
@@ -400,7 +400,7 @@ CLASS zcl_lnt_sicf_consistency IMPLEMENTATION.
         DATA t220 TYPE REF TO zcl_lnt_position.
         DATA(t223) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t223->has = abap_true.
-        t223->value = CONV f( 1 ).
+        t223->value = 1.
         t220 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t223 ).
         DATA(t225) = VALUE string( ).
         DATA t226 TYPE REF TO zcl_lnt_irule_metadata.
@@ -478,9 +478,9 @@ CLASS zcl_lnt_sicf_consistency IMPLEMENTATION.
       DATA t266 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
       t266 = me->find_implementing( i_def = t162 ).
       DATA t272 TYPE f.
-      t272 = CONV f( -1 ).
+      t272 = -1.
       DATA t274 TYPE f.
-      t274 = CONV f( -1 ).
+      t274 = -1.
       DATA t277 TYPE REF TO zcl_lnt_info_implementing.
       CLEAR t277.
       DATA t278 TYPE REF TO object.
@@ -559,7 +559,7 @@ CLASS zcl_lnt_sicf_consistency IMPLEMENTATION.
         DATA t315 TYPE REF TO zcl_lnt_position.
         DATA(t318) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t318->has = abap_true.
-        t318->value = CONV f( 1 ).
+        t318->value = 1.
         t315 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t318 ).
         DATA(t320) = VALUE string( ).
         DATA t321 TYPE REF TO zcl_lnt_irule_metadata.

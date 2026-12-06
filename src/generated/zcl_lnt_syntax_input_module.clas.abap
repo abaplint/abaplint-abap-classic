@@ -20,11 +20,10 @@ CLASS zcl_lnt_syntax_input_module IMPLEMENTATION.
     t6 = i_input_967e->filename.
     DATA(t8) = i_token.
     DATA(t9) = i_message_26cb.
-    DATA(t10) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
     DATA(t14) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
     t14->has = abap_true.
     t14->value = |Error|.
-    result = zcl_lnt_issue=>at_token_filename( i_filename = t6 i_token = t8 i_message_26cb = t9 i_key = t10 i_severity = t14 i_fix = t4 ).
+    result = zcl_lnt_issue=>at_token_filename( i_filename = t6 i_token = t8 i_message_26cb = t9 i_key = zcl_lnt_syntax_input_module=>check_syntax_key i_severity = t14 i_fix = t4 ).
 
   ENDMETHOD.
 

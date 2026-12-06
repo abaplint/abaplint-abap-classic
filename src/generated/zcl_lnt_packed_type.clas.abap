@@ -97,14 +97,12 @@ CLASS zcl_lnt_packed_type IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_length.
-    DATA(t1) = CONV f( me->length ).
-    result = t1.
+    result = me->length.
 
   ENDMETHOD.
 
   METHOD get_decimals.
-    DATA(t1) = CONV f( me->decimals_29bf ).
-    result = t1.
+    result = me->decimals_29bf.
 
   ENDMETHOD.
 
@@ -115,7 +113,7 @@ CLASS zcl_lnt_packed_type IMPLEMENTATION.
     DATA(t4) = VALUE string( ).
     DATA(t5) = |```p LENGTH |.
     DATA(t6) = VALUE string( ).
-    DATA(t7) = CONV f( me->length ).
+    DATA(t7) = me->length.
     IF t7 <> trunc( t7 ) OR t7 > range_safe_integer OR t7 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -126,7 +124,7 @@ CLASS zcl_lnt_packed_type IMPLEMENTATION.
     DATA(t11) = strlen( t4 ).
     t3 = |{ t4 }{ | DECIMALS | }|.
     DATA(t12) = VALUE string( ).
-    DATA(t13) = CONV f( me->decimals_29bf ).
+    DATA(t13) = me->decimals_29bf.
     IF t13 <> trunc( t13 ) OR t13 > range_safe_integer OR t13 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -145,7 +143,7 @@ CLASS zcl_lnt_packed_type IMPLEMENTATION.
     DATA(t3) = VALUE string( ).
     DATA(t4) = |p LENGTH |.
     DATA(t5) = VALUE string( ).
-    DATA(t6) = CONV f( me->length ).
+    DATA(t6) = me->length.
     IF t6 <> trunc( t6 ) OR t6 > range_safe_integer OR t6 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.
@@ -156,7 +154,7 @@ CLASS zcl_lnt_packed_type IMPLEMENTATION.
     DATA(t10) = strlen( t3 ).
     t2 = |{ t3 }{ | DECIMALS | }|.
     DATA(t11) = VALUE string( ).
-    DATA(t12) = CONV f( me->decimals_29bf ).
+    DATA(t12) = me->decimals_29bf.
     IF t12 <> trunc( t12 ) OR t12 > range_safe_integer OR t12 < 0 - range_safe_integer.
       RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.
     ENDIF.

@@ -98,7 +98,7 @@ CLASS zcl_lnt_data_element IMPLEMENTATION.
     DATA t24 TYPE REF TO zcl_lnt_position.
     DATA(t27) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t27->has = abap_true.
-    t27->value = CONV f( 1 ).
+    t27->value = 1.
     t24 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t27 ).
     DATA t29 TYPE REF TO zcl_lnt_abstract_object.
     t29 = me.

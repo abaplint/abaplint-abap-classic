@@ -287,7 +287,7 @@ CLASS zcl_lnt_rename IMPLEMENTATION.
       t178 = t145->zlnt_view_read_no_afe0c94a5142( )->zlnt_view_read_no_a9574d1ec283( ).
       DATA(t182) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t182->has = abap_true.
-      t182->value = CONV f( 1 ).
+      t182->value = 1.
       t175->zlnt_view_write_n_cdbf194355d4( p0 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t178 right = t182 op = `+` ) ).
     ENDIF.
     DATA t183 TYPE REF TO zcl_lnt_lsp_lookup_result.

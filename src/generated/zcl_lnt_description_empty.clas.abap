@@ -176,7 +176,7 @@ CLASS zcl_lnt_description_empty IMPLEMENTATION.
         DATA t63 TYPE REF TO zcl_lnt_position.
         DATA(t66) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t66->has = abap_true.
-        t66->value = CONV f( 1 ).
+        t66->value = 1.
         t63 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t66 ).
         DATA t68 TYPE REF TO zcl_lnt_issue.
         DATA t69 TYPE REF TO zif_lnt_file.

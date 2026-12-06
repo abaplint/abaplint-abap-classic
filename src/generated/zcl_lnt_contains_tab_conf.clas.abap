@@ -26,7 +26,7 @@ CLASS zcl_lnt_contains_tab_conf IMPLEMENTATION.
     ENDIF.
     DATA(t2) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t2->has = abap_true.
-    t2->value = CONV f( 1 ).
+    t2->value = 1.
     me->zlnt_view_write_s_951a733d555d( p0 = t2 ).
   ENDMETHOD.
 

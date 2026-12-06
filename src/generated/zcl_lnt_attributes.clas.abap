@@ -1660,7 +1660,7 @@ CLASS zcl_lnt_attributes IMPLEMENTATION.
     DATA t23 TYPE REF TO zcl_lnt_alias.
     DATA(t25) = VALUE f( ).
     t25 = t2.
-    DATA(t28) = CONV string( me->filename ).
+    DATA(t28) = me->filename.
     t23 = NEW zcl_lnt_alias( i_token = t4 i_visibility_5c1f = t25 i_component = t16 i_filename = t28 ).
     t22->load( ).
     APPEND t23 TO t22->items.
@@ -2476,9 +2476,8 @@ CLASS zcl_lnt_attributes IMPLEMENTATION.
         DATA t22 TYPE REF TO zcl_lnt_builtin_e8b3bd7e.
         DATA(t25) = VALUE string( ).
         DATA(t26) = |ClassAttribute, unexpected node, 1, |.
-        DATA(t27) = CONV string( me->filename ).
         DATA(t28) = strlen( t26 ).
-        t25 = |{ t26 }{ t27 }|.
+        t25 = |{ t26 }{ me->filename }|.
         DATA(t29) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
         t29->has = abap_true.
         t29->value = t25.
@@ -2516,9 +2515,8 @@ CLASS zcl_lnt_attributes IMPLEMENTATION.
       DATA t41 TYPE REF TO zcl_lnt_builtin_e8b3bd7e.
       DATA(t44) = VALUE string( ).
       DATA(t45) = |ClassAttribute, unexpected node, |.
-      DATA(t46) = CONV string( me->filename ).
       DATA(t47) = strlen( t45 ).
-      t44 = |{ t45 }{ t46 }|.
+      t44 = |{ t45 }{ me->filename }|.
       DATA(t48) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t48->has = abap_true.
       t48->value = t44.

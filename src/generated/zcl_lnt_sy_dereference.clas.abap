@@ -49,10 +49,9 @@ CLASS zcl_lnt_sy_dereference IMPLEMENTATION.
       t29->load( ).
       APPEND t31 TO t29->items.
       t29->save( ).
-      DATA(t40) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t41) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t41->has = abap_true.
-      t41->value = t40.
+      t41->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t43 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       result = zcl_lnt_void_type=>get_db65( i_voided = t41 i_qualified_name = t43 ).
       RETURN.

@@ -242,7 +242,7 @@ CLASS zcl_lnt_st_expand_macros IMPLEMENTATION.
             CLEAR t126.
             t126 = me->global_macros.
             DATA(t130) = me->reg.
-            DATA(t133) = CONV string( me->language_version ).
+            DATA(t133) = me->language_version.
             DATA(t134) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
             t134->has = abap_true.
             t134->value = t133.
@@ -771,7 +771,7 @@ CLASS zcl_lnt_st_expand_macros IMPLEMENTATION.
     DATA t71 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     t71 = me->build_input( i_statement = t2 ).
     DATA t74 TYPE f.
-    t74 = CONV f( 1 ).
+    t74 = 1.
     DATA(t77) = VALUE string( ).
     t71->dense( ).
     DATA(t78) = VALUE i( ).
@@ -819,8 +819,7 @@ CLASS zcl_lnt_st_expand_macros IMPLEMENTATION.
     t104->tokens = t122.
     DELETE t104->zlnt_record_delet_0597644d88b4 WHERE table_line = `tokens`.
     DATA t124 TYPE f.
-    DATA(t125) = CONV i( zcl_lnt_lexer_module=>mode_normal ).
-    t124 = t125.
+    t124 = zcl_lnt_lexer_module=>mode_normal.
     t104->m = t124.
     DELETE t104->zlnt_record_delet_0597644d88b4 WHERE table_line = `m`.
     t104->process( i_raw = t106->get_raw( ) ).
@@ -850,7 +849,7 @@ CLASS zcl_lnt_st_expand_macros IMPLEMENTATION.
     DATA t143 TYPE REF TO zcl_lnt_statement_parser.
     DATA(t144) = me->release_3664.
     DATA(t145) = me->reg.
-    DATA(t148) = CONV string( me->language_version ).
+    DATA(t148) = me->language_version.
     DATA(t149) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
     t149->has = abap_true.
     t149->value = t148.

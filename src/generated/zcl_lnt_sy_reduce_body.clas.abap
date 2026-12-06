@@ -179,7 +179,7 @@ CLASS zcl_lnt_sy_reduce_body IMPLEMENTATION.
       ENDIF.
     ENDDO.
     DATA t157 TYPE f.
-    t157 = CONV f( 0 ).
+    t157 = 0.
     DATA t159 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     DATA t160 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
     DATA t162 TYPE REF TO zcl_lnt_expression_node.
@@ -308,7 +308,7 @@ CLASS zcl_lnt_sy_reduce_body IMPLEMENTATION.
       t221 = t222->pop( i_end = NEW zcl_lnt_position( i_row = t230 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t237 right = t248 op = `+` ) ) ).
     ENDIF.
     DATA t249 TYPE f.
-    t249 = CONV f( 0 ).
+    t249 = 0.
     DO.
       IF xsdbool( t249 < t157 ) = abap_false.
         EXIT.

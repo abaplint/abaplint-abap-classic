@@ -196,7 +196,7 @@ CLASS zcl_lnt_unnecessary_chaining IMPLEMENTATION.
     IF t57 = abap_true.
       DATA(t72) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t72->has = abap_true.
-      t72->value = CONV f( 10 ).
+      t72->value = 10.
       t54 = t72.
     ENDIF.
     DATA t74 TYPE REF TO zlnt_runtime_arra_c22708faf2e3.
@@ -239,7 +239,7 @@ CLASS zcl_lnt_unnecessary_chaining IMPLEMENTATION.
         CONTINUE.
       ENDIF.
       DATA t107 TYPE f.
-      t107 = CONV f( 1 ).
+      t107 = 1.
       DATA t109 TYPE REF TO zcl_lnt_statement_node.
       CLEAR t109.
       DATA t110 TYPE REF TO zcl_lnt_statement_node.
@@ -317,7 +317,7 @@ CLASS zcl_lnt_unnecessary_chaining IMPLEMENTATION.
         ENDIF.
         t109 = t132.
       ENDDO.
-      t107 = CONV f( 1 ).
+      t107 = 1.
       DATA t143 TYPE REF TO zcl_lnt_statement_node.
       CLEAR t143.
       DATA t146 TYPE REF TO zcl_lnt_statement_node.

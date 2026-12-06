@@ -61,8 +61,7 @@ CLASS zcl_lnt_registry_run IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD timings.
-    DATA(t1) = CONV string( me->stages ).
-    result = t1.
+    result = me->stages.
 
   ENDMETHOD.
 
@@ -80,11 +79,11 @@ CLASS zcl_lnt_registry_run IMPLEMENTATION.
     DATA t12 TYPE REF TO zif_lnt_configuration.
     t12 = t2->conf.
     DATA(t18) = VALUE f( ).
-    t18 = CONV f( 0 ).
+    t18 = 0.
     DATA(t20) = VALUE f( ).
-    t20 = CONV f( 0 ).
+    t20 = 0.
     DATA(t22) = VALUE f( ).
-    t22 = CONV f( 0 ).
+    t22 = 0.
     DATA(t24) = VALUE f( ).
     DATA(t26) = 0.
     t24 = zlnt_runtime_tele_970d5104e5f4=>now( ).
@@ -575,7 +574,7 @@ CLASS zcl_lnt_registry_run IMPLEMENTATION.
       DATA(t149) = 1.
       t114 = t114 + t149.
     ENDDO.
-    DATA(t151) = CONV string( me->stages ).
+    DATA(t151) = me->stages.
     DATA(t152) = VALUE string( ).
     DATA(t153) = VALUE string( ).
     DATA(t154) = VALUE string( ).

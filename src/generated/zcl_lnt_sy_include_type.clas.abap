@@ -314,10 +314,9 @@ CLASS zcl_lnt_sy_include_type IMPLEMENTATION.
       t229->save( ).
       DATA t238 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
       DATA t239 TYPE REF TO zcl_lnt_void_type.
-      DATA(t242) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
       DATA(t243) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t243->has = abap_true.
-      t243->value = t242.
+      t243->value = zcl_lnt_syntax_input_module=>check_syntax_key.
       DATA t245 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
       t239 = zcl_lnt_void_type=>get_db65( i_voided = t243 i_qualified_name = t245 ).
       IF t239 IS BOUND.
@@ -871,10 +870,9 @@ CLASS zcl_lnt_sy_include_type IMPLEMENTATION.
           t460->save( ).
           DATA t468 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
           DATA t469 TYPE REF TO zcl_lnt_void_type.
-          DATA(t472) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
           DATA(t473) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
           t473->has = abap_true.
-          t473->value = t472.
+          t473->value = zcl_lnt_syntax_input_module=>check_syntax_key.
           DATA t475 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           t469 = zcl_lnt_void_type=>get_db65( i_voided = t473 i_qualified_name = t475 ).
           IF t469 IS BOUND.

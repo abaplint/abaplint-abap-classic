@@ -429,7 +429,7 @@ CLASS zcl_lnt_colon_missing_space IMPLEMENTATION.
           t205 = t129->start->col.
           DATA(t215) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t215->has = abap_true.
-          t215->value = CONV f( 1 ).
+          t215->value = 1.
           t136 = zlnt_runtime_numb_290eb04a9758=>compare( left = t188 right = zlnt_runtime_numb_290eb04a9758=>calculate( left = t205 right = t215 op = `+` ) op = `==` ).
         ENDIF.
         IF t136 = abap_true.
@@ -442,7 +442,7 @@ CLASS zcl_lnt_colon_missing_space IMPLEMENTATION.
           t230 = t216->col.
           DATA(t236) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t236->has = abap_true.
-          t236->value = CONV f( 1 ).
+          t236->value = 1.
           t222 = NEW zcl_lnt_position( i_row = t224 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t230 right = t236 op = `+` ) ).
           DATA t238 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
           t238 = zcl_lnt_edit_helper=>insert_at( i_file = t1 i_pos = t222 i_text = | | ).

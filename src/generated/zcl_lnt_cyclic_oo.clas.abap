@@ -804,10 +804,7 @@ CLASS zcl_lnt_cyclic_oo IMPLEMENTATION.
       ENDIF.
       t11 = t12.
       IF t12 = abap_false.
-        DATA t33 TYPE string.
-        t33 = t6->resolved->filename.
-        DATA(t40) = CONV string( zcl_lnt_built_in=>filename ).
-        t11 = xsdbool( t33 = t40 ).
+        t11 = xsdbool( t6->resolved->filename = zcl_lnt_built_in=>filename ).
       ENDIF.
       IF t11 = abap_true.
         CONTINUE.

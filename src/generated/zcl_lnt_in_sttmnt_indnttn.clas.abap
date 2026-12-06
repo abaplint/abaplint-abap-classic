@@ -299,7 +299,7 @@ CLASS zcl_lnt_in_sttmnt_indnttn IMPLEMENTATION.
       t111 = t113->start->col.
       DATA(t125) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t125->has = abap_true.
-      t125->value = CONV f( 2 ).
+      t125->value = 2.
       t109 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t111 right = t125 op = `+` ).
       DATA t126 TYPE REF TO zif_lnt_statement.
       t126 = t72->gt_in_sr_ab_nd_st_nd_ts_stt_nd( ).
@@ -425,7 +425,7 @@ CLASS zcl_lnt_in_sttmnt_indnttn IMPLEMENTATION.
           t213 = t182->start->row.
           DATA(t223) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t223->has = abap_true.
-          t223->value = CONV f( 1 ).
+          t223->value = 1.
           t212 = NEW zcl_lnt_position( i_row = t213 i_col = t223 ).
           DATA t224 TYPE REF TO zcl_lnt_position.
           t224 = t182->start.
@@ -435,7 +435,7 @@ CLASS zcl_lnt_in_sttmnt_indnttn IMPLEMENTATION.
           DATA t234 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
           DATA(t237) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t237->has = abap_true.
-          t237->value = CONV f( 1 ).
+          t237->value = 1.
           t234 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t109 right = t237 op = `-` ).
           DATA(t238) = CONV f( zlnt_runtime_numb_290eb04a9758=>finite( t234 ) ).
           DATA(t239) = strlen( t230 ).

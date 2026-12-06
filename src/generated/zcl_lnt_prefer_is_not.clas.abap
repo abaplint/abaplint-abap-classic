@@ -458,7 +458,7 @@ CLASS zcl_lnt_prefer_is_not IMPLEMENTATION.
       t65 = t23->col.
       DATA(t71) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t71->has = abap_true.
-      t71->value = CONV f( 1 ).
+      t71->value = 1.
       t3 = zcl_lnt_edit_helper=>insert_at( i_file = t1 i_pos = NEW zcl_lnt_position( i_row = t59 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t65 right = t71 op = `+` ) ) i_text = |NOT | ).
     ELSE.
       DATA(t76) = VALUE abap_bool( ).
@@ -559,7 +559,7 @@ CLASS zcl_lnt_prefer_is_not IMPLEMENTATION.
         t157 = t115->col.
         DATA(t163) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t163->has = abap_true.
-        t163->value = CONV f( 1 ).
+        t163->value = 1.
         t3 = zcl_lnt_edit_helper=>insert_at( i_file = t1 i_pos = NEW zcl_lnt_position( i_row = t151 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t157 right = t163 op = `+` ) ) i_text = |NOT | ).
       ELSE.
         DATA(t169) = VALUE string( ).
@@ -839,7 +839,7 @@ CLASS zcl_lnt_prefer_is_not IMPLEMENTATION.
     t357 = NEW zcl_lnt_position( i_row = t373 i_col = zlnt_runtime_numb_290eb04a9758=>calculate( left = t380 right = t391 op = `+` ) )->col.
     DATA(t395) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t395->has = abap_true.
-    t395->value = CONV f( 1 ).
+    t395->value = 1.
     t356 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t357 right = t395 op = `+` ).
     DATA t397 TYPE REF TO zcl_lnt_position.
     DATA t401 TYPE REF TO zcl_lnt_abstract_token.

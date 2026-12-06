@@ -49,28 +49,23 @@ CLASS zcl_lnt_lexer_module IMPLEMENTATION.
     t1 = NEW zlnt_runtime_set__44559cf8bcc4( ).
     DATA t3 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t5 TYPE f.
-    DATA(t6) = CONV i( zcl_lnt_lexer_module=>ch_space ).
-    t5 = t6.
+    t5 = zcl_lnt_lexer_module=>ch_space.
     t3 = t1->add( p0 = t5 ).
     DATA t7 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t9 TYPE f.
-    DATA(t10) = CONV i( zcl_lnt_lexer_module=>ch_colon ).
-    t9 = t10.
+    t9 = zcl_lnt_lexer_module=>ch_colon.
     t7 = t1->add( p0 = t9 ).
     DATA t11 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t13 TYPE f.
-    DATA(t14) = CONV i( zcl_lnt_lexer_module=>ch_dot ).
-    t13 = t14.
+    t13 = zcl_lnt_lexer_module=>ch_dot.
     t11 = t1->add( p0 = t13 ).
     DATA t15 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t17 TYPE f.
-    DATA(t18) = CONV i( zcl_lnt_lexer_module=>ch_comma ).
-    t17 = t18.
+    t17 = zcl_lnt_lexer_module=>ch_comma.
     t15 = t1->add( p0 = t17 ).
     DATA t19 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t21 TYPE f.
-    DATA(t22) = CONV i( zcl_lnt_lexer_module=>ch_dash ).
-    t21 = t22.
+    t21 = zcl_lnt_lexer_module=>ch_dash.
     t19 = t1->add( p0 = t21 ).
     DATA t23 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     t23 = t1->add( p0 = CONV f( 43 ) ).
@@ -84,18 +79,15 @@ CLASS zcl_lnt_lexer_module IMPLEMENTATION.
     t35 = t1->add( p0 = CONV f( 93 ) ).
     DATA t38 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t40 TYPE f.
-    DATA(t41) = CONV i( zcl_lnt_lexer_module=>ch_backslash ).
-    t40 = t41.
+    t40 = zcl_lnt_lexer_module=>ch_backslash.
     t38 = t1->add( p0 = t40 ).
     DATA t42 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t44 TYPE f.
-    DATA(t45) = CONV i( zcl_lnt_lexer_module=>ch_tab ).
-    t44 = t45.
+    t44 = zcl_lnt_lexer_module=>ch_tab.
     t42 = t1->add( p0 = t44 ).
     DATA t46 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t48 TYPE f.
-    DATA(t49) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-    t48 = t49.
+    t48 = zcl_lnt_lexer_module=>ch_nl.
     t46 = t1->add( p0 = t48 ).
     IF zcl_lnt_lexer_module=>zlnt_builtin_init_109a3f357d7e = abap_false.
       zcl_lnt_lexer_module=>zlnt_builtin_init_ff145520bf3d( ).
@@ -105,18 +97,15 @@ CLASS zcl_lnt_lexer_module IMPLEMENTATION.
     t51 = NEW zlnt_runtime_set__44559cf8bcc4( ).
     DATA t53 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t55 TYPE f.
-    DATA(t56) = CONV i( zcl_lnt_lexer_module=>ch_dot ).
-    t55 = t56.
+    t55 = zcl_lnt_lexer_module=>ch_dot.
     t53 = t51->add( p0 = t55 ).
     DATA t57 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t59 TYPE f.
-    DATA(t60) = CONV i( zcl_lnt_lexer_module=>ch_comma ).
-    t59 = t60.
+    t59 = zcl_lnt_lexer_module=>ch_comma.
     t57 = t51->add( p0 = t59 ).
     DATA t61 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t63 TYPE f.
-    DATA(t64) = CONV i( zcl_lnt_lexer_module=>ch_colon ).
-    t63 = t64.
+    t63 = zcl_lnt_lexer_module=>ch_colon.
     t61 = t51->add( p0 = t63 ).
     DATA t65 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     t65 = t51->add( p0 = CONV f( 40 ) ).
@@ -130,8 +119,7 @@ CLASS zcl_lnt_lexer_module IMPLEMENTATION.
     t77 = t51->add( p0 = CONV f( 43 ) ).
     DATA t80 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t82 TYPE f.
-    DATA(t83) = CONV i( zcl_lnt_lexer_module=>ch_at ).
-    t82 = t83.
+    t82 = zcl_lnt_lexer_module=>ch_at.
     t80 = t51->add( p0 = t82 ).
     IF zcl_lnt_lexer_module=>zlnt_builtin_init_109a3f357d7e = abap_false.
       zcl_lnt_lexer_module=>zlnt_builtin_init_ff145520bf3d( ).
@@ -141,43 +129,35 @@ CLASS zcl_lnt_lexer_module IMPLEMENTATION.
     t85 = NEW zlnt_runtime_set__44559cf8bcc4( ).
     DATA t87 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t89 TYPE f.
-    DATA(t90) = CONV i( zcl_lnt_lexer_module=>eof ).
-    t89 = t90.
+    t89 = zcl_lnt_lexer_module=>eof.
     t87 = t85->add( p0 = t89 ).
     DATA t91 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t93 TYPE f.
-    DATA(t94) = CONV i( zcl_lnt_lexer_module=>ch_space ).
-    t93 = t94.
+    t93 = zcl_lnt_lexer_module=>ch_space.
     t91 = t85->add( p0 = t93 ).
     DATA t95 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t97 TYPE f.
-    DATA(t98) = CONV i( zcl_lnt_lexer_module=>ch_tab ).
-    t97 = t98.
+    t97 = zcl_lnt_lexer_module=>ch_tab.
     t95 = t85->add( p0 = t97 ).
     DATA t99 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t101 TYPE f.
-    DATA(t102) = CONV i( zcl_lnt_lexer_module=>ch_nl ).
-    t101 = t102.
+    t101 = zcl_lnt_lexer_module=>ch_nl.
     t99 = t85->add( p0 = t101 ).
     DATA t103 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t105 TYPE f.
-    DATA(t106) = CONV i( zcl_lnt_lexer_module=>ch_dot ).
-    t105 = t106.
+    t105 = zcl_lnt_lexer_module=>ch_dot.
     t103 = t85->add( p0 = t105 ).
     DATA t107 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t109 TYPE f.
-    DATA(t110) = CONV i( zcl_lnt_lexer_module=>ch_comma ).
-    t109 = t110.
+    t109 = zcl_lnt_lexer_module=>ch_comma.
     t107 = t85->add( p0 = t109 ).
     DATA t111 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t113 TYPE f.
-    DATA(t114) = CONV i( zcl_lnt_lexer_module=>ch_colon ).
-    t113 = t114.
+    t113 = zcl_lnt_lexer_module=>ch_colon.
     t111 = t85->add( p0 = t113 ).
     DATA t115 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     DATA t117 TYPE f.
-    DATA(t118) = CONV i( zcl_lnt_lexer_module=>ch_dquote ).
-    t117 = t118.
+    t117 = zcl_lnt_lexer_module=>ch_dquote.
     t115 = t85->add( p0 = t117 ).
     DATA t119 TYPE REF TO zlnt_runtime_set__44559cf8bcc4.
     t119 = t85->add( p0 = CONV f( 40 ) ).

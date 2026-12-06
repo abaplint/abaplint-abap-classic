@@ -1059,7 +1059,7 @@ CLASS zcl_lnt_lsp_lookup IMPLEMENTATION.
         t974 = zcl_lnt_lsp_utils=>identifer_to_location( i_identifier = t988 ).
         DATA(t997) = VALUE string( ).
         t997 = t974->uri.
-        DATA(t1000) = CONV string( zcl_lnt_built_in=>filename ).
+        DATA(t1000) = zcl_lnt_built_in=>filename.
         IF xsdbool( t997 = t1000 ) = abap_true.
           CLEAR t974.
         ENDIF.

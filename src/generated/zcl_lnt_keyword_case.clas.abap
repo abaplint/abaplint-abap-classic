@@ -253,7 +253,7 @@ CLASS zcl_lnt_keyword_case IMPLEMENTATION.
     IF t72 = abap_true.
       DATA(t87) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t87->has = abap_true.
-      t87->value = CONV f( 10 ).
+      t87->value = 10.
       t69 = t87.
     ENDIF.
     DATA t89 TYPE REF TO zcl_lnt_rl_skip.
@@ -670,7 +670,7 @@ CLASS zcl_lnt_keyword_case IMPLEMENTATION.
           t217 = t107->col.
           DATA(t223) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t223->has = abap_true.
-          t223->value = CONV f( 1 ).
+          t223->value = 1.
           t215 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t217 right = t223 op = `-` ) ).
           DATA(t224) = strlen( t188 ).
           IF t214 < 0.
@@ -704,7 +704,7 @@ CLASS zcl_lnt_keyword_case IMPLEMENTATION.
           t234 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t235 right = t244 op = `+` ).
           DATA(t246) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t246->has = abap_true.
-          t246->value = CONV f( 1 ).
+          t246->value = 1.
           t232 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t234 right = t246 op = `-` ) ).
           DATA t247 TYPE i.
           t247 = strlen( t228 ).
@@ -852,7 +852,7 @@ CLASS zcl_lnt_keyword_case IMPLEMENTATION.
           t364 = t254->col.
           DATA(t370) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t370->has = abap_true.
-          t370->value = CONV f( 1 ).
+          t370->value = 1.
           t362 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t364 right = t370 op = `-` ) ).
           DATA(t371) = strlen( t335 ).
           IF t361 < 0.
@@ -886,7 +886,7 @@ CLASS zcl_lnt_keyword_case IMPLEMENTATION.
           t381 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t382 right = t391 op = `+` ).
           DATA(t393) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t393->has = abap_true.
-          t393->value = CONV f( 1 ).
+          t393->value = 1.
           t379 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t381 right = t393 op = `-` ) ).
           DATA t394 TYPE i.
           t394 = strlen( t375 ).
@@ -1031,7 +1031,7 @@ CLASS zcl_lnt_keyword_case IMPLEMENTATION.
         t511 = t401->col.
         DATA(t517) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t517->has = abap_true.
-        t517->value = CONV f( 1 ).
+        t517->value = 1.
         t509 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t511 right = t517 op = `-` ) ).
         DATA(t518) = strlen( t482 ).
         IF t508 < 0.
@@ -1065,7 +1065,7 @@ CLASS zcl_lnt_keyword_case IMPLEMENTATION.
         t528 = zlnt_runtime_numb_290eb04a9758=>calculate( left = t529 right = t538 op = `+` ).
         DATA(t540) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t540->has = abap_true.
-        t540->value = CONV f( 1 ).
+        t540->value = 1.
         t526 = zlnt_runtime_numb_290eb04a9758=>index( zlnt_runtime_numb_290eb04a9758=>calculate( left = t528 right = t540 op = `-` ) ).
         DATA t541 TYPE i.
         t541 = strlen( t522 ).

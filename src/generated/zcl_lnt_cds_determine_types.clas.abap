@@ -44,7 +44,7 @@ CLASS zcl_lnt_cds_determine_types IMPLEMENTATION.
     DATA t28 TYPE REF TO zlnt_runtime_opti_8df4f98f9a3a.
     DATA(t31) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t31->has = abap_true.
-    t31->value = CONV f( 0 ).
+    t31->value = 0.
     t28 = t31.
     DATA(t33) = VALUE abap_bool( ).
     DATA(t34) = VALUE abap_bool( ).

@@ -710,7 +710,7 @@ CLASS zcl_lnt_ty_class_definition IMPLEMENTATION.
       ENDIF.
     ENDIF.
     IF xsdbool( t564 >= 0 ) = abap_true.
-      me->create_visibility_value = CONV f( 1 ).
+      me->create_visibility_value = 1.
       DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `createVisibilityValue`.
     ELSE.
       DATA(t571) = VALUE i( ).
@@ -725,10 +725,10 @@ CLASS zcl_lnt_ty_class_definition IMPLEMENTATION.
         ENDIF.
       ENDIF.
       IF xsdbool( t571 >= 0 ) = abap_true.
-        me->create_visibility_value = CONV f( 2 ).
+        me->create_visibility_value = 2.
         DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `createVisibilityValue`.
       ELSE.
-        me->create_visibility_value = CONV f( 3 ).
+        me->create_visibility_value = 3.
         DELETE me->zlnt_record_delet_0597644d88b4 WHERE table_line = `createVisibilityValue`.
       ENDIF.
     ENDIF.
@@ -886,14 +886,12 @@ CLASS zcl_lnt_ty_class_definition IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD is_global.
-    DATA(t1) = CONV abap_bool( me->global_value ).
-    result = t1.
+    result = me->global_value.
 
   ENDMETHOD.
 
   METHOD is_final.
-    DATA(t1) = CONV abap_bool( me->final_value ).
-    result = t1.
+    result = me->final_value.
 
   ENDMETHOD.
 
@@ -908,26 +906,22 @@ CLASS zcl_lnt_ty_class_definition IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD is_for_testing.
-    DATA(t1) = CONV abap_bool( me->testing ).
-    result = t1.
+    result = me->testing.
 
   ENDMETHOD.
 
   METHOD is_abstract.
-    DATA(t1) = CONV abap_bool( me->abstract ).
-    result = t1.
+    result = me->abstract.
 
   ENDMETHOD.
 
   METHOD is_shared_memory.
-    DATA(t1) = CONV abap_bool( me->shared_memory ).
-    result = t1.
+    result = me->shared_memory.
 
   ENDMETHOD.
 
   METHOD get_create_visibility.
-    DATA(t1) = CONV f( me->create_visibility_value ).
-    result = t1.
+    result = me->create_visibility_value.
 
   ENDMETHOD.
 

@@ -298,7 +298,7 @@ CLASS zcl_lnt_syntax_logic IMPLEMENTATION.
         DATA t49 TYPE REF TO zcl_lnt_position.
         DATA(t52) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t52->has = abap_true.
-        t52->value = CONV f( 1 ).
+        t52->value = 1.
         t49 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t52 ).
         DATA t55 TYPE REF TO zcl_lnt_abstract_file.
         t55 = t23.
@@ -394,7 +394,7 @@ CLASS zcl_lnt_syntax_logic IMPLEMENTATION.
           DATA t150 TYPE REF TO zcl_lnt_position.
           DATA(t153) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
           t153->has = abap_true.
-          t153->value = CONV f( 1 ).
+          t153->value = 1.
           t150 = NEW zcl_lnt_position( i_row = CONV f( 1 ) i_col = t153 ).
           DATA t156 TYPE REF TO zcl_lnt_abstract_file.
           t156 = t128.
@@ -508,12 +508,11 @@ CLASS zcl_lnt_syntax_logic IMPLEMENTATION.
     DATA t4 TYPE REF TO zcl_lnt_issue.
     DATA(t5) = me->current_file.
     DATA(t6) = i_token.
-    DATA(t8) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
     DATA(t12) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
     t12->has = abap_true.
     t12->value = |Error|.
     DATA t14 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
-    t4 = zcl_lnt_issue=>at_token( i_file = t5 i_token = t6 i_message_26cb = t2 i_key = t8 i_severity = t12 i_fix = t14 ).
+    t4 = zcl_lnt_issue=>at_token( i_file = t5 i_token = t6 i_message_26cb = t2 i_key = zcl_lnt_syntax_input_module=>check_syntax_key i_severity = t12 i_fix = t14 ).
     DATA(t15) = me->issues.
     t15->load( ).
     APPEND t4 TO t15->items.
@@ -588,7 +587,6 @@ CLASS zcl_lnt_syntax_logic IMPLEMENTATION.
           DATA t38 TYPE REF TO zcl_lnt_issue.
           CLEAR t38.
           DATA(t39) = me->current_file.
-          DATA(t42) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
           DATA t43 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t43.
           DATA(t46) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
@@ -597,7 +595,7 @@ CLASS zcl_lnt_syntax_logic IMPLEMENTATION.
           t43 = t46.
           DATA t48 TYPE REF TO zlnt_runtime_map__4fdf767b61ba.
           CLEAR t48.
-          t38 = zcl_lnt_issue=>at_token( i_file = t39 i_token = t31 i_message_26cb = t34 i_key = t42 i_severity = t43 i_fix = t48 ).
+          t38 = zcl_lnt_issue=>at_token( i_file = t39 i_token = t31 i_message_26cb = t34 i_key = zcl_lnt_syntax_input_module=>check_syntax_key i_severity = t43 i_fix = t48 ).
           DATA(t49) = me->issues.
           t49->load( ).
           APPEND t38 TO t49->items.

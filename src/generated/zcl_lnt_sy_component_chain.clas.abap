@@ -111,10 +111,9 @@ CLASS zcl_lnt_sy_component_chain IMPLEMENTATION.
           t65->save( ).
           DATA t74 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t74.
-          DATA(t76) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
           DATA(t77) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
           t77->has = abap_true.
-          t77->value = t76.
+          t77->value = zcl_lnt_syntax_input_module=>check_syntax_key.
           t74 = t77.
           DATA t79 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
           CLEAR t79.
@@ -149,10 +148,9 @@ CLASS zcl_lnt_sy_component_chain IMPLEMENTATION.
             t106->save( ).
             DATA t115 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
             CLEAR t115.
-            DATA(t117) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
             DATA(t118) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
             t118->has = abap_true.
-            t118->value = t117.
+            t118->value = zcl_lnt_syntax_input_module=>check_syntax_key.
             t115 = t118.
             DATA t120 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
             CLEAR t120.
@@ -176,10 +174,9 @@ CLASS zcl_lnt_sy_component_chain IMPLEMENTATION.
               t129->save( ).
               DATA t138 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
               CLEAR t138.
-              DATA(t140) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
               DATA(t141) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
               t141->has = abap_true.
-              t141->value = t140.
+              t141->value = zcl_lnt_syntax_input_module=>check_syntax_key.
               t138 = t141.
               DATA t143 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
               CLEAR t143.
@@ -211,10 +208,9 @@ CLASS zcl_lnt_sy_component_chain IMPLEMENTATION.
                 t156->save( ).
                 DATA t165 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t165.
-                DATA(t167) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
                 DATA(t168) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                 t168->has = abap_true.
-                t168->value = t167.
+                t168->value = zcl_lnt_syntax_input_module=>check_syntax_key.
                 t165 = t168.
                 DATA t170 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t170.
@@ -281,10 +277,9 @@ CLASS zcl_lnt_sy_component_chain IMPLEMENTATION.
               t223->save( ).
               DATA t232 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
               CLEAR t232.
-              DATA(t234) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
               DATA(t235) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
               t235->has = abap_true.
-              t235->value = t234.
+              t235->value = zcl_lnt_syntax_input_module=>check_syntax_key.
               t232 = t235.
               DATA t237 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
               CLEAR t237.
@@ -603,10 +598,9 @@ CLASS zcl_lnt_sy_component_chain IMPLEMENTATION.
                 t487->save( ).
                 DATA t496 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t496.
-                DATA(t498) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
                 DATA(t499) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                 t499->has = abap_true.
-                t499->value = t498.
+                t499->value = zcl_lnt_syntax_input_module=>check_syntax_key.
                 t496 = t499.
                 DATA t501 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t501.
@@ -661,10 +655,9 @@ CLASS zcl_lnt_sy_component_chain IMPLEMENTATION.
                 t547->save( ).
                 DATA t556 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t556.
-                DATA(t558) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
                 DATA(t559) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
                 t559->has = abap_true.
-                t559->value = t558.
+                t559->value = zcl_lnt_syntax_input_module=>check_syntax_key.
                 t556 = t559.
                 DATA t561 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
                 CLEAR t561.
@@ -831,10 +824,9 @@ CLASS zcl_lnt_sy_component_chain IMPLEMENTATION.
               t664->save( ).
               DATA t673 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
               CLEAR t673.
-              DATA(t675) = CONV string( zcl_lnt_syntax_input_module=>check_syntax_key ).
               DATA(t676) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
               t676->has = abap_true.
-              t676->value = t675.
+              t676->value = zcl_lnt_syntax_input_module=>check_syntax_key.
               t673 = t676.
               DATA t678 TYPE REF TO zlnt_runtime_opti_4ba3bdccd169.
               CLEAR t678.

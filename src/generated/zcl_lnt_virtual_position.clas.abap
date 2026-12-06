@@ -43,8 +43,7 @@ CLASS zcl_lnt_virtual_position IMPLEMENTATION.
     t11 = super->equals( i_p = me ).
     t10 = t11.
     IF t11 = abap_true.
-      DATA(t14) = CONV f( me->vrow ).
-      t10 = xsdbool( t14 = t6->vrow ).
+      t10 = xsdbool( me->vrow = t6->vrow ).
     ENDIF.
     t9 = t10.
     IF t10 = abap_true.
@@ -129,10 +128,9 @@ CLASS zcl_lnt_virtual_position IMPLEMENTATION.
       ENDIF.
       t43 = t44.
       IF t44 = abap_true.
-        DATA(t70) = CONV f( me->vrow ).
         DATA t72 TYPE REF TO zcl_lnt_virtual_position.
         t72 ?= t1.
-        t43 = xsdbool( t70 > t72->vrow ).
+        t43 = xsdbool( me->vrow > t72->vrow ).
       ENDIF.
       IF t43 = abap_true.
         result = abap_true.
@@ -167,10 +165,9 @@ CLASS zcl_lnt_virtual_position IMPLEMENTATION.
       ENDIF.
       t76 = t77.
       IF t77 = abap_true.
-        DATA(t103) = CONV f( me->vrow ).
         DATA t105 TYPE REF TO zcl_lnt_virtual_position.
         t105 ?= t1.
-        t76 = xsdbool( t103 = t105->vrow ).
+        t76 = xsdbool( me->vrow = t105->vrow ).
       ENDIF.
       t75 = t76.
       IF t76 = abap_true.

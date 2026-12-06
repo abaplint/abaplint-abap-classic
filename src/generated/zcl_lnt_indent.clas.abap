@@ -251,7 +251,7 @@ CLASS zcl_lnt_indent IMPLEMENTATION.
       ENDIF.
       t12->put( p0 = t64 p1 = t66 ).
       DATA t90 TYPE f.
-      t90 = CONV f( 1 ).
+      t90 = 1.
       DO.
         IF t35->number_special <> 0.
           RAISE EXCEPTION TYPE cx_sy_range_out_of_bounds.

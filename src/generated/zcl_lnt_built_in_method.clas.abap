@@ -69,20 +69,19 @@ CLASS zcl_lnt_built_in_method IMPLEMENTATION.
         ENDIF.
         t13 = t13 + 1.
         DATA t15 TYPE REF TO zcl_lnt_lx_identifier.
-        DATA(t17) = CONV f( me->row ).
+        DATA(t17) = me->row.
         DATA(t19) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t19->has = abap_true.
-        t19->value = CONV f( 1 ).
+        t19->value = 1.
         t15 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = t17 i_col = t19 ) i_str = t12 ).
         DATA t22 TYPE REF TO zcl_lnt_typed_identifier.
-        DATA(t24) = CONV string( zcl_lnt_built_in=>filename ).
         DATA t25 TYPE REF TO zcl_lnt_abstract_type.
         t25 = me->method->mandatory->get( p0 = t12 ).
         DATA t31 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
         CLEAR t31.
         DATA t32 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
         CLEAR t32.
-        t22 = NEW zcl_lnt_typed_identifier( i_token = t15 i_filename = t24 i_type_9913 = t25 i_meta = t31 i_value = t32 ).
+        t22 = NEW zcl_lnt_typed_identifier( i_token = t15 i_filename = zcl_lnt_built_in=>filename i_type_9913 = t25 i_meta = t31 i_value = t32 ).
         t1->load( ).
         APPEND t22 TO t1->items.
         t1->save( ).
@@ -193,20 +192,19 @@ CLASS zcl_lnt_built_in_method IMPLEMENTATION.
         ENDIF.
         t13 = t13 + 1.
         DATA t15 TYPE REF TO zcl_lnt_lx_identifier.
-        DATA(t17) = CONV f( me->row ).
+        DATA(t17) = me->row.
         DATA(t19) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t19->has = abap_true.
-        t19->value = CONV f( 1 ).
+        t19->value = 1.
         t15 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = t17 i_col = t19 ) i_str = t12 ).
         DATA t22 TYPE REF TO zcl_lnt_typed_identifier.
-        DATA(t24) = CONV string( zcl_lnt_built_in=>filename ).
         DATA t25 TYPE REF TO zcl_lnt_abstract_type.
         t25 = me->method->mandatory->get( p0 = t12 ).
         DATA t31 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
         CLEAR t31.
         DATA t32 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
         CLEAR t32.
-        t22 = NEW zcl_lnt_typed_identifier( i_token = t15 i_filename = t24 i_type_9913 = t25 i_meta = t31 i_value = t32 ).
+        t22 = NEW zcl_lnt_typed_identifier( i_token = t15 i_filename = zcl_lnt_built_in=>filename i_type_9913 = t25 i_meta = t31 i_value = t32 ).
         t1->load( ).
         APPEND t22 TO t1->items.
         t1->save( ).
@@ -232,20 +230,19 @@ CLASS zcl_lnt_built_in_method IMPLEMENTATION.
         ENDIF.
         t43 = t43 + 1.
         DATA t45 TYPE REF TO zcl_lnt_lx_identifier.
-        DATA(t47) = CONV f( me->row ).
+        DATA(t47) = me->row.
         DATA(t49) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t49->has = abap_true.
-        t49->value = CONV f( 1 ).
+        t49->value = 1.
         t45 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = t47 i_col = t49 ) i_str = t42 ).
         DATA t52 TYPE REF TO zcl_lnt_typed_identifier.
-        DATA(t54) = CONV string( zcl_lnt_built_in=>filename ).
         DATA t55 TYPE REF TO zcl_lnt_abstract_type.
         t55 = me->method->optional->get( p0 = t42 ).
         DATA t61 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
         CLEAR t61.
         DATA t62 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
         CLEAR t62.
-        t52 = NEW zcl_lnt_typed_identifier( i_token = t45 i_filename = t54 i_type_9913 = t55 i_meta = t61 i_value = t62 ).
+        t52 = NEW zcl_lnt_typed_identifier( i_token = t45 i_filename = zcl_lnt_built_in=>filename i_type_9913 = t55 i_meta = t61 i_value = t62 ).
         t1->load( ).
         APPEND t52 TO t1->items.
         t1->save( ).
@@ -308,17 +305,16 @@ CLASS zcl_lnt_built_in_method IMPLEMENTATION.
 
   METHOD get_returning.
     DATA t2 TYPE REF TO zcl_lnt_lx_identifier.
-    DATA(t4) = CONV f( me->row ).
+    DATA(t4) = me->row.
     DATA(t6) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
     t6->has = abap_true.
-    t6->value = CONV f( 1 ).
+    t6->value = 1.
     t2 = NEW zcl_lnt_lx_identifier( i_start = NEW zcl_lnt_position( i_row = t4 i_col = t6 ) i_str = |ret| ).
-    DATA(t12) = CONV string( zcl_lnt_built_in=>filename ).
     DATA t13 TYPE REF TO zcl_lnt_abstract_type.
     t13 = me->method->return_5392.
     DATA t15 TYPE REF TO zlnt_runtime_arra_8ecd6afe19e0.
     DATA t16 TYPE REF TO zlnt_runtime_dyna_a429568d5be8.
-    result = NEW zcl_lnt_typed_identifier( i_token = t2 i_filename = t12 i_type_9913 = t13 i_meta = t15 i_value = t16 ).
+    result = NEW zcl_lnt_typed_identifier( i_token = t2 i_filename = zcl_lnt_built_in=>filename i_type_9913 = t13 i_meta = t15 i_value = t16 ).
 
   ENDMETHOD.
 
@@ -328,7 +324,7 @@ CLASS zcl_lnt_built_in_method IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_visibility.
-    result = CONV f( 3 ).
+    result = 3.
 
   ENDMETHOD.
 

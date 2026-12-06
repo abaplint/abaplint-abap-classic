@@ -60,7 +60,7 @@ CLASS zcl_lnt_statement_parser IMPLEMENTATION.
     DATA(t5) = i_global_macros_5535.
     DATA(t6) = me->release_3664.
     DATA(t7) = me->reg.
-    DATA(t10) = CONV string( me->language_version ).
+    DATA(t10) = me->language_version.
     DATA(t11) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
     t11->has = abap_true.
     t11->value = t10.
@@ -889,7 +889,7 @@ CLASS zcl_lnt_statement_parser IMPLEMENTATION.
         IF t15 = abap_true.
           t2 = me->match( i_statement = t2 ).
         ELSE.
-          DATA(t41) = CONV i( zcl_lnt_sttmnt_prsr_mdl=>statement_max_tokens ).
+          DATA(t41) = zcl_lnt_sttmnt_prsr_mdl=>statement_max_tokens.
           IF xsdbool( t4 > t41 ) = abap_true.
             t2 = t1.
           ELSE.
@@ -1177,7 +1177,7 @@ CLASS zcl_lnt_statement_parser IMPLEMENTATION.
           ENDIF.
         ENDIF.
       ENDIF.
-      DATA(t53) = CONV string( me->language_version ).
+      DATA(t53) = me->language_version.
       DATA(t54) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t54->has = abap_true.
       t54->value = t53.
@@ -1289,7 +1289,7 @@ CLASS zcl_lnt_statement_parser IMPLEMENTATION.
           ENDIF.
         ENDIF.
       ENDIF.
-      DATA(t113) = CONV string( me->language_version ).
+      DATA(t113) = me->language_version.
       DATA(t114) = NEW zlnt_runtime_opti_4ba3bdccd169( ).
       t114->has = abap_true.
       t114->value = t113.

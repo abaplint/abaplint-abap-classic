@@ -147,7 +147,7 @@ CLASS zcl_lnt_indentation IMPLEMENTATION.
     IF t6 = abap_true.
       DATA(t21) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
       t21->has = abap_true.
-      t21->value = CONV f( 10 ).
+      t21->value = 10.
       t3 = t21.
     ENDIF.
     DATA t23 TYPE abap_bool.
@@ -488,7 +488,7 @@ CLASS zcl_lnt_indentation IMPLEMENTATION.
         t304 = t161->row.
         DATA(t310) = NEW zlnt_runtime_opti_8df4f98f9a3a( ).
         t310->has = abap_true.
-        t310->value = CONV f( 1 ).
+        t310->value = 1.
         t303 = NEW zcl_lnt_position( i_row = t304 i_col = t310 ).
         DATA t313 TYPE string.
         t313 = | |.
